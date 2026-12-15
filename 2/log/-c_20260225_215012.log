@@ -1,0 +1,36 @@
+02-25 21:50:14 - INFO - 创建数据库：./codeql_db/CVE-2018-3191
+02-25 21:50:14 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3191 --language java --source-root ../qwb_targets1/java/CVE-2018-3191/source_code --overwrite --build-mode=none
+02-25 21:50:49 - INFO - 检查预制QL文件：CVE-2018-3191
+02-25 21:50:49 - INFO - PRODUCT_DIR: ./product_ql
+02-25 21:50:49 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+02-25 21:50:49 - INFO - 找到预制QL文件：./product_ql/CVE-2018-3191.ql
+02-25 21:50:49 - INFO - 使用预制文件：CVE-2018-3191 (java)
+02-25 21:50:49 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+02-25 21:50:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+02-25 21:51:15 - INFO - CodeQL运行失败，打回重做！
+02-25 21:51:15 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,71-76)
+
+02-25 21:51:15 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+02-25 21:51:23 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+02-25 21:51:23 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+02-25 21:51:50 - INFO - CodeQL运行失败，打回重做！
+02-25 21:51:50 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:38,5-10)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:23,30-58)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,26-44)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,53-71)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,59-64)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,81-86)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:30,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,22-43)
+
+02-25 21:51:50 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+02-25 21:51:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+02-25 21:51:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results

@@ -1,0 +1,21 @@
+=== 2026-03-09 20:17:11 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Toolkit to exploit CVE-2017-0199 (Microsoft Office RCE) by generating malicious RTF/PPSX files and hosting HTA/SCT payloads.
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/dzx
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Toolkit to exploit CVE-2017-0199 (Microsoft Office RCE) by generating malicious RTF/PPSX files and hosting HTA/SCT payloads. from $@.", source.getNode(), "user input"

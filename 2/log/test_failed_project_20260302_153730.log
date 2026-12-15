@@ -1,0 +1,78 @@
+03-02 15:37:32 - INFO - 创建数据库：./codeql_db/CVE-2019-2890
+03-02 15:37:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2890 --language java --source-root ../qwb_targets1/java/CVE-2019-2890/source_code --overwrite --build-mode=none
+03-02 15:38:05 - INFO - 检查预制QL文件：CVE-2019-2890
+03-02 15:38:05 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:38:05 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-02 15:38:05 - INFO - 找到预制QL文件：./product_ql/CVE-2019-2890.ql
+03-02 15:38:05 - INFO - 使用预制文件：CVE-2019-2890 (java)
+03-02 15:38:05 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:38:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:38:33 - INFO - CodeQL运行失败，打回重做！
+03-02 15:38:33 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,71-76)
+
+03-02 15:38:33 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:38:33 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 15:38:33 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:38:52 - INFO - 修复成功
+03-02 15:38:52 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:38:52 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:39:19 - INFO - CodeQL运行失败，打回重做！
+03-02 15:39:19 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,71-76)
+
+03-02 15:39:19 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:39:19 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 15:39:20 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:39:37 - INFO - 修复成功
+03-02 15:39:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:39:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:40:05 - INFO - CodeQL运行失败，打回重做！
+03-02 15:40:05 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,71-76)
+
+03-02 15:40:05 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:40:05 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 15:40:05 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:40:23 - INFO - 修复成功
+03-02 15:40:23 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:40:23 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:40:52 - INFO - CodeQL运行失败，打回重做！
+03-02 15:40:52 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,71-76)
+
+03-02 15:40:52 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:40:52 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 15:40:52 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:41:09 - INFO - 修复成功
+03-02 15:41:09 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:41:09 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:41:37 - INFO - CodeQL运行失败，打回重做！
+03-02 15:41:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:36,5-10)
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-27)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,71-76)
+
+03-02 15:41:37 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:41:37 - WARNING - CVE-2019-2890 经过 5 次后依然失败
+03-02 15:41:37 - WARNING - CVE-2019-2890 (java) 失败，放弃
+03-02 15:41:37 - INFO - 成功删除：../sarif_output/java/CVE-2019-2890

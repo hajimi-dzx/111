@@ -1,0 +1,12 @@
+[
+  {
+    "vulnerability_type": "path traversal",
+    "description": "WebLogic路径遍历漏洞，攻击者可以通过特制的URL路径访问任意文件",
+    "query": "/**\n * @name CVE-2020-14882: WebLogic控制台未授权访问漏洞\n * @description Oracle WebLogic Server控制台存在未授权访问漏洞，攻击者可以通过特制的URL路径绕过认证访问控制台。\n * @id java/cve-2020-14882\n * @kind path-problem\n * @problem.severity warning\n * @security-severity 8.8\n * @tags security\n *       external/cwe/cwe-284\n */\n\nimport java\nimport semmle.code.java.dataflow.TaintTracking\nimport semmle.code.java.dataflow.FlowSources\n\nclass ConsoleAccessSink extends MethodCall {\n  ConsoleAccessSink() {\n    this.getMethod().hasName(\"handleRequest\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"weblogic.servlet.internal\", \"WebAppServletContext\")\n    or\n    this.getMethod().hasName(\"serveResource\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"weblogic.servlet.internal\", \"ServletContextImpl\")\n    or\n    this.getMethod().hasName(\"forward\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"weblogic.servlet.internal\", \"RequestDispatcherImpl\")\n  }\n}\n\nmodule WeblogicConfig implements DataFlow::ConfigSig {\n  predicate isSource(DataFlow::Node source) {\n    source instanceof RemoteFlowSource\n  }\n\n  predicate isSink(DataFlow::Node sink) {\n    exists(ConsoleAccessSink call |\n      sink.asExpr() = call\n    )\n  }\n\n  predicate isAdditionalFlowStep(DataFlow::Node node1, DataFlow::Node node2) {\n    exists(MethodCall call |\n      call.getMethod().hasName(\"getParameter\") and\n      call.getMethod().getDeclaringType().hasQualifiedName(\"javax.servlet.http\", \"HttpServletRequest\") and\n      node1.asExpr() = call and\n      node2.asExpr() = call.getAnArgument()\n    )\n  }\n}\n\nmodule WeblogicFlow = TaintTracking::Global<WeblogicConfig>;\nimport WeblogicFlow::PathGraph\n\nfrom WeblogicFlow::PathNode source, WeblogicFlow::PathNode sink\nwhere WeblogicFlow::flowPath(source, sink)\nselect sink.getNode(), source, sink, \"CVE-2020-14882: 潜在的WebLogic控制台未授权访问漏洞\"",
+    "metadata": {
+      "cve": "CVE-2020-14882",
+      "cwe": "CWE-284",
+      "severity": "8.8"
+    }
+  }
+]

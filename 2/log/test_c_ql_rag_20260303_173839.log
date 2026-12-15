@@ -1,0 +1,8 @@
+03-03 17:38:39 - INFO - 加载Java知识文档: vulnerability_patterns.md
+03-03 17:38:39 - INFO - 加载Java知识文档: dataflow_basics.md
+03-03 17:38:39 - INFO - 加载C语言知识文档: vulnerability_patterns.md
+03-03 17:38:39 - INFO - 加载C语言知识文档: dataflow_basics.md
+03-03 17:38:43 - INFO - 索引构建完成，共 10 个文档
+03-03 17:38:43 - INFO - RAG系统加载完成，共 10 个文档
+03-03 17:38:43 - WARNING - 推断漏洞类型失败: Invalid control character at: line 6 column 74 (char 150)
+03-03 17:38:43 - INFO - 检测到漏洞类型: general

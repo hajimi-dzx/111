@@ -1,0 +1,10 @@
+02-13 01:05:07 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql --dbscheme /home/ubuntu/.codeql/packages/codeql/python-all/6.1.0/semmlecode.python.dbscheme
+02-13 01:05:09 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Pack indirectly references multiple dbschemes. Could be one of: '/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmlecode.cpp.dbscheme', '/home/ubuntu/.codeql/packages/codeql/java-all/8.0.0/config/semmlecode.dbscheme', '/home/ubuntu/.codeql/packages/codeql/python-all/6.1.0/semmlecode.python.dbscheme'. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+A fatal error occurred: Could not resolve library path for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql
+
+02-13 01:05:09 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql --dbscheme /home/ubuntu/.codeql/packages/codeql/python-all/6.1.0/semmlecode.python.dbscheme
+02-13 01:05:11 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Pack indirectly references multiple dbschemes. Could be one of: '/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmlecode.cpp.dbscheme', '/home/ubuntu/.codeql/packages/codeql/java-all/8.0.0/config/semmlecode.dbscheme', '/home/ubuntu/.codeql/packages/codeql/python-all/6.1.0/semmlecode.python.dbscheme'. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+A fatal error occurred: Could not resolve library path for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql
+

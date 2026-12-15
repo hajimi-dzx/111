@@ -1,0 +1,58 @@
+02-25 15:51:52 - INFO - 创建数据库：./codeql_db/CVE-2017-10271
+02-25 15:51:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-10271 --language java --source-root ../qwb_targets1/java/CVE-2017-10271/source_code --overwrite --build-mode=none
+02-25 15:52:29 - INFO - 检查预制QL文件：CVE-2017-10271
+02-25 15:52:29 - INFO - PRODUCT_DIR: ./product_ql
+02-25 15:52:29 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+02-25 15:52:29 - INFO - 检查文件：./product_ql/cve-2017-10271.ql
+02-25 15:52:29 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+02-25 15:52:29 - WARNING - 未找到预制QL文件：CVE-2017-10271
+02-25 15:52:29 - INFO - 使用AI生成：CVE-2017-10271 (java)
+02-25 15:52:39 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+02-25 15:52:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+02-25 15:53:11 - INFO - CodeQL运行失败，打回重做！
+02-25 15:53:11 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:3,8-51)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:33,8-16)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:32,19-32)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:16,30-38)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:17,22-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:19,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:20,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:27,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:27,57-65)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:35,6-14)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:35,33-41)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:36,7-15)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:17,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:19,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:27,13-34)
+
+02-25 15:53:11 - INFO - 成功删除：./queries/java/CVE-2017-10271.ql
+02-25 15:53:15 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+02-25 15:53:15 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+02-25 15:53:43 - INFO - CodeQL运行失败，打回重做！
+02-25 15:53:43 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql.
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:3,6-18)
+
+02-25 15:53:43 - INFO - 成功删除：./queries/java/CVE-2017-10271.ql
+02-25 15:53:47 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+02-25 15:53:47 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+02-25 15:54:16 - INFO - CodeQL运行失败，打回重做！
+02-25 15:54:16 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql.
+ERROR: unexpected input '"文件路径"' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:8,51-57)
+ERROR: unexpected input '"行号"' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:9,38-42)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:3,6-18)
+
+02-25 15:54:16 - INFO - 成功删除：./queries/java/CVE-2017-10271.ql
+02-25 15:54:20 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+02-25 15:54:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+02-25 15:54:49 - INFO - CodeQL运行失败，打回重做！
+02-25 15:54:49 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql.
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-10271.ql:3,6-18)
+
+02-25 15:54:49 - INFO - 成功删除：./queries/java/CVE-2017-10271.ql

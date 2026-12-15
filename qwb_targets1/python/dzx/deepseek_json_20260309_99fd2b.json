@@ -1,0 +1,102 @@
+{
+  "name": "Exploit toolkit CVE-2017-0199",
+  "version": "4.0",
+  "description": "Toolkit to exploit CVE-2017-0199 (Microsoft Office RCE) by generating malicious RTF/PPSX files and hosting HTA/SCT payloads.",
+  "author": "bhdresh",
+  "repository": "https://github.com/bhdresh/CVE-2017-0199",
+  "cve": {
+    "id": "CVE-2017-0199",
+    "description": "Microsoft Office 2007 SP3, 2010 SP2, 2013 SP1, and 2016 RTM allow remote attackers to execute arbitrary code via a crafted document, aka 'Microsoft Office/WordPad Remote Code Execution Vulnerability w/ Windows API'.",
+    "cvss_v3": 7.8,
+    "published": "2017-04-12",
+    "affected_software": [
+      "Microsoft Office 2007 SP3",
+      "Microsoft Office 2010 SP2",
+      "Microsoft Office 2013 SP1",
+      "Microsoft Office 2016 RTM"
+    ]
+  },
+  "modes": [
+    {
+      "name": "gen",
+      "description": "Generate malicious file only.",
+      "required_params": ["filename", "docuri", "payloadtype"],
+      "optional_params": ["obfuscate"]
+    },
+    {
+      "name": "exp",
+      "description": "Start exploitation mode (HTTP server delivering payload).",
+      "required_params": ["payloadtype"],
+      "optional_params": ["port", "payloadurl", "payloadlocation", "custom"]
+    }
+  ],
+  "parameters": [
+    {
+      "flag": "-M",
+      "long": "--mode",
+      "argument": "gen|exp",
+      "description": "Operation mode: generate malicious file (gen) or start exploitation server (exp).",
+      "required": true
+    },
+    {
+      "flag": "-w",
+      "long": "--filename",
+      "argument": "<filename.rtf/ppsx>",
+      "description": "Name of malicious RTF/PPSX file to generate (used with gen mode).",
+      "required": false
+    },
+    {
+      "flag": "-u",
+      "long": "--docuri",
+      "argument": "<http://attacker.com/test.hta>",
+      "description": "URL of the HTA/SCT file to embed in the malicious document (used with gen mode).",
+      "required": false
+    },
+    {
+      "flag": "-t",
+      "long": "--payloadtype",
+      "argument": "RTF|PPSX",
+      "description": "Type of file to generate or exploit (default: RTF).",
+      "required": false,
+      "default": "RTF"
+    },
+    {
+      "flag": "-x",
+      "long": "--obfuscate",
+      "argument": "0|1",
+      "description": "Enable obfuscation for RTF generation (RTF only, default 0).",
+      "required": false,
+      "default": 0
+    },
+    {
+      "flag": "-p",
+      "long": "--port",
+      "argument": "<port>",
+      "description": "Local port for HTTP server (default 80).",
+      "required": false,
+      "default": 80
+    },
+    {
+      "flag": "-e",
+      "long": "--payloadurl",
+      "argument": "<http://attacker.com/shell.exe>",
+      "description": "URL of the executable payload to be downloaded and executed on target (used with exp mode).",
+      "required": false
+    },
+    {
+      "flag": "-l",
+      "long": "--payloadlocation",
+      "argument": "</tmp/shell.exe>",
+      "description": "Local path of the executable payload to host (used with exp mode).",
+      "required": false
+    },
+    {
+      "flag": "-H",
+      "long": "--custom",
+      "argument": "</tmp/custom.hta|.sct>",
+      "description": "Local path of a custom HTA/SCT file to deliver instead of generating one (used with exp mode).",
+      "required": false
+    }
+  ],
+  "notes": "The tool generates a malicious RTF/PPSX file containing an embedded OLE link to a remote HTA/SCT file. When opened, Office fetches and executes the HTA/SCT, which can then download and run a payload. The HTTP server serves the HTA/SCT and optionally the payload executable."
+}

@@ -1,0 +1,76 @@
+02-22 19:32:52 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-22 19:32:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-22 19:33:10 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 19:33:10 - INFO - PRODUCT_DIR: ./product_ql
+02-22 19:33:10 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 19:33:10 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 19:33:10 - INFO - 使用预制文件：CVE-2020-0093 (c)
+02-22 19:33:10 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 19:33:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 19:34:08 - INFO - CodeQL运行验证成功！
+02-22 19:34:08 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-22 19:34:10 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-22 19:34:10 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+02-22 19:36:20 - INFO - 检查预制QL文件：CVE-2022-42889
+02-22 19:36:20 - INFO - PRODUCT_DIR: ./product_ql
+02-22 19:36:20 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-22 19:36:20 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-22 19:36:20 - INFO - 使用预制文件：CVE-2022-42889 (java)
+02-22 19:36:20 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 19:36:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 19:36:27 - INFO - CodeQL运行失败，打回重做！
+02-22 19:36:27 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'my-java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'my-java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+02-22 19:36:27 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-22 19:36:40 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 19:36:40 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 19:36:44 - INFO - CodeQL运行失败，打回重做！
+02-22 19:36:44 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'my-java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'my-java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+02-22 19:36:44 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-22 19:36:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 19:36:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 19:37:02 - INFO - CodeQL运行失败，打回重做！
+02-22 19:37:02 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'my-java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'my-java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+02-22 19:37:02 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-22 19:37:14 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 19:37:15 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 19:37:19 - INFO - CodeQL运行失败，打回重做！
+02-22 19:37:19 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'my-java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'my-java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+02-22 19:37:19 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-22 19:37:32 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 19:37:32 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 19:37:38 - INFO - CodeQL运行失败，打回重做！
+02-22 19:37:38 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'my-java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'my-java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+02-22 19:37:38 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-22 19:37:38 - WARNING - CVE-2022-42889 经过 5 次后依然失败
+02-22 19:37:38 - WARNING - CVE-2022-42889 (java) 失败，放弃
+02-22 19:37:38 - INFO - 成功删除：../sarif_output/java/CVE-2022-42889

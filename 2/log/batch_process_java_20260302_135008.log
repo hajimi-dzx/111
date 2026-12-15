@@ -1,0 +1,88 @@
+03-02 13:50:08 - INFO - 找到 27 个Java项目
+03-02 13:50:08 - INFO - 
+=== 处理项目 1/27: CVE-2019-2890 ===
+03-02 13:50:08 - ERROR - 处理 CVE-2019-2890 时出错: name 'result' is not defined
+03-02 13:50:10 - INFO - 
+=== 处理项目 2/27: CVE-2018-2894 ===
+03-02 13:50:10 - ERROR - 处理 CVE-2018-2894 时出错: name 'result' is not defined
+03-02 13:50:12 - INFO - 
+=== 处理项目 3/27: CVE-2016-3510 ===
+03-02 13:50:12 - ERROR - 处理 CVE-2016-3510 时出错: name 'result' is not defined
+03-02 13:50:14 - INFO - 
+=== 处理项目 4/27: CVE-2017-3248 ===
+03-02 13:50:14 - ERROR - 处理 CVE-2017-3248 时出错: name 'result' is not defined
+03-02 13:50:16 - INFO - 
+=== 处理项目 5/27: CVE-2020-14882 ===
+03-02 13:50:16 - ERROR - 处理 CVE-2020-14882 时出错: name 'result' is not defined
+03-02 13:50:18 - INFO - 
+=== 处理项目 6/27: CVE-2019-2729 ===
+03-02 13:50:18 - ERROR - 处理 CVE-2019-2729 时出错: name 'result' is not defined
+03-02 13:50:20 - INFO - 
+=== 处理项目 7/27: CVE-2018-3191 ===
+03-02 13:50:20 - ERROR - 处理 CVE-2018-3191 时出错: name 'result' is not defined
+03-02 13:50:22 - INFO - 
+=== 处理项目 8/27: CVE-2020-2551 ===
+03-02 13:50:22 - ERROR - 处理 CVE-2020-2551 时出错: name 'result' is not defined
+03-02 13:50:24 - INFO - 
+=== 处理项目 9/27: CVE-2020-2555 ===
+03-02 13:50:24 - ERROR - 处理 CVE-2020-2555 时出错: name 'result' is not defined
+03-02 13:50:26 - INFO - 
+=== 处理项目 10/27: CVE-2014-4210 ===
+03-02 13:50:26 - ERROR - 处理 CVE-2014-4210 时出错: name 'result' is not defined
+03-02 13:50:28 - INFO - 
+=== 处理项目 11/27: CVE-2016-0638 ===
+03-02 13:50:28 - ERROR - 处理 CVE-2016-0638 时出错: name 'result' is not defined
+03-02 13:50:30 - INFO - 
+=== 处理项目 12/27: CVE-2022-42889 ===
+03-02 13:50:30 - ERROR - 处理 CVE-2022-42889 时出错: name 'result' is not defined
+03-02 13:50:32 - INFO - 
+=== 处理项目 13/27: CVE-2018-3245 ===
+03-02 13:50:32 - ERROR - 处理 CVE-2018-3245 时出错: name 'result' is not defined
+03-02 13:50:34 - INFO - 
+=== 处理项目 14/27: CVE-2019-2725 ===
+03-02 13:50:34 - ERROR - 处理 CVE-2019-2725 时出错: name 'result' is not defined
+03-02 13:50:36 - INFO - 
+=== 处理项目 15/27: CVE-2018-2628 ===
+03-02 13:50:36 - ERROR - 处理 CVE-2018-2628 时出错: name 'result' is not defined
+03-02 13:50:38 - INFO - 
+=== 处理项目 16/27: CVE-2017-10271 ===
+03-02 13:50:38 - ERROR - 处理 CVE-2017-10271 时出错: name 'result' is not defined
+03-02 13:50:40 - INFO - 
+=== 处理项目 17/27: CVE-2021-21985 ===
+03-02 13:50:40 - ERROR - 处理 CVE-2021-21985 时出错: name 'result' is not defined
+03-02 13:50:42 - INFO - 
+=== 处理项目 18/27: CVE-2021-44228 ===
+03-02 13:50:42 - ERROR - 处理 CVE-2021-44228 时出错: name 'result' is not defined
+03-02 13:50:44 - INFO - 
+=== 处理项目 19/27: CVE-2021-21972 ===
+03-02 13:50:44 - ERROR - 处理 CVE-2021-21972 时出错: name 'result' is not defined
+03-02 13:50:46 - INFO - 
+=== 处理项目 20/27: CVE-2018-3252 ===
+03-02 13:50:46 - ERROR - 处理 CVE-2018-3252 时出错: name 'result' is not defined
+03-02 13:50:48 - INFO - 
+=== 处理项目 21/27: CVE-2020-2883 ===
+03-02 13:50:48 - ERROR - 处理 CVE-2020-2883 时出错: name 'result' is not defined
+03-02 13:50:50 - INFO - 
+=== 处理项目 22/27: CVE-2019-2888 ===
+03-02 13:50:50 - ERROR - 处理 CVE-2019-2888 时出错: name 'result' is not defined
+03-02 13:50:52 - INFO - 
+=== 处理项目 23/27: CVE-2018-2893 ===
+03-02 13:50:52 - ERROR - 处理 CVE-2018-2893 时出错: name 'result' is not defined
+03-02 13:50:54 - INFO - 
+=== 处理项目 24/27: CVE-2020-14883 ===
+03-02 13:50:54 - ERROR - 处理 CVE-2020-14883 时出错: name 'result' is not defined
+03-02 13:50:56 - INFO - 
+=== 处理项目 25/27: CVE-2017-3506 ===
+03-02 13:50:56 - ERROR - 处理 CVE-2017-3506 时出错: name 'result' is not defined
+03-02 13:50:58 - INFO - 
+=== 处理项目 26/27: CVE-2019-2618 ===
+03-02 13:50:58 - ERROR - 处理 CVE-2019-2618 时出错: name 'result' is not defined
+03-02 13:51:00 - INFO - 
+=== 处理项目 27/27: CVE-2020-14750 ===
+03-02 13:51:00 - ERROR - 处理 CVE-2020-14750 时出错: name 'result' is not defined
+03-02 13:51:00 - INFO - 报告已生成: ../sarif_output/java/batch_process_report.txt
+03-02 13:51:00 - INFO - 总项目数: 27
+03-02 13:51:00 - INFO - 成功数: 0
+03-02 13:51:00 - INFO - 失败数: 27
+03-02 13:51:00 - INFO - 成功率: 0.00%
+03-02 13:51:00 - INFO - 总耗时: 52.07 秒

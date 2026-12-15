@@ -1,0 +1,85 @@
+02-22 18:02:32 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-22 18:02:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-22 18:02:51 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:02:51 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:02:51 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:02:51 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:03:05 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:03:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:03:36 - INFO - CodeQL运行失败，打回重做！
+02-22 18:03:36 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type DataFlow::CallNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:20,29-47)
+ERROR: could not resolve type PtrDereferenceExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,12-30)
+
+02-22 18:03:36 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:03:45 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:03:45 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:04:17 - INFO - CodeQL运行失败，打回重做！
+02-22 18:04:17 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: no viable parse for input 'UnaryOperation::Dereference and', expecting one of : 'any', 'avg', 'boolean', 'count', 'date', 'false', 'float', 'int', 'max', 'min', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '(', '[', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,26-40)
+ERROR: extraneous input 'and' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,54-57)
+ERROR: unexpected input '.' expecting one of: '=', '(' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:32,11-12)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:40,1-2)
+ERROR: getACall() cannot be resolved for type Function::Function (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:20,27-35)
+ERROR: could not resolve module UnaryOperation (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,26-40)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,54-32,11)
+WARNING: unused variable 'result' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,26-53)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:37,13-33)
+ERROR: default predicate DataFlow::Configs<Location::Location, DataFlowImplSpecific::CppDataFlow>::ConfigSig[CVE-2020-0093::ExifConfig]::isAdditionalFlowStep(Node node1, Node node2) conflicts with predicate isAdditionalFlowStep(Node node1, Node node2) from CVE-2020-0093.ql:37 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:16,30-49)
+
+02-22 18:04:17 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:04:25 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:04:25 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:04:54 - INFO - CodeQL运行失败，打回重做！
+02-22 18:04:54 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: no viable parse for input 'UnaryOperation::Dereference and', expecting one of : 'any', 'avg', 'boolean', 'count', 'date', 'false', 'float', 'int', 'max', 'min', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '(', '[', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-40)
+ERROR: extraneous input 'and' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,54-57)
+ERROR: unexpected input '.' expecting one of: '=', '(' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,11-12)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:38,1-2)
+ERROR: could not resolve module UnaryOperation (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-40)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,54-31,11)
+WARNING: unused variable 'result' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-53)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:35,13-33)
+ERROR: default predicate DataFlow::Configs<Location::Location, DataFlowImplSpecific::CppDataFlow>::ConfigSig[CVE-2020-0093::ExifConfig]::isAdditionalFlowStep(Node node1, Node node2) conflicts with predicate isAdditionalFlowStep(Node node1, Node node2) from CVE-2020-0093.ql:35 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:16,30-49)
+
+02-22 18:04:54 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:05:03 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:05:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:05:29 - INFO - CodeQL运行失败，打回重做！
+02-22 18:05:29 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: getOpcode() cannot be resolved for type Expr::UnaryOperation (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,10-19)
+
+02-22 18:05:29 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:05:37 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:05:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:06:03 - INFO - CodeQL运行失败，打回重做！
+02-22 18:06:03 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: no viable parse for input 'UnaryOperation::Deref and', expecting one of : 'any', 'avg', 'boolean', 'count', 'date', 'false', 'float', 'int', 'max', 'min', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '(', '[', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-40)
+ERROR: extraneous input 'and' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,48-51)
+ERROR: unexpected input '.' expecting one of: '=', '(' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:31,11-12)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,1-2)
+ERROR: could not resolve module UnaryOperation (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-40)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,48-31,11)
+WARNING: unused variable 'result' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:30,26-47)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:35,13-33)
+WARNING: unused predicate 'isBarrier' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,13-22)
+ERROR: default predicate DataFlow::Configs<Location::Location, DataFlowImplSpecific::CppDataFlow>::ConfigSig[CVE-2020-0093::ExifConfig]::isAdditionalFlowStep(Node node1, Node node2) conflicts with predicate isAdditionalFlowStep(Node node1, Node node2) from CVE-2020-0093.ql:35 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:16,30-49)
+ERROR: default predicate DataFlow::Configs<Location::Location, DataFlowImplSpecific::CppDataFlow>::ConfigSig[CVE-2020-0093::ExifConfig]::isBarrier(Node node) conflicts with predicate isBarrier(Node node) from CVE-2020-0093.ql:39 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:16,30-49)
+
+02-22 18:06:03 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:06:03 - WARNING - CVE-2020-0093 经过 5 次后依然失败
+02-22 18:06:03 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:06:03 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:06:03 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:06:03 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:06:03 - INFO - 尝试使用预制文件：CVE-2020-0093
+02-22 18:06:03 - INFO - 已使用预制QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:06:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:06:53 - INFO - 使用预制文件CodeQL运行验证成功！
+02-22 18:06:53 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-22 18:06:53 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）

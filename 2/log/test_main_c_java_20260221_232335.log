@@ -1,0 +1,123 @@
+02-21 23:23:38 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-21 23:23:38 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-21 23:23:56 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 23:23:56 - INFO - PRODUCT_DIR: ./product_ql
+02-21 23:23:56 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 23:23:56 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-21 23:24:14 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:24:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:24:44 - INFO - CodeQL运行失败，打回重做！
+02-21 23:24:44 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:15,8-27)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,34-62)
+ERROR: getFunction() cannot be resolved for type Variable::Variable (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:49,9-20)
+ERROR: could not resolve type PointerArithmeticExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,12-33)
+ERROR: getRightOperand() cannot be resolved for type Assignment::AssignExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:69,27-42)
+ERROR: getLeftOperand() cannot be resolved for type Assignment::AssignExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:70,27-41)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:76,3-21)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:76,30-48)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:54,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:61,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:61,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:54,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:61,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:24:44 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:24:58 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:24:58 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:25:27 - INFO - CodeQL运行失败，打回重做！
+02-21 23:25:27 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: no viable parse for input 'UnaryOperation::Dereference and', expecting one of : 'any', 'avg', 'boolean', 'count', 'date', 'false', 'float', 'int', 'max', 'min', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '(', '[', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:33,26-40)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:37,1-2)
+ERROR: no viable parse for input 'BinaryOperation::Add or', expecting one of : 'any', 'avg', 'boolean', 'count', 'date', 'false', 'float', 'int', 'max', 'min', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '(', '[', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:65,26-41)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:78,1-2)
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:15,8-27)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,34-62)
+ERROR: getEnclosingFunction() cannot be resolved for type Variable::Variable (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,9-29)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:81,3-21)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:81,30-48)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,66-74)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,59-64)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,81-86)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:25:27 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:25:42 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:25:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:26:11 - INFO - CodeQL运行失败，打回重做！
+02-21 23:26:11 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,34-62)
+ERROR: getFunction() cannot be resolved for type Variable::Variable (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,9-20)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,3-21)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,30-48)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:15,8-16)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:26:11 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:26:24 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:26:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:26:54 - INFO - CodeQL运行失败，打回重做！
+02-21 23:26:54 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:15,8-27)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,34-62)
+ERROR: getEnclosingFunction() cannot be resolved for type Variable::Variable (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,9-29)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,30-48)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,57-75)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:26:54 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:27:08 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:27:08 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:27:37 - INFO - CodeQL运行失败，打回重做！
+02-21 23:27:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:39,34-62)
+ERROR: getFunction() cannot be resolved for type Variable::Variable (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,9-20)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:15,8-16)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,66-74)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,30-38)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:80,53-61)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:55,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:62,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:27:37 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:27:37 - WARNING - CVE-2020-0093 经过 5 次后依然失败，放弃
+02-21 23:27:37 - INFO - 成功删除：../sarif_output/c/CVE-2020-0093
+02-21 23:27:37 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）

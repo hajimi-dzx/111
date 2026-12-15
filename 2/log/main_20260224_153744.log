@@ -1,0 +1,153 @@
+02-24 15:37:45 - INFO - 待预处理项目：15
+02-24 15:37:47 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-24 15:37:47 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+02-24 15:39:59 - INFO - 检查预制QL文件：CVE-2022-42889
+02-24 15:39:59 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:39:59 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-24 15:39:59 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-24 15:39:59 - INFO - 使用预制文件：CVE-2022-42889 (java)
+02-24 15:39:59 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 15:39:59 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 15:40:40 - INFO - CodeQL运行验证成功！
+02-24 15:40:40 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2022-42889
+02-24 15:40:42 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+02-24 15:40:42 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite --build-mode=none
+02-24 15:40:49 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-21985/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-24 15:40:49 - INFO - 成功删除：./codeql_db/CVE-2021-21985
+02-24 15:40:51 - INFO - 创建数据库：./codeql_db/CVE-2021-44228
+02-24 15:40:51 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-44228 --language java --source-root ../qwb_targets1/java/CVE-2021-44228/source_code --overwrite --build-mode=none
+02-24 15:40:57 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-44228/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-24 15:40:57 - INFO - 成功删除：./codeql_db/CVE-2021-44228
+02-24 15:40:57 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-24 15:40:59 - INFO - 创建数据库：./codeql_db/CVE-2025-47789
+02-24 15:40:59 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-47789 --language python --source-root ../qwb_targets1/python/CVE-2025-47789/source_code --overwrite --build-mode=none
+02-24 15:41:57 - INFO - 检查预制QL文件：CVE-2025-47789
+02-24 15:41:57 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:41:57 - INFO - 检查文件：./product_ql/CVE-2025-47789.ql
+02-24 15:41:57 - INFO - 找到预制QL文件：./product_ql/CVE-2025-47789.ql
+02-24 15:41:57 - INFO - 使用预制文件：CVE-2025-47789 (python)
+02-24 15:41:57 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-24 15:41:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-24 15:42:53 - INFO - CodeQL运行验证成功！
+02-24 15:42:53 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-47789
+02-24 15:42:55 - INFO - 创建数据库：./codeql_db/CVE-2024-8412
+02-24 15:42:55 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-8412 --language python --source-root ../qwb_targets1/python/CVE-2024-8412/source_code --overwrite --build-mode=none
+02-24 15:43:14 - INFO - 检查预制QL文件：CVE-2024-8412
+02-24 15:43:14 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:43:14 - INFO - 检查文件：./product_ql/CVE-2024-8412.ql
+02-24 15:43:14 - INFO - 找到预制QL文件：./product_ql/CVE-2024-8412.ql
+02-24 15:43:14 - INFO - 使用预制文件：CVE-2024-8412 (python)
+02-24 15:43:14 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2024-8412/CVE-2024-8412.ql
+02-24 15:43:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-8412 ./queries/python/CVE-2024-8412.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-8412/CVE-2024-8412.sarif --no-group-results
+02-24 15:43:42 - INFO - CodeQL运行验证成功！
+02-24 15:43:42 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-8412
+02-24 15:43:44 - INFO - 创建数据库：./codeql_db/CVE-2024-7099
+02-24 15:43:44 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-7099 --language python --source-root ../qwb_targets1/python/CVE-2024-7099/source_code --overwrite --build-mode=none
+02-24 15:44:10 - INFO - 检查预制QL文件：CVE-2024-7099
+02-24 15:44:10 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:44:10 - INFO - 检查文件：./product_ql/CVE-2024-7099.ql
+02-24 15:44:10 - INFO - 找到预制QL文件：./product_ql/CVE-2024-7099.ql
+02-24 15:44:10 - INFO - 使用预制文件：CVE-2024-7099 (python)
+02-24 15:44:10 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2024-7099/CVE-2024-7099.ql
+02-24 15:44:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-7099 ./queries/python/CVE-2024-7099.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-7099/CVE-2024-7099.sarif --no-group-results
+02-24 15:44:43 - INFO - CodeQL运行验证成功！
+02-24 15:44:43 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-7099
+02-24 15:44:45 - INFO - 创建数据库：./codeql_db/CVE-2025-54381
+02-24 15:44:45 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-54381 --language python --source-root ../qwb_targets1/python/CVE-2025-54381/source_code --overwrite --build-mode=none
+02-24 15:45:26 - INFO - 检查预制QL文件：CVE-2025-54381
+02-24 15:45:26 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:45:26 - INFO - 检查文件：./product_ql/CVE-2025-54381.ql
+02-24 15:45:26 - INFO - 找到预制QL文件：./product_ql/CVE-2025-54381.ql
+02-24 15:45:26 - INFO - 使用预制文件：CVE-2025-54381 (python)
+02-24 15:45:26 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-54381/CVE-2025-54381.ql
+02-24 15:45:26 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-54381 ./queries/python/CVE-2025-54381.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54381/CVE-2025-54381.sarif --no-group-results
+02-24 15:46:07 - INFO - CodeQL运行验证成功！
+02-24 15:46:07 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54381
+02-24 15:46:09 - INFO - 创建数据库：./codeql_db/CVE-2025-46725
+02-24 15:46:09 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-46725 --language python --source-root ../qwb_targets1/python/CVE-2025-46725/source_code --overwrite --build-mode=none
+02-24 15:46:52 - INFO - 检查预制QL文件：CVE-2025-46725
+02-24 15:46:52 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:46:52 - INFO - 检查文件：./product_ql/CVE-2025-46725.ql
+02-24 15:46:52 - INFO - 找到预制QL文件：./product_ql/CVE-2025-46725.ql
+02-24 15:46:52 - INFO - 使用预制文件：CVE-2025-46725 (python)
+02-24 15:46:52 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-46725/CVE-2025-46725.ql
+02-24 15:46:52 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-46725 ./queries/python/CVE-2025-46725.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-46725/CVE-2025-46725.sarif --no-group-results
+02-24 15:47:36 - INFO - CodeQL运行验证成功！
+02-24 15:47:36 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-46725
+02-24 15:47:38 - INFO - 创建数据库：./codeql_db/CVE-2024-10940
+02-24 15:47:38 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-10940 --language python --source-root ../qwb_targets1/python/CVE-2024-10940/source_code --overwrite --build-mode=none
+02-24 15:51:08 - INFO - 检查预制QL文件：CVE-2024-10940
+02-24 15:51:08 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:51:08 - INFO - 检查文件：./product_ql/CVE-2024-10940.ql
+02-24 15:51:08 - INFO - 找到预制QL文件：./product_ql/CVE-2024-10940.ql
+02-24 15:51:08 - INFO - 使用预制文件：CVE-2024-10940 (python)
+02-24 15:51:08 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2024-10940/CVE-2024-10940.ql
+02-24 15:51:08 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-10940 ./queries/python/CVE-2024-10940.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-10940/CVE-2024-10940.sarif --no-group-results
+02-24 15:53:50 - INFO - CodeQL运行验证成功！
+02-24 15:53:50 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-10940
+02-24 15:53:52 - INFO - 创建数据库：./codeql_db/CVE-2025-54802
+02-24 15:53:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-54802 --language python --source-root ../qwb_targets1/python/CVE-2025-54802/source_code --overwrite --build-mode=none
+02-24 15:54:24 - INFO - 检查预制QL文件：CVE-2025-54802
+02-24 15:54:24 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:54:24 - INFO - 检查文件：./product_ql/CVE-2025-54802.ql
+02-24 15:54:24 - INFO - 找到预制QL文件：./product_ql/CVE-2025-54802.ql
+02-24 15:54:24 - INFO - 使用预制文件：CVE-2025-54802 (python)
+02-24 15:54:24 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-54802/CVE-2025-54802.ql
+02-24 15:54:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-54802 ./queries/python/CVE-2025-54802.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54802/CVE-2025-54802.sarif --no-group-results
+02-24 15:55:00 - INFO - CodeQL运行验证成功！
+02-24 15:55:00 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54802
+02-24 15:55:02 - INFO - 创建数据库：./codeql_db/CVE-2022-22817
+02-24 15:55:02 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-22817 --language python --source-root ../qwb_targets1/python/CVE-2022-22817/source_code --overwrite --build-mode=none
+02-24 15:55:33 - INFO - 检查预制QL文件：CVE-2022-22817
+02-24 15:55:33 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:55:33 - INFO - 检查文件：./product_ql/CVE-2022-22817.ql
+02-24 15:55:33 - INFO - 找到预制QL文件：./product_ql/CVE-2022-22817.ql
+02-24 15:55:33 - INFO - 使用预制文件：CVE-2022-22817 (python)
+02-24 15:55:33 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2022-22817/CVE-2022-22817.ql
+02-24 15:55:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-22817 ./queries/python/CVE-2022-22817.ql --format=sarif-latest --output=../sarif_output/python/CVE-2022-22817/CVE-2022-22817.sarif --no-group-results
+02-24 15:56:12 - INFO - CodeQL运行验证成功！
+02-24 15:56:12 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2022-22817
+02-24 15:56:14 - INFO - 创建数据库：./codeql_db/CVE-2000-0973
+02-24 15:56:14 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2000-0973 --language c --source-root ../qwb_targets1/c/CVE-2000-0973/source_code --overwrite --build-mode=none
+02-24 15:56:23 - INFO - 检查预制QL文件：CVE-2000-0973
+02-24 15:56:23 - INFO - PRODUCT_DIR: ./product_ql
+02-24 15:56:23 - INFO - 检查文件：./product_ql/CVE-2000-0973.ql
+02-24 15:56:23 - INFO - 找到预制QL文件：./product_ql/CVE-2000-0973.ql
+02-24 15:56:23 - INFO - 使用预制文件：CVE-2000-0973 (c)
+02-24 15:56:23 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2000-0973/CVE-2000-0973.ql
+02-24 15:56:23 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2000-0973 ./queries/c/CVE-2000-0973.ql --format=sarif-latest --output=../sarif_output/c/CVE-2000-0973/CVE-2000-0973.sarif --no-group-results
+02-24 15:56:58 - INFO - CodeQL运行验证成功！
+02-24 15:56:58 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2000-0973
+02-24 15:57:00 - INFO - 创建数据库：./codeql_db/CVE-2014-0160
+02-24 15:57:00 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-0160 --language c --source-root ../qwb_targets1/c/CVE-2014-0160/source_code --overwrite --build-mode=none
+02-24 16:00:04 - INFO - 检查预制QL文件：CVE-2014-0160
+02-24 16:00:04 - INFO - PRODUCT_DIR: ./product_ql
+02-24 16:00:04 - INFO - 检查文件：./product_ql/CVE-2014-0160.ql
+02-24 16:00:04 - INFO - 找到预制QL文件：./product_ql/CVE-2014-0160.ql
+02-24 16:00:04 - INFO - 使用预制文件：CVE-2014-0160 (c)
+02-24 16:00:04 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2014-0160/CVE-2014-0160.ql
+02-24 16:00:04 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-0160 ./queries/c/CVE-2014-0160.ql --format=sarif-latest --output=../sarif_output/c/CVE-2014-0160/CVE-2014-0160.sarif --no-group-results
+02-24 16:04:12 - INFO - CodeQL运行验证成功！
+02-24 16:04:12 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2014-0160
+02-24 16:04:14 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-24 16:04:14 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-24 16:04:33 - INFO - 检查预制QL文件：CVE-2020-0093
+02-24 16:04:33 - INFO - PRODUCT_DIR: ./product_ql
+02-24 16:04:33 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-24 16:04:33 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-24 16:04:33 - INFO - 使用预制文件：CVE-2020-0093 (c)
+02-24 16:04:33 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-24 16:04:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-24 16:05:28 - INFO - CodeQL运行验证成功！
+02-24 16:05:28 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-24 16:05:28 - INFO - 成功：12，失败：3

@@ -1,0 +1,184 @@
+02-12 23:27:02 - INFO - 待预处理项目：15
+02-12 23:27:09 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:27:09 - INFO - 检查预制QL文件：CVE-2022-42889
+02-12 23:27:09 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:27:09 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-12 23:27:09 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-12 23:27:09 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-12 23:27:28 - INFO - CodeQL运行失败，打回重做！
+02-12 23:27:28 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:5,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:6,8-42)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:7,8-47)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:67,22-35)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:57,33-41)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:58,22-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:59,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,55-63)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:10,37-45)
+ERROR: could not resolve type Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:12,12-18)
+ERROR: could not resolve type Parameter (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:12,22-31)
+ERROR: asExpr() cannot be resolved for type PublicStringParameter.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:17,12-18)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:23,36-44)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:25,12-22)
+ERROR: asExpr() cannot be resolved for type ScriptEngineEvalSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:28,12-18)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:34,21-29)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:34,42-50)
+ERROR: could not resolve type AssignExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:36,10-20)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:42,10-20)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:48,10-20)
+ERROR: could not resolve type Expr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:48,29-33)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:70,6-14)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:70,26-34)
+ERROR: could not resolve module MyTaintFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:71,7-18)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:58,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:59,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,13-33)
+
+02-12 23:27:28 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-12 23:27:28 - WARNING - 非python，跳过
+02-12 23:27:28 - WARNING - 大模型接口出错，返回空
+02-12 23:27:28 - WARNING - CVE-2022-42889 经过 5 次后依然失败，放弃
+02-12 23:27:28 - INFO - 成功删除：../sarif_output/java/CVE-2022-42889
+02-12 23:27:35 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+02-12 23:27:35 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite --build-mode=none
+02-12 23:27:52 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-21985/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-12 23:27:52 - INFO - 成功删除：./codeql_db/CVE-2021-21985
+02-12 23:27:52 - ERROR - 项目 CVE-2021-44228 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 23:27:52 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 23:28:00 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:28:00 - INFO - 检查预制QL文件：CVE-2025-47789
+02-12 23:28:00 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:28:00 - INFO - 检查文件：./product_ql/CVE-2025-47789.ql
+02-12 23:28:00 - INFO - 找到预制QL文件：./product_ql/CVE-2025-47789.ql
+02-12 23:28:00 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-12 23:32:07 - INFO - CodeQL运行失败，打回重做！
+02-12 23:32:07 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+[1/1 comp 2m41s] Compiled /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+Starting evaluation of my-python/CVE-2025-47789.ql.
+[1/1 eval 1m4s] Evaluation done; writing results to my-python/CVE-2025-47789.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: ./queries/python/CVE-2025-47789.ql is not a .ql file, .qls file, a directory, or a query pack specification.
+
+02-12 23:33:50 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-12 23:34:00 - INFO - CodeQL运行失败，打回重做！
+02-12 23:34:00 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2025-47789/db-python/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:34:00 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-12 23:35:25 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-12 23:35:45 - INFO - CodeQL运行验证成功！
+02-12 23:35:45 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-47789
+02-12 23:35:48 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:35:48 - INFO - 检查预制QL文件：CVE-2024-8412
+02-12 23:35:48 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:35:48 - INFO - 检查文件：./product_ql/CVE-2024-8412.ql
+02-12 23:35:48 - INFO - 找到预制QL文件：./product_ql/CVE-2024-8412.ql
+02-12 23:35:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-8412 ./queries/python/CVE-2024-8412.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-8412/CVE-2024-8412.sarif --no-group-results
+02-12 23:36:16 - INFO - CodeQL运行验证成功！
+02-12 23:36:16 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-8412
+02-12 23:36:22 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:36:22 - INFO - 检查预制QL文件：CVE-2024-7099
+02-12 23:36:22 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:36:22 - INFO - 检查文件：./product_ql/CVE-2024-7099.ql
+02-12 23:36:22 - INFO - 找到预制QL文件：./product_ql/CVE-2024-7099.ql
+02-12 23:36:22 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-7099 ./queries/python/CVE-2024-7099.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-7099/CVE-2024-7099.sarif --no-group-results
+02-12 23:36:47 - INFO - CodeQL运行验证成功！
+02-12 23:36:47 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-7099
+02-12 23:36:52 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:36:52 - INFO - 检查预制QL文件：CVE-2025-54381
+02-12 23:36:52 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:36:52 - INFO - 检查文件：./product_ql/CVE-2025-54381.ql
+02-12 23:36:52 - INFO - 找到预制QL文件：./product_ql/CVE-2025-54381.ql
+02-12 23:36:52 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-54381 ./queries/python/CVE-2025-54381.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54381/CVE-2025-54381.sarif --no-group-results
+02-12 23:37:20 - INFO - CodeQL运行验证成功！
+02-12 23:37:20 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54381
+02-12 23:37:24 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:37:24 - INFO - 检查预制QL文件：CVE-2025-46725
+02-12 23:37:24 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:37:24 - INFO - 检查文件：./product_ql/CVE-2025-46725.ql
+02-12 23:37:24 - INFO - 找到预制QL文件：./product_ql/CVE-2025-46725.ql
+02-12 23:37:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-46725 ./queries/python/CVE-2025-46725.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-46725/CVE-2025-46725.sarif --no-group-results
+02-12 23:37:53 - INFO - CodeQL运行验证成功！
+02-12 23:37:53 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-46725
+02-12 23:37:57 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:37:57 - INFO - 检查预制QL文件：CVE-2024-10940
+02-12 23:37:57 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:37:57 - INFO - 检查文件：./product_ql/CVE-2024-10940.ql
+02-12 23:37:57 - INFO - 找到预制QL文件：./product_ql/CVE-2024-10940.ql
+02-12 23:37:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-10940 ./queries/python/CVE-2024-10940.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-10940/CVE-2024-10940.sarif --no-group-results
+02-12 23:38:10 - INFO - CodeQL运行失败，打回重做！
+02-12 23:38:10 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2024-10940/db-python/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:38:10 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+02-12 23:41:15 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-10940 ./queries/python/CVE-2024-10940.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-10940/CVE-2024-10940.sarif --no-group-results
+02-12 23:41:20 - INFO - CodeQL运行失败，打回重做！
+02-12 23:41:20 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2024-10940/db-python/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:41:20 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+02-12 23:43:01 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-10940 ./queries/python/CVE-2024-10940.ql --format=sarif-latest --output=../sarif_output/python/CVE-2024-10940/CVE-2024-10940.sarif --no-group-results
+02-12 23:43:23 - INFO - CodeQL运行验证成功！
+02-12 23:43:23 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2024-10940
+02-12 23:43:26 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:43:26 - INFO - 检查预制QL文件：CVE-2025-54802
+02-12 23:43:26 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:43:26 - INFO - 检查文件：./product_ql/CVE-2025-54802.ql
+02-12 23:43:26 - INFO - 找到预制QL文件：./product_ql/CVE-2025-54802.ql
+02-12 23:43:26 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-54802 ./queries/python/CVE-2025-54802.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54802/CVE-2025-54802.sarif --no-group-results
+02-12 23:43:33 - INFO - CodeQL运行失败，打回重做！
+02-12 23:43:33 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2025-54802/db-python/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:43:33 - INFO - 成功删除：./queries/python/CVE-2025-54802.ql
+02-12 23:46:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-54802 ./queries/python/CVE-2025-54802.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54802/CVE-2025-54802.sarif --no-group-results
+02-12 23:46:50 - INFO - CodeQL运行验证成功！
+02-12 23:46:50 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54802
+02-12 23:46:56 - INFO - 数据库已存在，且覆写设置为False，跳过
+02-12 23:46:56 - INFO - 检查预制QL文件：CVE-2022-22817
+02-12 23:46:56 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:46:56 - INFO - 检查文件：./product_ql/CVE-2022-22817.ql
+02-12 23:46:56 - INFO - 找到预制QL文件：./product_ql/CVE-2022-22817.ql
+02-12 23:46:56 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-22817 ./queries/python/CVE-2022-22817.ql --format=sarif-latest --output=../sarif_output/python/CVE-2022-22817/CVE-2022-22817.sarif --no-group-results
+02-12 23:47:09 - INFO - CodeQL运行失败，打回重做！
+02-12 23:47:09 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-22817/db-python/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:47:09 - INFO - 成功删除：./queries/python/CVE-2022-22817.ql
+02-12 23:48:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-22817 ./queries/python/CVE-2022-22817.ql --format=sarif-latest --output=../sarif_output/python/CVE-2022-22817/CVE-2022-22817.sarif --no-group-results
+02-12 23:48:49 - INFO - CodeQL运行验证成功！
+02-12 23:48:49 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2022-22817
+02-12 23:48:53 - INFO - 创建数据库：./codeql_db/CVE-2000-0973
+02-12 23:48:53 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2000-0973 --language c --source-root ../qwb_targets1/c/CVE-2000-0973/source_code --overwrite --build-mode=none
+02-12 23:49:12 - INFO - 检查预制QL文件：CVE-2000-0973
+02-12 23:49:12 - INFO - PRODUCT_DIR: ./product_ql
+02-12 23:49:12 - INFO - 检查文件：./product_ql/CVE-2000-0973.ql
+02-12 23:49:12 - INFO - 找到预制QL文件：./product_ql/CVE-2000-0973.ql
+02-12 23:49:12 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2000-0973 ./queries/c/CVE-2000-0973.ql --format=sarif-latest --output=../sarif_output/c/CVE-2000-0973/CVE-2000-0973.sarif --no-group-results
+02-12 23:49:24 - INFO - CodeQL运行失败，打回重做！
+02-12 23:49:24 - INFO - Message:Running queries.
+A fatal error occurred: Error initializing the IMB disk cache: the cache directory is already locked by another running process. Only one instance of the IMB can access a cache directory at a time. The lock file is located at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2000-0973/db-cpp/default/cache/.lock
+(eventual cause: OverlappingFileLockException)
+
+02-12 23:49:24 - INFO - 成功删除：./queries/c/CVE-2000-0973.ql
+02-12 23:49:24 - WARNING - 非python，跳过
+02-12 23:49:24 - WARNING - 大模型接口出错，返回空
+02-12 23:49:24 - WARNING - CVE-2000-0973 经过 5 次后依然失败，放弃
+02-12 23:49:24 - INFO - 成功删除：../sarif_output/c/CVE-2000-0973
+02-12 23:49:30 - INFO - 创建数据库：./codeql_db/CVE-2014-0160
+02-12 23:49:30 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-0160 --language c --source-root ../qwb_targets1/c/CVE-2014-0160/source_code --overwrite --build-mode=none

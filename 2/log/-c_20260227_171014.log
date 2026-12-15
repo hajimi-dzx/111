@@ -1,0 +1,28 @@
+02-27 17:10:18 - INFO - 创建数据库：./codeql_db/ceshi
+02-27 17:10:18 - DEBUG - /usr/bin/codeql database create ./codeql_db/ceshi --language python --source-root ../qwb_targets1/python/ceshi/source_code --overwrite --build-mode=none
+02-27 17:10:27 - INFO - 检查预制QL文件：ceshi
+02-27 17:10:27 - INFO - PRODUCT_DIR: ./product_ql
+02-27 17:10:27 - INFO - 检查文件：./product_ql/ceshi.ql
+02-27 17:10:27 - INFO - 检查文件：./product_ql/ceshi.ql
+02-27 17:10:27 - INFO - 检查文件：./product_ql/CESHI.ql
+02-27 17:10:27 - WARNING - 未找到预制QL文件：ceshi
+02-27 17:10:27 - INFO - 使用AI生成：ceshi (python)
+02-27 17:10:29 - INFO - 索引构建完成，共 3 个文档
+02-27 17:10:29 - INFO - RAG系统加载完成，共 3 个文档
+02-27 17:10:29 - INFO - 检测到漏洞类型: general
+02-27 17:10:35 - INFO - 已生成QL文件并保存到：../sarif_output/python/ceshi/ceshi.ql
+02-27 17:10:35 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/ceshi ./queries/python/ceshi.ql --format=sarif-latest --output=../sarif_output/python/ceshi/ceshi.sarif --no-group-results
+02-27 17:11:52 - INFO - CodeQL运行失败，打回重做！
+02-27 17:11:52 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/ceshi.ql.
+[1/1 comp 1m1s] Compiled /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/ceshi.ql.
+Starting evaluation of my-python/ceshi.ql.
+[1/1 eval 5.2s] Evaluation done; writing results to my-python/ceshi.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/ceshi/results/my-python/ceshi.bqrs.
+Error was: Cannot process query metadata for a query without the '@kind' metadata property. To learn more, see https://codeql.github.com/docs/writing-codeql-queries/metadata-for-codeql-queries/ [NO_KIND_SPECIFIED]
+
+02-27 17:11:52 - INFO - 成功删除：./queries/python/ceshi.ql
+02-27 17:13:07 - INFO - 已生成QL文件并保存到：../sarif_output/python/ceshi/ceshi.ql
+02-27 17:13:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/ceshi ./queries/python/ceshi.ql --format=sarif-latest --output=../sarif_output/python/ceshi/ceshi.sarif --no-group-results

@@ -1,0 +1,17 @@
+03-02 13:10:47 - INFO - 创建数据库：./codeql_db/test11
+03-02 13:10:47 - DEBUG - /usr/bin/codeql database create ./codeql_db/test11 --language python --source-root ../qwb_targets1/python/test11/source_code --overwrite --build-mode=none
+03-02 13:10:55 - INFO - 检查预制QL文件：test11
+03-02 13:10:55 - INFO - PRODUCT_DIR: ./product_ql
+03-02 13:10:55 - INFO - 检查文件：./product_ql/test11.ql
+03-02 13:10:55 - INFO - 检查文件：./product_ql/test11.ql
+03-02 13:10:55 - INFO - 检查文件：./product_ql/TEST11.ql
+03-02 13:10:55 - WARNING - 未找到预制QL文件：test11
+03-02 13:10:55 - INFO - 使用AI生成：test11 (python)
+03-02 13:10:55 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 13:10:55 - INFO - 为 test11 生成QL查询，漏洞类型: SqlInjectionFlow
+03-02 13:10:55 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-02 13:10:55 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 13:11:03 - INFO - 已生成QL文件并保存到：../sarif_output/python/test11/test11.ql
+03-02 13:11:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/test11 ./queries/python/test11.ql --format=sarif-latest --output=../sarif_output/python/test11/test11.sarif --no-group-results
+03-02 13:12:17 - INFO - CodeQL运行验证成功！
+03-02 13:12:17 - INFO - 结果和QL文件已保存在../sarif_output/python/test11

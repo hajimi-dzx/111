@@ -1,0 +1,6 @@
+02-21 22:48:10 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-21 22:48:10 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-21 22:48:50 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 22:48:50 - INFO - PRODUCT_DIR: ./product_ql
+02-21 22:48:50 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 22:48:50 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql

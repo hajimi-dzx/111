@@ -1,0 +1,38 @@
+02-25 17:30:25 - INFO - 创建数据库：./codeql_db/CVE-2020-2555
+02-25 17:30:25 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2555 --language java --source-root ../qwb_targets1/java/CVE-2020-2555/source_code --overwrite --build-mode=none
+02-25 17:31:18 - INFO - 检查预制QL文件：CVE-2020-2555
+02-25 17:31:18 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:31:18 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+02-25 17:31:18 - INFO - 检查文件：./product_ql/cve-2020-2555.ql
+02-25 17:31:18 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+02-25 17:31:18 - WARNING - 未找到预制QL文件：CVE-2020-2555
+02-25 17:31:18 - INFO - 使用AI生成：CVE-2020-2555 (java)
+02-25 17:31:36 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+02-25 17:31:36 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+02-25 17:32:21 - INFO - CodeQL运行失败，打回重做！
+02-25 17:32:21 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:3,8-51)
+ERROR: could not resolve module T3DeserializationFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:56,8-29)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:55,32-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:17,43-51)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:18,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:24,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:27,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:29,12-24)
+ERROR: getACall() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:39,25-33)
+ERROR: getACall() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:45,25-33)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:49,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:49,57-65)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:51,5-18)
+ERROR: could not resolve module T3DeserializationFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:58,6-27)
+ERROR: could not resolve module T3DeserializationFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:58,46-67)
+ERROR: could not resolve module T3DeserializationFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:59,7-28)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:27,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:49,13-34)
+
+02-25 17:32:21 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+02-25 17:32:36 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+02-25 17:32:36 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results

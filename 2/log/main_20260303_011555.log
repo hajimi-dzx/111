@@ -1,0 +1,1407 @@
+03-03 01:15:56 - INFO - 待预处理项目：42
+03-03 01:15:58 - INFO - 创建数据库：./codeql_db/CVE-2019-2890
+03-03 01:15:58 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2890 --language java --source-root ../qwb_targets1/java/CVE-2019-2890/source_code --overwrite --build-mode=none
+03-03 01:16:34 - INFO - 检查预制QL文件：CVE-2019-2890
+03-03 01:16:34 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:16:34 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-03 01:16:34 - INFO - 检查文件：./product_ql/cve-2019-2890.ql
+03-03 01:16:34 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-03 01:16:34 - WARNING - 未找到预制QL文件：CVE-2019-2890
+03-03 01:16:34 - INFO - 使用AI生成：CVE-2019-2890 (java)
+03-03 01:16:34 - INFO - 检测到反序列化漏洞
+03-03 01:16:34 - INFO - 为 CVE-2019-2890 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:16:34 - INFO - 加载Java知识文档: vulnerability_patterns.md
+03-03 01:16:34 - INFO - 加载Java知识文档: dataflow_basics.md
+03-03 01:16:37 - INFO - 索引构建完成，共 8 个文档
+03-03 01:16:37 - INFO - RAG系统加载完成，共 8 个文档
+03-03 01:16:37 - INFO - RAG系统返回 3 个相关文档
+03-03 01:17:02 - INFO - 成功生成QL查询: 1878 字符
+03-03 01:17:02 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 01:17:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 01:17:06 - INFO - CodeQL运行失败，打回重做！
+03-03 01:17:06 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:17:06 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 01:17:06 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:17:06 - INFO - 检测到反序列化漏洞
+03-03 01:17:31 - INFO - 修复成功
+03-03 01:17:31 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 01:17:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 01:17:35 - INFO - CodeQL运行失败，打回重做！
+03-03 01:17:35 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:17:35 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 01:17:35 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:17:35 - INFO - 检测到反序列化漏洞
+03-03 01:17:59 - INFO - 修复成功
+03-03 01:17:59 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 01:17:59 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 01:18:03 - INFO - CodeQL运行失败，打回重做！
+03-03 01:18:03 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:18:03 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 01:18:03 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:18:03 - INFO - 检测到反序列化漏洞
+03-03 01:18:27 - INFO - 修复成功
+03-03 01:18:27 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 01:18:27 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 01:18:31 - INFO - CodeQL运行失败，打回重做！
+03-03 01:18:31 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:18:31 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 01:18:31 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:18:31 - INFO - 检测到反序列化漏洞
+03-03 01:18:56 - INFO - 修复成功
+03-03 01:18:56 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 01:18:56 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 01:19:01 - INFO - CodeQL运行失败，打回重做！
+03-03 01:19:01 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:19:01 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 01:19:01 - WARNING - CVE-2019-2890 经过 5 次后依然失败
+03-03 01:19:01 - WARNING - CVE-2019-2890 (java) 失败，放弃
+03-03 01:19:01 - INFO - 成功删除：../sarif_output/java/CVE-2019-2890
+03-03 01:19:03 - INFO - 创建数据库：./codeql_db/CVE-2018-2894
+03-03 01:19:03 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2894 --language java --source-root ../qwb_targets1/java/CVE-2018-2894/source_code --overwrite --build-mode=none
+03-03 01:19:35 - INFO - 检查预制QL文件：CVE-2018-2894
+03-03 01:19:35 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:19:35 - INFO - 检查文件：./product_ql/CVE-2018-2894.ql
+03-03 01:19:35 - INFO - 找到预制QL文件：./product_ql/CVE-2018-2894.ql
+03-03 01:19:35 - INFO - 使用预制文件：CVE-2018-2894 (java)
+03-03 01:19:35 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 01:19:35 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 01:19:39 - INFO - CodeQL运行失败，打回重做！
+03-03 01:19:39 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:19:39 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 01:19:39 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:19:40 - INFO - 检测到反序列化漏洞
+03-03 01:20:06 - INFO - 修复成功
+03-03 01:20:06 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 01:20:06 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 01:20:10 - INFO - CodeQL运行失败，打回重做！
+03-03 01:20:10 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:20:10 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 01:20:10 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:20:10 - INFO - 检测到反序列化漏洞
+03-03 01:20:38 - INFO - 修复成功
+03-03 01:20:38 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 01:20:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 01:20:42 - INFO - CodeQL运行失败，打回重做！
+03-03 01:20:42 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:20:42 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 01:20:42 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:20:42 - INFO - 检测到反序列化漏洞
+03-03 01:21:10 - INFO - 修复成功
+03-03 01:21:10 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 01:21:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 01:21:14 - INFO - CodeQL运行失败，打回重做！
+03-03 01:21:14 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:21:14 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 01:21:14 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:21:14 - INFO - 检测到反序列化漏洞
+03-03 01:21:42 - INFO - 修复成功
+03-03 01:21:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 01:21:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 01:21:46 - INFO - CodeQL运行失败，打回重做！
+03-03 01:21:46 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:21:46 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 01:21:46 - WARNING - CVE-2018-2894 经过 5 次后依然失败
+03-03 01:21:46 - WARNING - CVE-2018-2894 (java) 失败，放弃
+03-03 01:21:46 - INFO - 成功删除：../sarif_output/java/CVE-2018-2894
+03-03 01:21:48 - INFO - 创建数据库：./codeql_db/CVE-2016-3510
+03-03 01:21:48 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2016-3510 --language java --source-root ../qwb_targets1/java/CVE-2016-3510/source_code --overwrite --build-mode=none
+03-03 01:22:19 - INFO - 检查预制QL文件：CVE-2016-3510
+03-03 01:22:19 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:22:19 - INFO - 检查文件：./product_ql/CVE-2016-3510.ql
+03-03 01:22:19 - INFO - 检查文件：./product_ql/cve-2016-3510.ql
+03-03 01:22:19 - INFO - 检查文件：./product_ql/CVE-2016-3510.ql
+03-03 01:22:19 - WARNING - 未找到预制QL文件：CVE-2016-3510
+03-03 01:22:19 - INFO - 使用AI生成：CVE-2016-3510 (java)
+03-03 01:22:19 - INFO - 检测到反序列化漏洞
+03-03 01:22:19 - INFO - 为 CVE-2016-3510 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:22:20 - INFO - RAG系统返回 3 个相关文档
+03-03 01:22:43 - INFO - 成功生成QL查询: 1800 字符
+03-03 01:22:43 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 01:22:43 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 01:22:47 - INFO - CodeQL运行失败，打回重做！
+03-03 01:22:47 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:22:47 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 01:22:47 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:22:47 - INFO - 检测到反序列化漏洞
+03-03 01:23:12 - INFO - 修复成功
+03-03 01:23:12 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 01:23:12 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 01:23:16 - INFO - CodeQL运行失败，打回重做！
+03-03 01:23:16 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:23:16 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 01:23:16 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:23:16 - INFO - 检测到反序列化漏洞
+03-03 01:23:39 - INFO - 修复成功
+03-03 01:23:39 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 01:23:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 01:23:43 - INFO - CodeQL运行失败，打回重做！
+03-03 01:23:43 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:23:43 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 01:23:43 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:23:43 - INFO - 检测到反序列化漏洞
+03-03 01:24:07 - INFO - 修复成功
+03-03 01:24:07 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 01:24:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 01:24:11 - INFO - CodeQL运行失败，打回重做！
+03-03 01:24:11 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:24:11 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 01:24:11 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:24:11 - INFO - 检测到反序列化漏洞
+03-03 01:24:35 - INFO - 修复成功
+03-03 01:24:35 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 01:24:35 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 01:24:39 - INFO - CodeQL运行失败，打回重做！
+03-03 01:24:39 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:24:39 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 01:24:39 - WARNING - CVE-2016-3510 经过 5 次后依然失败
+03-03 01:24:39 - WARNING - CVE-2016-3510 (java) 失败，放弃
+03-03 01:24:39 - INFO - 成功删除：../sarif_output/java/CVE-2016-3510
+03-03 01:24:41 - INFO - 创建数据库：./codeql_db/CVE-2017-3248
+03-03 01:24:41 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-3248 --language java --source-root ../qwb_targets1/java/CVE-2017-3248/source_code --overwrite --build-mode=none
+03-03 01:25:13 - INFO - 检查预制QL文件：CVE-2017-3248
+03-03 01:25:13 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:25:13 - INFO - 检查文件：./product_ql/CVE-2017-3248.ql
+03-03 01:25:13 - INFO - 检查文件：./product_ql/cve-2017-3248.ql
+03-03 01:25:13 - INFO - 检查文件：./product_ql/CVE-2017-3248.ql
+03-03 01:25:13 - WARNING - 未找到预制QL文件：CVE-2017-3248
+03-03 01:25:13 - INFO - 使用AI生成：CVE-2017-3248 (java)
+03-03 01:25:13 - INFO - 检测到反序列化漏洞
+03-03 01:25:13 - INFO - 为 CVE-2017-3248 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:25:13 - INFO - RAG系统返回 3 个相关文档
+03-03 01:25:38 - INFO - 成功生成QL查询: 1962 字符
+03-03 01:25:38 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 01:25:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 01:25:42 - INFO - CodeQL运行失败，打回重做！
+03-03 01:25:42 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:25:42 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 01:25:42 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:25:42 - INFO - 检测到反序列化漏洞
+03-03 01:26:08 - INFO - 修复成功
+03-03 01:26:08 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 01:26:08 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 01:26:12 - INFO - CodeQL运行失败，打回重做！
+03-03 01:26:12 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:26:12 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 01:26:12 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:26:12 - INFO - 检测到反序列化漏洞
+03-03 01:26:37 - INFO - 修复成功
+03-03 01:26:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 01:26:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 01:26:42 - INFO - CodeQL运行失败，打回重做！
+03-03 01:26:42 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:26:42 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 01:26:42 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:26:42 - INFO - 检测到反序列化漏洞
+03-03 01:27:07 - INFO - 修复成功
+03-03 01:27:07 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 01:27:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 01:27:11 - INFO - CodeQL运行失败，打回重做！
+03-03 01:27:11 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:27:11 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 01:27:11 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:27:11 - INFO - 检测到反序列化漏洞
+03-03 01:27:35 - INFO - 修复成功
+03-03 01:27:35 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 01:27:35 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 01:27:39 - INFO - CodeQL运行失败，打回重做！
+03-03 01:27:39 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:27:39 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 01:27:39 - WARNING - CVE-2017-3248 经过 5 次后依然失败
+03-03 01:27:39 - WARNING - CVE-2017-3248 (java) 失败，放弃
+03-03 01:27:39 - INFO - 成功删除：../sarif_output/java/CVE-2017-3248
+03-03 01:27:42 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+03-03 01:27:42 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+03-03 01:28:14 - INFO - 检查预制QL文件：CVE-2020-14882
+03-03 01:28:14 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:28:14 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+03-03 01:28:14 - INFO - 找到预制QL文件：./product_ql/CVE-2020-14882.ql
+03-03 01:28:14 - INFO - 使用预制文件：CVE-2020-14882 (java)
+03-03 01:28:14 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 01:28:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:28:18 - INFO - CodeQL运行失败，打回重做！
+03-03 01:28:18 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:28:18 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:28:18 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:28:18 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 01:28:42 - INFO - 修复成功
+03-03 01:28:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 01:28:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:28:46 - INFO - CodeQL运行失败，打回重做！
+03-03 01:28:46 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:28:46 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:28:46 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:28:46 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 01:29:10 - INFO - 修复成功
+03-03 01:29:10 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 01:29:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:29:14 - INFO - CodeQL运行失败，打回重做！
+03-03 01:29:14 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:29:14 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:29:14 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:29:14 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 01:29:38 - INFO - 修复成功
+03-03 01:29:38 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 01:29:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:29:42 - INFO - CodeQL运行失败，打回重做！
+03-03 01:29:42 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:29:42 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:29:42 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:29:42 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 01:30:05 - INFO - 修复成功
+03-03 01:30:05 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 01:30:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:30:09 - INFO - CodeQL运行失败，打回重做！
+03-03 01:30:09 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:30:09 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:30:09 - WARNING - CVE-2020-14882 经过 5 次后依然失败
+03-03 01:30:09 - WARNING - CVE-2020-14882 (java) 失败，放弃
+03-03 01:30:09 - INFO - 成功删除：../sarif_output/java/CVE-2020-14882
+03-03 01:30:10 - INFO - 创建数据库：./codeql_db/CVE-2019-2729
+03-03 01:30:10 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2729 --language java --source-root ../qwb_targets1/java/CVE-2019-2729/source_code --overwrite --build-mode=none
+03-03 01:30:40 - INFO - 检查预制QL文件：CVE-2019-2729
+03-03 01:30:40 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:30:40 - INFO - 检查文件：./product_ql/CVE-2019-2729.ql
+03-03 01:30:40 - INFO - 检查文件：./product_ql/cve-2019-2729.ql
+03-03 01:30:40 - INFO - 检查文件：./product_ql/CVE-2019-2729.ql
+03-03 01:30:40 - WARNING - 未找到预制QL文件：CVE-2019-2729
+03-03 01:30:40 - INFO - 使用AI生成：CVE-2019-2729 (java)
+03-03 01:30:40 - INFO - 检测到反序列化漏洞
+03-03 01:30:40 - INFO - 为 CVE-2019-2729 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:30:41 - INFO - RAG系统返回 3 个相关文档
+03-03 01:31:07 - INFO - 成功生成QL查询: 1983 字符
+03-03 01:31:07 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:31:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:31:11 - INFO - CodeQL运行失败，打回重做！
+03-03 01:31:11 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:31:11 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:31:11 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:31:11 - INFO - 检测到反序列化漏洞
+03-03 01:31:36 - INFO - 修复成功
+03-03 01:31:36 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:31:36 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:31:40 - INFO - CodeQL运行失败，打回重做！
+03-03 01:31:40 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:31:40 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:31:40 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:31:40 - INFO - 检测到反序列化漏洞
+03-03 01:32:04 - INFO - 修复成功
+03-03 01:32:04 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:32:04 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:32:08 - INFO - CodeQL运行失败，打回重做！
+03-03 01:32:08 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:32:08 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:32:08 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:32:08 - INFO - 检测到反序列化漏洞
+03-03 01:32:32 - INFO - 修复成功
+03-03 01:32:32 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:32:32 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:32:36 - INFO - CodeQL运行失败，打回重做！
+03-03 01:32:36 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:32:36 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:32:36 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:32:36 - INFO - 检测到反序列化漏洞
+03-03 01:33:00 - INFO - 修复成功
+03-03 01:33:00 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:33:00 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:33:04 - INFO - CodeQL运行失败，打回重做！
+03-03 01:33:04 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:33:04 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:33:04 - WARNING - CVE-2019-2729 经过 5 次后依然失败
+03-03 01:33:04 - WARNING - CVE-2019-2729 (java) 失败，放弃
+03-03 01:33:04 - INFO - 成功删除：../sarif_output/java/CVE-2019-2729
+03-03 01:33:06 - INFO - 创建数据库：./codeql_db/CVE-2018-3191
+03-03 01:33:06 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3191 --language java --source-root ../qwb_targets1/java/CVE-2018-3191/source_code --overwrite --build-mode=none
+03-03 01:33:37 - INFO - 检查预制QL文件：CVE-2018-3191
+03-03 01:33:37 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:33:37 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+03-03 01:33:37 - INFO - 检查文件：./product_ql/cve-2018-3191.ql
+03-03 01:33:37 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+03-03 01:33:37 - WARNING - 未找到预制QL文件：CVE-2018-3191
+03-03 01:33:37 - INFO - 使用AI生成：CVE-2018-3191 (java)
+03-03 01:33:37 - INFO - 检测到反序列化漏洞
+03-03 01:33:37 - INFO - 为 CVE-2018-3191 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:33:37 - INFO - RAG系统返回 3 个相关文档
+03-03 01:33:57 - INFO - 成功生成QL查询: 1647 字符
+03-03 01:33:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:33:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:34:01 - INFO - CodeQL运行失败，打回重做！
+03-03 01:34:01 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:34:01 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:34:01 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:34:01 - INFO - 检测到反序列化漏洞
+03-03 01:34:22 - INFO - 修复成功
+03-03 01:34:22 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:34:22 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:34:26 - INFO - CodeQL运行失败，打回重做！
+03-03 01:34:26 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 01:34:26 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:34:26 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 01:34:26 - INFO - 检测到反序列化漏洞
+03-03 03:23:33 - INFO - 修复成功
+03-03 03:23:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 03:23:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 03:23:37 - INFO - CodeQL运行失败，打回重做！
+03-03 03:23:37 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 03:23:37 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 03:23:37 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 03:23:37 - INFO - 检测到反序列化漏洞
+03-03 03:23:39 - ERROR - AI修复失败: Connection error.
+03-03 03:23:39 - INFO - 修复成功
+03-03 03:23:39 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 03:23:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 03:23:43 - INFO - CodeQL运行失败，打回重做！
+03-03 03:23:43 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 03:23:43 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 03:23:43 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 03:23:43 - INFO - 检测到反序列化漏洞
+03-03 13:48:36 - ERROR - AI修复失败: Connection error.
+03-03 13:48:36 - INFO - 修复成功
+03-03 13:48:36 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 13:48:36 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 13:48:40 - INFO - CodeQL运行失败，打回重做！
+03-03 13:48:40 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:48:40 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 13:48:40 - WARNING - CVE-2018-3191 经过 5 次后依然失败
+03-03 13:48:40 - WARNING - CVE-2018-3191 (java) 失败，放弃
+03-03 13:48:40 - INFO - 成功删除：../sarif_output/java/CVE-2018-3191
+03-03 13:48:42 - INFO - 创建数据库：./codeql_db/CVE-2020-2551
+03-03 13:48:42 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2551 --language java --source-root ../qwb_targets1/java/CVE-2020-2551/source_code --overwrite --build-mode=none
+03-03 13:49:33 - INFO - 检查预制QL文件：CVE-2020-2551
+03-03 13:49:33 - INFO - PRODUCT_DIR: ./product_ql
+03-03 13:49:33 - INFO - 检查文件：./product_ql/CVE-2020-2551.ql
+03-03 13:49:33 - INFO - 检查文件：./product_ql/cve-2020-2551.ql
+03-03 13:49:33 - INFO - 检查文件：./product_ql/CVE-2020-2551.ql
+03-03 13:49:33 - WARNING - 未找到预制QL文件：CVE-2020-2551
+03-03 13:49:33 - INFO - 使用AI生成：CVE-2020-2551 (java)
+03-03 13:49:33 - INFO - 检测到反序列化漏洞
+03-03 13:49:33 - INFO - 为 CVE-2020-2551 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 13:49:33 - INFO - RAG系统返回 3 个相关文档
+03-03 13:49:34 - ERROR - RAG增强生成失败: Connection error.
+03-03 13:49:34 - WARNING - RAG增强生成失败，使用基础生成
+03-03 13:49:34 - INFO - 检测到反序列化漏洞
+03-03 13:49:36 - ERROR - AI回退生成失败: Connection error.
+03-03 13:49:36 - WARNING - 大模型接口出错，返回空
+03-03 13:49:36 - WARNING - CVE-2020-2551 经过 5 次后依然失败
+03-03 13:49:36 - WARNING - CVE-2020-2551 (java) 失败，放弃
+03-03 13:49:36 - INFO - 成功删除：../sarif_output/java/CVE-2020-2551
+03-03 13:49:38 - INFO - 创建数据库：./codeql_db/CVE-2020-2555
+03-03 13:49:38 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2555 --language java --source-root ../qwb_targets1/java/CVE-2020-2555/source_code --overwrite --build-mode=none
+03-03 13:50:18 - INFO - 检查预制QL文件：CVE-2020-2555
+03-03 13:50:18 - INFO - PRODUCT_DIR: ./product_ql
+03-03 13:50:18 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+03-03 13:50:18 - INFO - 检查文件：./product_ql/cve-2020-2555.ql
+03-03 13:50:18 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+03-03 13:50:18 - WARNING - 未找到预制QL文件：CVE-2020-2555
+03-03 13:50:18 - INFO - 使用AI生成：CVE-2020-2555 (java)
+03-03 13:50:18 - INFO - 检测到反序列化漏洞
+03-03 13:50:18 - INFO - 为 CVE-2020-2555 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 13:50:18 - INFO - RAG系统返回 3 个相关文档
+03-03 13:50:40 - INFO - 成功生成QL查询: 2044 字符
+03-03 13:50:40 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 13:50:40 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 13:50:44 - INFO - CodeQL运行失败，打回重做！
+03-03 13:50:44 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:50:44 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 13:50:44 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:50:44 - INFO - 检测到反序列化漏洞
+03-03 13:51:06 - INFO - 修复成功
+03-03 13:51:06 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 13:51:06 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 13:51:10 - INFO - CodeQL运行失败，打回重做！
+03-03 13:51:10 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:51:10 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 13:51:10 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:51:10 - INFO - 检测到反序列化漏洞
+03-03 13:51:33 - INFO - 修复成功
+03-03 13:51:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 13:51:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 13:51:38 - INFO - CodeQL运行失败，打回重做！
+03-03 13:51:38 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:51:38 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 13:51:38 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:51:38 - INFO - 检测到反序列化漏洞
+03-03 13:52:01 - INFO - 修复成功
+03-03 13:52:01 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 13:52:01 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 13:52:04 - INFO - CodeQL运行失败，打回重做！
+03-03 13:52:04 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:52:04 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 13:52:04 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:52:04 - INFO - 检测到反序列化漏洞
+03-03 13:52:27 - INFO - 修复成功
+03-03 13:52:27 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 13:52:27 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 13:52:31 - INFO - CodeQL运行失败，打回重做！
+03-03 13:52:31 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:52:31 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 13:52:31 - WARNING - CVE-2020-2555 经过 5 次后依然失败
+03-03 13:52:31 - WARNING - CVE-2020-2555 (java) 失败，放弃
+03-03 13:52:31 - INFO - 成功删除：../sarif_output/java/CVE-2020-2555
+03-03 13:52:33 - INFO - 创建数据库：./codeql_db/CVE-2014-4210
+03-03 13:52:33 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-4210 --language java --source-root ../qwb_targets1/java/CVE-2014-4210/source_code --overwrite --build-mode=none
+03-03 13:53:04 - INFO - 检查预制QL文件：CVE-2014-4210
+03-03 13:53:04 - INFO - PRODUCT_DIR: ./product_ql
+03-03 13:53:04 - INFO - 检查文件：./product_ql/CVE-2014-4210.ql
+03-03 13:53:04 - INFO - 找到预制QL文件：./product_ql/CVE-2014-4210.ql
+03-03 13:53:04 - INFO - 使用预制文件：CVE-2014-4210 (java)
+03-03 13:53:04 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+03-03 13:53:04 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+03-03 13:53:07 - INFO - CodeQL运行失败，打回重做！
+03-03 13:53:07 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:53:07 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+03-03 13:53:07 - INFO - 修复 CVE-2014-4210 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:53:08 - INFO - 检测到反序列化漏洞
+03-03 13:53:31 - INFO - 修复成功
+03-03 13:53:31 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+03-03 13:53:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+03-03 13:53:35 - INFO - CodeQL运行失败，打回重做！
+03-03 13:53:35 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:53:35 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+03-03 13:53:35 - INFO - 修复 CVE-2014-4210 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:53:35 - INFO - 检测到反序列化漏洞
+03-03 13:53:59 - INFO - 修复成功
+03-03 13:53:59 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+03-03 13:53:59 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+03-03 13:54:03 - INFO - CodeQL运行失败，打回重做！
+03-03 13:54:03 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:54:03 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+03-03 13:54:03 - INFO - 修复 CVE-2014-4210 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:54:03 - INFO - 检测到反序列化漏洞
+03-03 13:54:27 - INFO - 修复成功
+03-03 13:54:27 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+03-03 13:54:27 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+03-03 13:54:31 - INFO - CodeQL运行失败，打回重做！
+03-03 13:54:31 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:54:31 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+03-03 13:54:31 - INFO - 修复 CVE-2014-4210 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:54:31 - INFO - 检测到反序列化漏洞
+03-03 13:54:55 - INFO - 修复成功
+03-03 13:54:55 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+03-03 13:54:55 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+03-03 13:54:59 - INFO - CodeQL运行失败，打回重做！
+03-03 13:54:59 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:54:59 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+03-03 13:54:59 - WARNING - CVE-2014-4210 经过 5 次后依然失败
+03-03 13:54:59 - WARNING - CVE-2014-4210 (java) 失败，放弃
+03-03 13:54:59 - INFO - 成功删除：../sarif_output/java/CVE-2014-4210
+03-03 13:55:00 - INFO - 创建数据库：./codeql_db/CVE-2016-0638
+03-03 13:55:00 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2016-0638 --language java --source-root ../qwb_targets1/java/CVE-2016-0638/source_code --overwrite --build-mode=none
+03-03 13:55:34 - INFO - 检查预制QL文件：CVE-2016-0638
+03-03 13:55:34 - INFO - PRODUCT_DIR: ./product_ql
+03-03 13:55:34 - INFO - 检查文件：./product_ql/CVE-2016-0638.ql
+03-03 13:55:34 - INFO - 检查文件：./product_ql/cve-2016-0638.ql
+03-03 13:55:34 - INFO - 检查文件：./product_ql/CVE-2016-0638.ql
+03-03 13:55:34 - WARNING - 未找到预制QL文件：CVE-2016-0638
+03-03 13:55:34 - INFO - 使用AI生成：CVE-2016-0638 (java)
+03-03 13:55:34 - INFO - 检测到反序列化漏洞
+03-03 13:55:34 - INFO - 为 CVE-2016-0638 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 13:55:34 - INFO - RAG系统返回 3 个相关文档
+03-03 13:55:53 - INFO - 成功生成QL查询: 1800 字符
+03-03 13:55:53 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+03-03 13:55:53 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+03-03 13:55:58 - INFO - CodeQL运行失败，打回重做！
+03-03 13:55:58 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:55:58 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+03-03 13:55:58 - INFO - 修复 CVE-2016-0638 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:55:58 - INFO - 检测到反序列化漏洞
+03-03 13:56:18 - INFO - 修复成功
+03-03 13:56:18 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+03-03 13:56:18 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+03-03 13:56:22 - INFO - CodeQL运行失败，打回重做！
+03-03 13:56:22 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:56:22 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+03-03 13:56:22 - INFO - 修复 CVE-2016-0638 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:56:22 - INFO - 检测到反序列化漏洞
+03-03 13:56:43 - INFO - 修复成功
+03-03 13:56:43 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+03-03 13:56:43 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+03-03 13:56:47 - INFO - CodeQL运行失败，打回重做！
+03-03 13:56:47 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:56:47 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+03-03 13:56:47 - INFO - 修复 CVE-2016-0638 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:56:47 - INFO - 检测到反序列化漏洞
+03-03 13:57:08 - INFO - 修复成功
+03-03 13:57:08 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+03-03 13:57:08 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+03-03 13:57:12 - INFO - CodeQL运行失败，打回重做！
+03-03 13:57:12 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:57:12 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+03-03 13:57:12 - INFO - 修复 CVE-2016-0638 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:57:12 - INFO - 检测到反序列化漏洞
+03-03 13:57:33 - INFO - 修复成功
+03-03 13:57:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+03-03 13:57:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+03-03 13:57:37 - INFO - CodeQL运行失败，打回重做！
+03-03 13:57:37 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:57:37 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+03-03 13:57:37 - WARNING - CVE-2016-0638 经过 5 次后依然失败
+03-03 13:57:37 - WARNING - CVE-2016-0638 (java) 失败，放弃
+03-03 13:57:37 - INFO - 成功删除：../sarif_output/java/CVE-2016-0638
+03-03 13:57:39 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+03-03 13:57:39 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+03-03 13:59:34 - INFO - 检查预制QL文件：CVE-2022-42889
+03-03 13:59:34 - INFO - PRODUCT_DIR: ./product_ql
+03-03 13:59:34 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+03-03 13:59:34 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+03-03 13:59:34 - INFO - 使用预制文件：CVE-2022-42889 (java)
+03-03 13:59:34 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+03-03 13:59:34 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+03-03 13:59:38 - INFO - CodeQL运行失败，打回重做！
+03-03 13:59:38 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:59:38 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+03-03 13:59:38 - INFO - 修复 CVE-2022-42889 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:59:38 - WARNING - 推断漏洞类型失败: Expecting value: line 1 column 1 (char 0)，使用默认配置
+03-03 13:59:38 - ERROR - AI修复失败: Expecting value: line 1 column 1 (char 0)
+03-03 13:59:38 - INFO - 修复成功
+03-03 13:59:38 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+03-03 13:59:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+03-03 13:59:42 - INFO - CodeQL运行失败，打回重做！
+03-03 13:59:42 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:59:42 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+03-03 13:59:42 - INFO - 修复 CVE-2022-42889 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:59:42 - WARNING - 推断漏洞类型失败: Expecting value: line 1 column 1 (char 0)，使用默认配置
+03-03 13:59:42 - ERROR - AI修复失败: Expecting value: line 1 column 1 (char 0)
+03-03 13:59:42 - INFO - 修复成功
+03-03 13:59:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+03-03 13:59:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+03-03 13:59:46 - INFO - CodeQL运行失败，打回重做！
+03-03 13:59:46 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:59:46 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+03-03 13:59:46 - INFO - 修复 CVE-2022-42889 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:59:46 - WARNING - 推断漏洞类型失败: Expecting value: line 1 column 1 (char 0)，使用默认配置
+03-03 13:59:46 - ERROR - AI修复失败: Expecting value: line 1 column 1 (char 0)
+03-03 13:59:46 - INFO - 修复成功
+03-03 13:59:46 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+03-03 13:59:46 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+03-03 13:59:50 - INFO - CodeQL运行失败，打回重做！
+03-03 13:59:50 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:59:50 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+03-03 13:59:50 - INFO - 修复 CVE-2022-42889 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 13:59:50 - WARNING - 推断漏洞类型失败: Expecting value: line 1 column 1 (char 0)，使用默认配置
+03-03 13:59:50 - ERROR - AI修复失败: Expecting value: line 1 column 1 (char 0)
+03-03 13:59:50 - INFO - 修复成功
+03-03 13:59:50 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+03-03 13:59:50 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+03-03 13:59:55 - INFO - CodeQL运行失败，打回重做！
+03-03 13:59:55 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 13:59:55 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+03-03 13:59:55 - WARNING - CVE-2022-42889 经过 5 次后依然失败
+03-03 13:59:55 - WARNING - CVE-2022-42889 (java) 失败，放弃
+03-03 13:59:55 - INFO - 成功删除：../sarif_output/java/CVE-2022-42889
+03-03 13:59:56 - INFO - 创建数据库：./codeql_db/CVE-2018-3245
+03-03 13:59:56 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3245 --language java --source-root ../qwb_targets1/java/CVE-2018-3245/source_code --overwrite --build-mode=none
+03-03 14:00:28 - INFO - 检查预制QL文件：CVE-2018-3245
+03-03 14:00:28 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:00:28 - INFO - 检查文件：./product_ql/CVE-2018-3245.ql
+03-03 14:00:28 - INFO - 检查文件：./product_ql/cve-2018-3245.ql
+03-03 14:00:28 - INFO - 检查文件：./product_ql/CVE-2018-3245.ql
+03-03 14:00:28 - WARNING - 未找到预制QL文件：CVE-2018-3245
+03-03 14:00:28 - INFO - 使用AI生成：CVE-2018-3245 (java)
+03-03 14:00:28 - INFO - 检测到反序列化漏洞
+03-03 14:00:28 - INFO - 为 CVE-2018-3245 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:00:28 - INFO - RAG系统返回 3 个相关文档
+03-03 14:00:48 - INFO - 成功生成QL查询: 1800 字符
+03-03 14:00:48 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3245/CVE-2018-3245.ql
+03-03 14:00:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3245 ./queries/java/CVE-2018-3245.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3245/CVE-2018-3245.sarif --no-group-results
+03-03 14:00:52 - INFO - CodeQL运行失败，打回重做！
+03-03 14:00:52 - INFO - Message:Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is present for 'queries/java'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'queries/java' depends on 'codeql/java-all@*', but pack 'codeql/java-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/qlpack.yml:1,1-1)
+A fatal error occurred: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+
+03-03 14:00:52 - INFO - 成功删除：./queries/java/CVE-2018-3245.ql
+03-03 14:00:52 - INFO - 修复 CVE-2018-3245 的Java QL查询，错误: Running queries.
+ERROR: Referenced pack 'codeql/java-all' was not found locally, and no lock file is...
+03-03 14:00:52 - INFO - 检测到反序列化漏洞
+03-03 14:01:14 - INFO - 修复成功
+03-03 14:01:14 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3245/CVE-2018-3245.ql
+03-03 14:01:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3245 ./queries/java/CVE-2018-3245.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3245/CVE-2018-3245.sarif --no-group-results
+03-03 14:02:44 - INFO - CodeQL运行验证成功！
+03-03 14:02:44 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2018-3245
+03-03 14:02:47 - INFO - 创建数据库：./codeql_db/CVE-2019-2725
+03-03 14:02:47 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2725 --language java --source-root ../qwb_targets1/java/CVE-2019-2725/source_code --overwrite --build-mode=none
+03-03 14:03:26 - INFO - 检查预制QL文件：CVE-2019-2725
+03-03 14:03:26 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:03:26 - INFO - 检查文件：./product_ql/CVE-2019-2725.ql
+03-03 14:03:26 - INFO - 检查文件：./product_ql/cve-2019-2725.ql
+03-03 14:03:26 - INFO - 检查文件：./product_ql/CVE-2019-2725.ql
+03-03 14:03:26 - WARNING - 未找到预制QL文件：CVE-2019-2725
+03-03 14:03:26 - INFO - 使用AI生成：CVE-2019-2725 (java)
+03-03 14:03:26 - INFO - 检测到反序列化漏洞
+03-03 14:03:26 - INFO - 为 CVE-2019-2725 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:03:26 - INFO - RAG系统返回 3 个相关文档
+03-03 14:03:48 - INFO - 成功生成QL查询: 2061 字符
+03-03 14:03:48 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2725/CVE-2019-2725.ql
+03-03 14:03:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2725 ./queries/java/CVE-2019-2725.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2725/CVE-2019-2725.sarif --no-group-results
+03-03 14:05:45 - INFO - CodeQL运行验证成功！
+03-03 14:05:45 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2019-2725
+03-03 14:05:48 - INFO - 创建数据库：./codeql_db/CVE-2018-2628
+03-03 14:05:48 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2628 --language java --source-root ../qwb_targets1/java/CVE-2018-2628/source_code --overwrite --build-mode=none
+03-03 14:06:32 - INFO - 检查预制QL文件：CVE-2018-2628
+03-03 14:06:32 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:06:32 - INFO - 检查文件：./product_ql/CVE-2018-2628.ql
+03-03 14:06:32 - INFO - 检查文件：./product_ql/cve-2018-2628.ql
+03-03 14:06:32 - INFO - 检查文件：./product_ql/CVE-2018-2628.ql
+03-03 14:06:32 - WARNING - 未找到预制QL文件：CVE-2018-2628
+03-03 14:06:32 - INFO - 使用AI生成：CVE-2018-2628 (java)
+03-03 14:06:32 - INFO - 检测到反序列化漏洞
+03-03 14:06:32 - INFO - 为 CVE-2018-2628 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:06:32 - INFO - RAG系统返回 3 个相关文档
+03-03 14:06:51 - INFO - 成功生成QL查询: 1647 字符
+03-03 14:06:51 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2628/CVE-2018-2628.ql
+03-03 14:06:51 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2628 ./queries/java/CVE-2018-2628.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2628/CVE-2018-2628.sarif --no-group-results
+03-03 14:07:22 - INFO - CodeQL运行失败，打回重做！
+03-03 14:07:22 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:45,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:44,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:44,71-76)
+
+03-03 14:07:22 - INFO - 成功删除：./queries/java/CVE-2018-2628.ql
+03-03 14:07:22 - INFO - 修复 CVE-2018-2628 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:07:22 - INFO - 检测到反序列化漏洞
+03-03 14:07:42 - INFO - 修复成功
+03-03 14:07:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2628/CVE-2018-2628.ql
+03-03 14:07:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2628 ./queries/java/CVE-2018-2628.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2628/CVE-2018-2628.sarif --no-group-results
+03-03 14:08:24 - INFO - CodeQL运行失败，打回重做！
+03-03 14:08:24 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,71-76)
+
+03-03 14:08:24 - INFO - 成功删除：./queries/java/CVE-2018-2628.ql
+03-03 14:08:24 - INFO - 修复 CVE-2018-2628 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:08:24 - INFO - 检测到反序列化漏洞
+03-03 14:08:42 - INFO - 修复成功
+03-03 14:08:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2628/CVE-2018-2628.ql
+03-03 14:08:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2628 ./queries/java/CVE-2018-2628.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2628/CVE-2018-2628.sarif --no-group-results
+03-03 14:09:23 - INFO - CodeQL运行失败，打回重做！
+03-03 14:09:23 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,71-76)
+
+03-03 14:09:23 - INFO - 成功删除：./queries/java/CVE-2018-2628.ql
+03-03 14:09:23 - INFO - 修复 CVE-2018-2628 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:09:23 - INFO - 检测到反序列化漏洞
+03-03 14:09:41 - INFO - 修复成功
+03-03 14:09:41 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2628/CVE-2018-2628.ql
+03-03 14:09:41 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2628 ./queries/java/CVE-2018-2628.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2628/CVE-2018-2628.sarif --no-group-results
+03-03 14:10:16 - INFO - CodeQL运行失败，打回重做！
+03-03 14:10:16 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,71-76)
+
+03-03 14:10:16 - INFO - 成功删除：./queries/java/CVE-2018-2628.ql
+03-03 14:10:16 - INFO - 修复 CVE-2018-2628 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:10:16 - INFO - 检测到反序列化漏洞
+03-03 14:10:33 - INFO - 修复成功
+03-03 14:10:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2628/CVE-2018-2628.ql
+03-03 14:10:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2628 ./queries/java/CVE-2018-2628.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2628/CVE-2018-2628.sarif --no-group-results
+03-03 14:11:16 - INFO - CodeQL运行失败，打回重做！
+03-03 14:11:16 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2628.ql:52,71-76)
+
+03-03 14:11:16 - INFO - 成功删除：./queries/java/CVE-2018-2628.ql
+03-03 14:11:16 - WARNING - CVE-2018-2628 经过 5 次后依然失败
+03-03 14:11:16 - WARNING - CVE-2018-2628 (java) 失败，放弃
+03-03 14:11:16 - INFO - 成功删除：../sarif_output/java/CVE-2018-2628
+03-03 14:11:19 - INFO - 创建数据库：./codeql_db/CVE-2017-10271
+03-03 14:11:19 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-10271 --language java --source-root ../qwb_targets1/java/CVE-2017-10271/source_code --overwrite --build-mode=none
+03-03 14:12:03 - INFO - 检查预制QL文件：CVE-2017-10271
+03-03 14:12:03 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:12:03 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+03-03 14:12:03 - INFO - 检查文件：./product_ql/cve-2017-10271.ql
+03-03 14:12:03 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+03-03 14:12:03 - WARNING - 未找到预制QL文件：CVE-2017-10271
+03-03 14:12:03 - INFO - 使用AI生成：CVE-2017-10271 (java)
+03-03 14:12:03 - INFO - 检测到反序列化漏洞
+03-03 14:12:03 - INFO - 为 CVE-2017-10271 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:12:03 - INFO - RAG系统返回 3 个相关文档
+03-03 14:12:21 - INFO - 成功生成QL查询: 1528 字符
+03-03 14:12:21 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+03-03 14:12:21 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+03-03 14:14:05 - INFO - CodeQL运行验证成功！
+03-03 14:14:05 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2017-10271
+03-03 14:14:08 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+03-03 14:14:08 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite --build-mode=none
+03-03 14:14:19 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-21985/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+03-03 14:14:19 - INFO - 成功删除：./codeql_db/CVE-2021-21985
+03-03 14:14:23 - INFO - 创建数据库：./codeql_db/CVE-2021-44228
+03-03 14:14:23 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-44228 --language java --source-root ../qwb_targets1/java/CVE-2021-44228/source_code --overwrite --build-mode=none
+03-03 14:14:31 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-44228/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+03-03 14:14:31 - INFO - 成功删除：./codeql_db/CVE-2021-44228
+03-03 14:14:31 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）
+03-03 14:14:33 - INFO - 创建数据库：./codeql_db/CVE-2018-3252
+03-03 14:14:33 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3252 --language java --source-root ../qwb_targets1/java/CVE-2018-3252/source_code --overwrite --build-mode=none
+03-03 14:15:20 - INFO - 检查预制QL文件：CVE-2018-3252
+03-03 14:15:20 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:15:20 - INFO - 检查文件：./product_ql/CVE-2018-3252.ql
+03-03 14:15:20 - INFO - 检查文件：./product_ql/cve-2018-3252.ql
+03-03 14:15:20 - INFO - 检查文件：./product_ql/CVE-2018-3252.ql
+03-03 14:15:20 - WARNING - 未找到预制QL文件：CVE-2018-3252
+03-03 14:15:20 - INFO - 使用AI生成：CVE-2018-3252 (java)
+03-03 14:15:20 - INFO - 检测到反序列化漏洞
+03-03 14:15:20 - INFO - 为 CVE-2018-3252 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:15:20 - INFO - RAG系统返回 3 个相关文档
+03-03 14:15:37 - INFO - 成功生成QL查询: 1647 字符
+03-03 14:15:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3252/CVE-2018-3252.ql
+03-03 14:15:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3252 ./queries/java/CVE-2018-3252.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3252/CVE-2018-3252.sarif --no-group-results
+03-03 14:16:16 - INFO - CodeQL运行失败，打回重做！
+03-03 14:16:16 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:45,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:44,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:44,71-76)
+
+03-03 14:16:16 - INFO - 成功删除：./queries/java/CVE-2018-3252.ql
+03-03 14:16:16 - INFO - 修复 CVE-2018-3252 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 14:16:16 - INFO - 检测到反序列化漏洞
+03-03 14:16:33 - INFO - 修复成功
+03-03 14:16:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3252/CVE-2018-3252.ql
+03-03 14:16:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3252 ./queries/java/CVE-2018-3252.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3252/CVE-2018-3252.sarif --no-group-results
+03-03 14:17:12 - INFO - CodeQL运行失败，打回重做！
+03-03 14:17:12 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:42,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,71-76)
+
+03-03 14:17:12 - INFO - 成功删除：./queries/java/CVE-2018-3252.ql
+03-03 14:17:12 - INFO - 修复 CVE-2018-3252 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 14:17:12 - INFO - 检测到反序列化漏洞
+03-03 14:17:28 - INFO - 修复成功
+03-03 14:17:28 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3252/CVE-2018-3252.ql
+03-03 14:17:28 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3252 ./queries/java/CVE-2018-3252.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3252/CVE-2018-3252.sarif --no-group-results
+03-03 14:18:05 - INFO - CodeQL运行失败，打回重做！
+03-03 14:18:05 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:42,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,71-76)
+
+03-03 14:18:05 - INFO - 成功删除：./queries/java/CVE-2018-3252.ql
+03-03 14:18:05 - INFO - 修复 CVE-2018-3252 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 14:18:05 - INFO - 检测到反序列化漏洞
+03-03 14:18:22 - INFO - 修复成功
+03-03 14:18:22 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3252/CVE-2018-3252.ql
+03-03 14:18:22 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3252 ./queries/java/CVE-2018-3252.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3252/CVE-2018-3252.sarif --no-group-results
+03-03 14:18:56 - INFO - CodeQL运行失败，打回重做！
+03-03 14:18:56 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:42,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,71-76)
+
+03-03 14:18:56 - INFO - 成功删除：./queries/java/CVE-2018-3252.ql
+03-03 14:18:56 - INFO - 修复 CVE-2018-3252 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 14:18:56 - INFO - 检测到反序列化漏洞
+03-03 14:19:13 - INFO - 修复成功
+03-03 14:19:13 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3252/CVE-2018-3252.ql
+03-03 14:19:13 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3252 ./queries/java/CVE-2018-3252.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3252/CVE-2018-3252.sarif --no-group-results
+03-03 14:19:49 - INFO - CodeQL运行失败，打回重做！
+03-03 14:19:49 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:42,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3252.ql:41,71-76)
+
+03-03 14:19:49 - INFO - 成功删除：./queries/java/CVE-2018-3252.ql
+03-03 14:19:49 - WARNING - CVE-2018-3252 经过 5 次后依然失败
+03-03 14:19:49 - WARNING - CVE-2018-3252 (java) 失败，放弃
+03-03 14:19:49 - INFO - 成功删除：../sarif_output/java/CVE-2018-3252
+03-03 14:19:52 - INFO - 创建数据库：./codeql_db/CVE-2020-2883
+03-03 14:19:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2883 --language java --source-root ../qwb_targets1/java/CVE-2020-2883/source_code --overwrite --build-mode=none
+03-03 14:20:29 - INFO - 检查预制QL文件：CVE-2020-2883
+03-03 14:20:29 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:20:29 - INFO - 检查文件：./product_ql/CVE-2020-2883.ql
+03-03 14:20:29 - INFO - 检查文件：./product_ql/cve-2020-2883.ql
+03-03 14:20:29 - INFO - 检查文件：./product_ql/CVE-2020-2883.ql
+03-03 14:20:29 - WARNING - 未找到预制QL文件：CVE-2020-2883
+03-03 14:20:29 - INFO - 使用AI生成：CVE-2020-2883 (java)
+03-03 14:20:29 - INFO - 检测到反序列化漏洞
+03-03 14:20:29 - INFO - 为 CVE-2020-2883 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:20:29 - INFO - RAG系统返回 3 个相关文档
+03-03 14:20:48 - INFO - 成功生成QL查询: 1800 字符
+03-03 14:20:48 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2883/CVE-2020-2883.ql
+03-03 14:20:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2883 ./queries/java/CVE-2020-2883.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2883/CVE-2020-2883.sarif --no-group-results
+03-03 14:22:38 - INFO - CodeQL运行验证成功！
+03-03 14:22:38 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2020-2883
+03-03 14:22:40 - INFO - 创建数据库：./codeql_db/CVE-2019-2888
+03-03 14:22:40 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2888 --language java --source-root ../qwb_targets1/java/CVE-2019-2888/source_code --overwrite --build-mode=none
+03-03 14:23:26 - INFO - 检查预制QL文件：CVE-2019-2888
+03-03 14:23:26 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:23:26 - INFO - 检查文件：./product_ql/CVE-2019-2888.ql
+03-03 14:23:26 - INFO - 检查文件：./product_ql/cve-2019-2888.ql
+03-03 14:23:26 - INFO - 检查文件：./product_ql/CVE-2019-2888.ql
+03-03 14:23:26 - WARNING - 未找到预制QL文件：CVE-2019-2888
+03-03 14:23:26 - INFO - 使用AI生成：CVE-2019-2888 (java)
+03-03 14:23:26 - INFO - 检测到反序列化漏洞
+03-03 14:23:26 - INFO - 为 CVE-2019-2888 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:23:26 - INFO - RAG系统返回 3 个相关文档
+03-03 14:23:46 - INFO - 成功生成QL查询: 1800 字符
+03-03 14:23:46 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2888/CVE-2019-2888.ql
+03-03 14:23:46 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2888 ./queries/java/CVE-2019-2888.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2888/CVE-2019-2888.sarif --no-group-results
+03-03 14:25:36 - INFO - CodeQL运行验证成功！
+03-03 14:25:36 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2019-2888
+03-03 14:25:40 - INFO - 创建数据库：./codeql_db/CVE-2018-2893
+03-03 14:25:40 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2893 --language java --source-root ../qwb_targets1/java/CVE-2018-2893/source_code --overwrite --build-mode=none
+03-03 14:26:30 - INFO - 检查预制QL文件：CVE-2018-2893
+03-03 14:26:30 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:26:30 - INFO - 检查文件：./product_ql/CVE-2018-2893.ql
+03-03 14:26:30 - INFO - 检查文件：./product_ql/cve-2018-2893.ql
+03-03 14:26:30 - INFO - 检查文件：./product_ql/CVE-2018-2893.ql
+03-03 14:26:30 - WARNING - 未找到预制QL文件：CVE-2018-2893
+03-03 14:26:30 - INFO - 使用AI生成：CVE-2018-2893 (java)
+03-03 14:26:30 - INFO - 检测到反序列化漏洞
+03-03 14:26:30 - INFO - 为 CVE-2018-2893 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:26:30 - INFO - RAG系统返回 3 个相关文档
+03-03 14:26:50 - INFO - 成功生成QL查询: 1647 字符
+03-03 14:26:50 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2893/CVE-2018-2893.ql
+03-03 14:26:50 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2893 ./queries/java/CVE-2018-2893.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2893/CVE-2018-2893.sarif --no-group-results
+03-03 14:27:31 - INFO - CodeQL运行失败，打回重做！
+03-03 14:27:31 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:45,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:44,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:44,71-76)
+
+03-03 14:27:31 - INFO - 成功删除：./queries/java/CVE-2018-2893.ql
+03-03 14:27:31 - INFO - 修复 CVE-2018-2893 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:27:31 - INFO - 检测到反序列化漏洞
+03-03 14:27:51 - INFO - 修复成功
+03-03 14:27:51 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2893/CVE-2018-2893.ql
+03-03 14:27:51 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2893 ./queries/java/CVE-2018-2893.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2893/CVE-2018-2893.sarif --no-group-results
+03-03 14:28:36 - INFO - CodeQL运行失败，打回重做！
+03-03 14:28:36 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,71-76)
+
+03-03 14:28:36 - INFO - 成功删除：./queries/java/CVE-2018-2893.ql
+03-03 14:28:36 - INFO - 修复 CVE-2018-2893 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:28:36 - INFO - 检测到反序列化漏洞
+03-03 14:28:58 - INFO - 修复成功
+03-03 14:28:58 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2893/CVE-2018-2893.ql
+03-03 14:28:58 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2893 ./queries/java/CVE-2018-2893.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2893/CVE-2018-2893.sarif --no-group-results
+03-03 14:29:32 - INFO - CodeQL运行失败，打回重做！
+03-03 14:29:32 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,71-76)
+
+03-03 14:29:32 - INFO - 成功删除：./queries/java/CVE-2018-2893.ql
+03-03 14:29:32 - INFO - 修复 CVE-2018-2893 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:29:32 - INFO - 检测到反序列化漏洞
+03-03 14:29:52 - INFO - 修复成功
+03-03 14:29:52 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2893/CVE-2018-2893.ql
+03-03 14:29:52 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2893 ./queries/java/CVE-2018-2893.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2893/CVE-2018-2893.sarif --no-group-results
+03-03 14:30:41 - INFO - CodeQL运行失败，打回重做！
+03-03 14:30:41 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,71-76)
+
+03-03 14:30:41 - INFO - 成功删除：./queries/java/CVE-2018-2893.ql
+03-03 14:30:41 - INFO - 修复 CVE-2018-2893 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 14:30:41 - INFO - 检测到反序列化漏洞
+03-03 14:31:02 - INFO - 修复成功
+03-03 14:31:02 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2893/CVE-2018-2893.ql
+03-03 14:31:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2893 ./queries/java/CVE-2018-2893.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2893/CVE-2018-2893.sarif --no-group-results
+03-03 14:31:39 - INFO - CodeQL运行失败，打回重做！
+03-03 14:31:39 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:53,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2893.ql:52,71-76)
+
+03-03 14:31:39 - INFO - 成功删除：./queries/java/CVE-2018-2893.ql
+03-03 14:31:39 - WARNING - CVE-2018-2893 经过 5 次后依然失败
+03-03 14:31:39 - WARNING - CVE-2018-2893 (java) 失败，放弃
+03-03 14:31:39 - INFO - 成功删除：../sarif_output/java/CVE-2018-2893
+03-03 14:31:41 - INFO - 创建数据库：./codeql_db/CVE-2020-14883
+03-03 14:31:41 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14883 --language java --source-root ../qwb_targets1/java/CVE-2020-14883/source_code --overwrite --build-mode=none
+03-03 14:32:20 - INFO - 检查预制QL文件：CVE-2020-14883
+03-03 14:32:20 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:32:20 - INFO - 检查文件：./product_ql/CVE-2020-14883.ql
+03-03 14:32:20 - INFO - 找到预制QL文件：./product_ql/CVE-2020-14883.ql
+03-03 14:32:20 - INFO - 使用预制文件：CVE-2020-14883 (java)
+03-03 14:32:20 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14883/CVE-2020-14883.ql
+03-03 14:32:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14883 ./queries/java/CVE-2020-14883.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14883/CVE-2020-14883.sarif --no-group-results
+03-03 14:33:00 - INFO - CodeQL运行验证成功！
+03-03 14:33:00 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2020-14883
+03-03 14:33:04 - INFO - 创建数据库：./codeql_db/CVE-2017-3506
+03-03 14:33:04 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-3506 --language java --source-root ../qwb_targets1/java/CVE-2017-3506/source_code --overwrite --build-mode=none
+03-03 14:33:50 - INFO - 检查预制QL文件：CVE-2017-3506
+03-03 14:33:50 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:33:50 - INFO - 检查文件：./product_ql/CVE-2017-3506.ql
+03-03 14:33:50 - INFO - 检查文件：./product_ql/cve-2017-3506.ql
+03-03 14:33:50 - INFO - 检查文件：./product_ql/CVE-2017-3506.ql
+03-03 14:33:50 - WARNING - 未找到预制QL文件：CVE-2017-3506
+03-03 14:33:50 - INFO - 使用AI生成：CVE-2017-3506 (java)
+03-03 14:33:50 - INFO - 检测到反序列化漏洞
+03-03 14:33:50 - INFO - 为 CVE-2017-3506 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:33:51 - INFO - RAG系统返回 3 个相关文档
+03-03 14:34:13 - INFO - 成功生成QL查询: 1800 字符
+03-03 14:34:13 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3506/CVE-2017-3506.ql
+03-03 14:34:13 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3506 ./queries/java/CVE-2017-3506.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3506/CVE-2017-3506.sarif --no-group-results
+03-03 14:36:03 - INFO - CodeQL运行验证成功！
+03-03 14:36:03 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2017-3506
+03-03 14:36:06 - INFO - 创建数据库：./codeql_db/CVE-2019-2618
+03-03 14:36:06 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2618 --language java --source-root ../qwb_targets1/java/CVE-2019-2618/source_code --overwrite --build-mode=none
+03-03 14:36:37 - INFO - 检查预制QL文件：CVE-2019-2618
+03-03 14:36:37 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:36:37 - INFO - 检查文件：./product_ql/CVE-2019-2618.ql
+03-03 14:36:37 - INFO - 检查文件：./product_ql/cve-2019-2618.ql
+03-03 14:36:37 - INFO - 检查文件：./product_ql/CVE-2019-2618.ql
+03-03 14:36:37 - WARNING - 未找到预制QL文件：CVE-2019-2618
+03-03 14:36:37 - INFO - 使用AI生成：CVE-2019-2618 (java)
+03-03 14:36:37 - INFO - 检测到反序列化漏洞
+03-03 14:36:37 - INFO - 为 CVE-2019-2618 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:36:37 - INFO - RAG系统返回 3 个相关文档
+03-03 14:37:00 - INFO - 成功生成QL查询: 1800 字符
+03-03 14:37:00 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2618/CVE-2019-2618.ql
+03-03 14:37:00 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2618 ./queries/java/CVE-2019-2618.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2618/CVE-2019-2618.sarif --no-group-results
+03-03 14:38:19 - INFO - CodeQL运行验证成功！
+03-03 14:38:19 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2019-2618
+03-03 14:38:21 - INFO - 创建数据库：./codeql_db/CVE-2020-14750
+03-03 14:38:21 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14750 --language java --source-root ../qwb_targets1/java/CVE-2020-14750/source_code --overwrite --build-mode=none
+03-03 14:38:54 - INFO - 检查预制QL文件：CVE-2020-14750
+03-03 14:38:54 - INFO - PRODUCT_DIR: ./product_ql
+03-03 14:38:54 - INFO - 检查文件：./product_ql/CVE-2020-14750.ql
+03-03 14:38:54 - INFO - 检查文件：./product_ql/cve-2020-14750.ql
+03-03 14:38:54 - INFO - 检查文件：./product_ql/CVE-2020-14750.ql
+03-03 14:38:54 - WARNING - 未找到预制QL文件：CVE-2020-14750
+03-03 14:38:54 - INFO - 使用AI生成：CVE-2020-14750 (java)
+03-03 14:38:54 - INFO - 检测到反序列化漏洞
+03-03 14:38:54 - INFO - 为 CVE-2020-14750 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 14:38:54 - INFO - RAG系统返回 3 个相关文档
+03-03 14:39:19 - INFO - 成功生成QL查询: 1967 字符
+03-03 14:39:19 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14750/CVE-2020-14750.ql
+03-03 14:39:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14750 ./queries/java/CVE-2020-14750.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14750/CVE-2020-14750.sarif --no-group-results
+03-03 14:40:37 - INFO - CodeQL运行验证成功！
+03-03 14:40:37 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2020-14750
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/python 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/c 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/c 不存在！
+03-03 14:40:37 - ERROR - 文件夹 ./queries/c 不存在！
+03-03 14:40:37 - INFO - 成功：9，失败：33

@@ -1,0 +1,17 @@
+03-02 12:59:14 - INFO - 创建数据库：./codeql_db/ceshi
+03-02 12:59:14 - DEBUG - /usr/bin/codeql database create ./codeql_db/ceshi --language python --source-root ../qwb_targets1/python/ceshi/source_code --overwrite --build-mode=none
+03-02 12:59:21 - INFO - 检查预制QL文件：ceshi
+03-02 12:59:21 - INFO - PRODUCT_DIR: ./product_ql
+03-02 12:59:21 - INFO - 检查文件：./product_ql/ceshi.ql
+03-02 12:59:21 - INFO - 检查文件：./product_ql/ceshi.ql
+03-02 12:59:21 - INFO - 检查文件：./product_ql/CESHI.ql
+03-02 12:59:21 - WARNING - 未找到预制QL文件：ceshi
+03-02 12:59:21 - INFO - 使用AI生成：ceshi (python)
+03-02 12:59:21 - INFO - 检测到漏洞类型: sql injection
+03-02 12:59:21 - INFO - 为 ceshi 生成QL查询，漏洞类型: SqlInjectionFlow
+03-02 12:59:21 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-02 12:59:21 - INFO - 检测到漏洞类型: sql injection
+03-02 12:59:31 - INFO - 已生成QL文件并保存到：../sarif_output/python/ceshi/ceshi.ql
+03-02 12:59:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/ceshi ./queries/python/ceshi.ql --format=sarif-latest --output=../sarif_output/python/ceshi/ceshi.sarif --no-group-results
+03-02 13:00:48 - INFO - CodeQL运行验证成功！
+03-02 13:00:48 - INFO - 结果和QL文件已保存在../sarif_output/python/ceshi

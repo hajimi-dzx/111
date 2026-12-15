@@ -1,0 +1,16 @@
+02-13 00:42:49 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql
+02-13 00:42:51 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Referenced pack 'codeql/cpp-all' was not found locally, and no lock file is present for 'product-ql'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'product-ql' depends on 'codeql/cpp-all@*', but pack 'codeql/cpp-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+A fatal error occurred: Could not resolve library path for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql
+
+02-13 00:42:51 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql
+02-13 00:42:52 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Referenced pack 'codeql/cpp-all' was not found locally, and no lock file is present for 'product-ql'. Run 'codeql pack install' to create the lock file and download the dependencies. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+ERROR: No valid pack solution found:
+Because 'product-ql' depends on 'codeql/cpp-all@*', but pack 'codeql/cpp-all' was not found, version solving failed.
+ (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/qlpack.yml:1,1-1)
+A fatal error occurred: Could not resolve library path for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql
+

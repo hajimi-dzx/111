@@ -1,0 +1,335 @@
+03-02 14:54:42 - INFO - 找到 27 个Java项目
+03-02 14:54:42 - INFO - 
+=== 处理项目 1/27: CVE-2019-2890 ===
+03-02 14:54:48 - INFO - 创建数据库：./codeql_db/CVE-2019-2890
+03-02 14:54:48 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2890 --language java --source-root ../qwb_targets1/java/CVE-2019-2890/source_code --overwrite --build-mode=none
+03-02 14:56:57 - INFO - 检查预制QL文件：CVE-2019-2890
+03-02 14:56:57 - INFO - PRODUCT_DIR: ./product_ql
+03-02 14:56:57 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-02 14:56:57 - INFO - 找到预制QL文件：./product_ql/CVE-2019-2890.ql
+03-02 14:56:57 - INFO - 使用预制文件：CVE-2019-2890 (java)
+03-02 14:56:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 14:56:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 14:57:47 - INFO - CodeQL运行失败，打回重做！
+03-02 14:57:47 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,71-76)
+
+03-02 14:57:47 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 14:57:47 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 14:57:47 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 14:58:01 - INFO - 修复成功
+03-02 14:58:01 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 14:58:01 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:00:00 - INFO - CodeQL运行失败，打回重做！
+03-02 15:00:00 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+WARNING: A path-problem query must select an edge relation. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:1,1-10,4)
+[1/1 comp 1m31s] Compiled /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+Starting evaluation of my-java/CVE-2019-2890.ql.
+[1/1 eval 10.4s] Evaluation done; writing results to my-java/CVE-2019-2890.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2019-2890/results/my-java/CVE-2019-2890.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:00:00 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:00:00 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-02 15:00:00 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:00:13 - INFO - 修复成功
+03-02 15:00:13 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:00:13 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:00:28 - INFO - CodeQL运行失败，打回重做！
+03-02 15:00:28 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2019-2890/results/my-java/CVE-2019-2890.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:00:28 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:00:28 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-289...
+03-02 15:00:28 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:00:42 - INFO - 修复成功
+03-02 15:00:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:00:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:00:56 - INFO - CodeQL运行失败，打回重做！
+03-02 15:00:56 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2019-2890/results/my-java/CVE-2019-2890.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:00:56 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:00:56 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-289...
+03-02 15:00:56 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:01:10 - INFO - 修复成功
+03-02 15:01:10 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-02 15:01:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-02 15:01:24 - INFO - CodeQL运行失败，打回重做！
+03-02 15:01:24 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2019-2890/results/my-java/CVE-2019-2890.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:01:24 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-02 15:01:24 - WARNING - CVE-2019-2890 经过 5 次后依然失败
+03-02 15:01:24 - WARNING - CVE-2019-2890 (java) 失败，放弃
+03-02 15:01:24 - INFO - 成功删除：../sarif_output/java/CVE-2019-2890
+03-02 15:01:24 - INFO - ❌ 失败: CVE-2019-2890, 处理结果: False
+03-02 15:01:26 - INFO - 
+=== 处理项目 2/27: CVE-2018-2894 ===
+03-02 15:01:28 - INFO - 创建数据库：./codeql_db/CVE-2018-2894
+03-02 15:01:28 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2894 --language java --source-root ../qwb_targets1/java/CVE-2018-2894/source_code --overwrite --build-mode=none
+03-02 15:02:13 - INFO - 检查预制QL文件：CVE-2018-2894
+03-02 15:02:13 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:02:13 - INFO - 检查文件：./product_ql/CVE-2018-2894.ql
+03-02 15:02:13 - INFO - 找到预制QL文件：./product_ql/CVE-2018-2894.ql
+03-02 15:02:13 - INFO - 使用预制文件：CVE-2018-2894 (java)
+03-02 15:02:13 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-02 15:02:13 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-02 15:02:48 - INFO - CodeQL运行验证成功！
+03-02 15:02:48 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2018-2894
+03-02 15:02:48 - INFO - ✅ 成功: CVE-2018-2894, 处理结果: True
+03-02 15:02:50 - INFO - 
+=== 处理项目 3/27: CVE-2016-3510 ===
+03-02 15:02:55 - INFO - 创建数据库：./codeql_db/CVE-2016-3510
+03-02 15:02:55 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2016-3510 --language java --source-root ../qwb_targets1/java/CVE-2016-3510/source_code --overwrite --build-mode=none
+03-02 15:03:45 - INFO - 检查预制QL文件：CVE-2016-3510
+03-02 15:03:45 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:03:45 - INFO - 检查文件：./product_ql/CVE-2016-3510.ql
+03-02 15:03:45 - INFO - 找到预制QL文件：./product_ql/CVE-2016-3510.ql
+03-02 15:03:45 - INFO - 使用预制文件：CVE-2016-3510 (java)
+03-02 15:03:45 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-02 15:03:45 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-02 15:04:30 - INFO - CodeQL运行失败，打回重做！
+03-02 15:04:30 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,71-76)
+
+03-02 15:04:30 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-02 15:04:30 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-02 15:04:30 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:04:46 - INFO - 修复成功
+03-02 15:04:46 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-02 15:04:46 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-02 15:05:28 - INFO - CodeQL运行失败，打回重做！
+03-02 15:05:28 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,71-76)
+
+03-02 15:05:28 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-02 15:05:28 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-02 15:05:28 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:05:45 - INFO - 修复成功
+03-02 15:05:45 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-02 15:05:45 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-02 15:06:19 - INFO - CodeQL运行失败，打回重做！
+03-02 15:06:19 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+WARNING: A path-problem query must select an edge relation. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:1,1-10,4)
+[1/1] Found in cache: /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+Starting evaluation of my-java/CVE-2016-3510.ql.
+[1/1 eval 10.8s] Evaluation done; writing results to my-java/CVE-2016-3510.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2016-3510/results/my-java/CVE-2016-3510.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:06:19 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-02 15:06:19 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-02 15:06:19 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:06:37 - INFO - 修复成功
+03-02 15:06:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-02 15:06:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-02 15:06:51 - INFO - CodeQL运行失败，打回重做！
+03-02 15:06:51 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2016-3510/results/my-java/CVE-2016-3510.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:06:51 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-02 15:06:51 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-351...
+03-02 15:06:51 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:07:15 - INFO - 修复成功
+03-02 15:07:15 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-02 15:07:15 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-02 15:07:27 - INFO - CodeQL运行失败，打回重做！
+03-02 15:07:27 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2016-3510/results/my-java/CVE-2016-3510.bqrs.
+Error was: Expected result pattern(s) are not present for path-problem query: Expected at least two result patterns. These should include at least an 'edges' result set (see https://codeql.github.com/docs/writing-codeql-queries/creating-path-queries/). [INVALID_RESULT_PATTERNS]
+
+03-02 15:07:27 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-02 15:07:27 - WARNING - CVE-2016-3510 经过 5 次后依然失败
+03-02 15:07:27 - WARNING - CVE-2016-3510 (java) 失败，放弃
+03-02 15:07:27 - INFO - 成功删除：../sarif_output/java/CVE-2016-3510
+03-02 15:07:27 - INFO - ❌ 失败: CVE-2016-3510, 处理结果: False
+03-02 15:07:29 - INFO - 
+=== 处理项目 4/27: CVE-2017-3248 ===
+03-02 15:07:32 - INFO - 创建数据库：./codeql_db/CVE-2017-3248
+03-02 15:07:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-3248 --language java --source-root ../qwb_targets1/java/CVE-2017-3248/source_code --overwrite --build-mode=none
+03-02 15:08:17 - INFO - 检查预制QL文件：CVE-2017-3248
+03-02 15:08:17 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:08:17 - INFO - 检查文件：./product_ql/CVE-2017-3248.ql
+03-02 15:08:17 - INFO - 找到预制QL文件：./product_ql/CVE-2017-3248.ql
+03-02 15:08:17 - INFO - 使用预制文件：CVE-2017-3248 (java)
+03-02 15:08:17 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-02 15:08:17 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-02 15:08:58 - INFO - CodeQL运行失败，打回重做！
+03-02 15:08:58 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,71-76)
+
+03-02 15:08:58 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-02 15:08:58 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-02 15:08:58 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:09:16 - INFO - 修复成功
+03-02 15:09:16 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-02 15:09:16 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-02 15:10:25 - INFO - CodeQL运行失败，打回重做！
+03-02 15:10:25 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,71-76)
+
+03-02 15:10:25 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-02 15:10:25 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-02 15:10:25 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:10:42 - INFO - 修复成功
+03-02 15:10:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-02 15:10:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-02 15:11:38 - INFO - CodeQL运行失败，打回重做！
+03-02 15:11:38 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,71-76)
+
+03-02 15:11:38 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-02 15:11:38 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-02 15:11:38 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:11:55 - INFO - 修复成功
+03-02 15:11:55 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-02 15:11:55 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-02 15:12:45 - INFO - CodeQL运行失败，打回重做！
+03-02 15:12:45 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,71-76)
+
+03-02 15:12:45 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-02 15:12:45 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-02 15:12:45 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:13:03 - INFO - 修复成功
+03-02 15:13:03 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-02 15:13:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-02 15:14:03 - INFO - CodeQL运行失败，打回重做！
+03-02 15:14:03 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,71-76)
+
+03-02 15:14:03 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-02 15:14:03 - WARNING - CVE-2017-3248 经过 5 次后依然失败
+03-02 15:14:03 - WARNING - CVE-2017-3248 (java) 失败，放弃
+03-02 15:14:03 - INFO - 成功删除：../sarif_output/java/CVE-2017-3248
+03-02 15:14:03 - INFO - ❌ 失败: CVE-2017-3248, 处理结果: False
+03-02 15:14:05 - INFO - 
+=== 处理项目 5/27: CVE-2020-14882 ===
+03-02 15:14:09 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+03-02 15:14:09 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+03-02 15:14:59 - INFO - 检查预制QL文件：CVE-2020-14882
+03-02 15:14:59 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:14:59 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+03-02 15:14:59 - INFO - 找到预制QL文件：./product_ql/CVE-2020-14882.ql
+03-02 15:14:59 - INFO - 使用预制文件：CVE-2020-14882 (java)
+03-02 15:14:59 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-02 15:14:59 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-02 15:15:47 - INFO - CodeQL运行验证成功！
+03-02 15:15:47 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2020-14882
+03-02 15:15:47 - INFO - ✅ 成功: CVE-2020-14882, 处理结果: True
+03-02 15:15:49 - INFO - 
+=== 处理项目 6/27: CVE-2019-2729 ===
+03-02 15:15:51 - INFO - 创建数据库：./codeql_db/CVE-2019-2729
+03-02 15:15:51 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2729 --language java --source-root ../qwb_targets1/java/CVE-2019-2729/source_code --overwrite --build-mode=none
+03-02 15:17:02 - INFO - 检查预制QL文件：CVE-2019-2729
+03-02 15:17:02 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:17:02 - INFO - 检查文件：./product_ql/CVE-2019-2729.ql
+03-02 15:17:02 - INFO - 找到预制QL文件：./product_ql/CVE-2019-2729.ql
+03-02 15:17:02 - INFO - 使用预制文件：CVE-2019-2729 (java)
+03-02 15:17:02 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-02 15:17:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-02 15:17:43 - INFO - CodeQL运行验证成功！
+03-02 15:17:43 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2019-2729
+03-02 15:17:43 - INFO - ✅ 成功: CVE-2019-2729, 处理结果: True
+03-02 15:17:45 - INFO - 
+=== 处理项目 7/27: CVE-2018-3191 ===
+03-02 15:17:49 - INFO - 创建数据库：./codeql_db/CVE-2018-3191
+03-02 15:17:49 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3191 --language java --source-root ../qwb_targets1/java/CVE-2018-3191/source_code --overwrite --build-mode=none
+03-02 15:18:41 - INFO - 检查预制QL文件：CVE-2018-3191
+03-02 15:18:41 - INFO - PRODUCT_DIR: ./product_ql
+03-02 15:18:41 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+03-02 15:18:41 - INFO - 找到预制QL文件：./product_ql/CVE-2018-3191.ql
+03-02 15:18:41 - INFO - 使用预制文件：CVE-2018-3191 (java)
+03-02 15:18:41 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-02 15:18:41 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-02 15:19:34 - INFO - CodeQL运行失败，打回重做！
+03-02 15:19:34 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: unexpected input '}' expecting one of: 'any', 'avg', 'boolean', 'count', 'date', 'exists', 'false', 'float', 'forall', 'forex', 'if', 'int', 'max', 'min', 'not', 'none', 'rank', 'result', 'strictcount', 'strictsum', 'strictconcat', 'concat', 'string', 'sum', 'super', 'this', 'true', '-', '(', '[', '+', Lowerid, Upperid, Atlowerid, Integer, Float, String (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,3-4)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,13-33)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,71-76)
+
+03-02 15:19:34 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-02 15:19:34 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-02 15:19:34 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 15:19:51 - INFO - 修复成功
+03-02 15:19:51 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-02 15:19:51 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-02 15:21:04 - INFO - CodeQL运行失败，打回重做！
+03-02 15:21:04 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,5-10)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,71-76)
+
+03-02 15:21:04 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-02 15:21:04 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-02 15:21:04 - WARNING - 未能识别具体漏洞类型，使用通用配置

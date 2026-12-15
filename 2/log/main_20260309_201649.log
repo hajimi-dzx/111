@@ -1,0 +1,19 @@
+03-09 20:16:50 - INFO - 待预处理项目：1
+03-09 20:16:52 - INFO - 创建数据库：./codeql_db/dzx
+03-09 20:16:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/dzx --language python --source-root ../qwb_targets1/python/dzx/source_code --overwrite --build-mode=none
+03-09 20:17:00 - INFO - 检查预制QL文件：dzx
+03-09 20:17:00 - INFO - PRODUCT_DIR: ./product_ql
+03-09 20:17:00 - INFO - 检查文件：./product_ql/dzx.ql
+03-09 20:17:00 - INFO - 检查文件：./product_ql/dzx.ql
+03-09 20:17:00 - INFO - 检查文件：./product_ql/DZX.ql
+03-09 20:17:00 - WARNING - 未找到预制QL文件：dzx
+03-09 20:17:00 - INFO - 使用AI生成：dzx (python)
+03-09 20:17:00 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-09 20:17:00 - INFO - 为 dzx 生成QL查询，漏洞类型: SqlInjectionFlow
+03-09 20:17:00 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-09 20:17:00 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-09 20:17:11 - INFO - 已生成QL文件并保存到：../sarif_output/python/dzx/dzx.ql
+03-09 20:17:11 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/dzx ./queries/python/dzx.ql --format=sarif-latest --output=../sarif_output/python/dzx/dzx.sarif --no-group-results
+03-09 20:18:30 - INFO - CodeQL运行验证成功！
+03-09 20:18:30 - INFO - 结果和QL文件已保存在../sarif_output/python/dzx
+03-09 20:18:30 - INFO - 成功：1，失败：0

@@ -1,0 +1,66 @@
+02-25 16:56:33 - INFO - 创建数据库：./codeql_db/CVE-2016-0638
+02-25 16:56:33 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2016-0638 --language java --source-root ../qwb_targets1/java/CVE-2016-0638/source_code --overwrite --build-mode=none
+02-25 16:57:10 - INFO - 检查预制QL文件：CVE-2016-0638
+02-25 16:57:10 - INFO - PRODUCT_DIR: ./product_ql
+02-25 16:57:10 - INFO - 检查文件：./product_ql/CVE-2016-0638.ql
+02-25 16:57:10 - INFO - 检查文件：./product_ql/cve-2016-0638.ql
+02-25 16:57:10 - INFO - 检查文件：./product_ql/CVE-2016-0638.ql
+02-25 16:57:10 - WARNING - 未找到预制QL文件：CVE-2016-0638
+02-25 16:57:10 - INFO - 使用AI生成：CVE-2016-0638 (java)
+02-25 16:57:24 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+02-25 16:57:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+02-25 16:57:55 - INFO - CodeQL运行失败，打回重做！
+02-25 16:57:55 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:3,8-51)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:51,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:50,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:16,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:17,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:18,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:25,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:26,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:33,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:33,57-65)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:41,14-26)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:53,6-21)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:53,40-55)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:54,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:17,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:25,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:33,13-34)
+
+02-25 16:57:55 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+02-25 16:58:07 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+02-25 16:58:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+02-25 16:58:38 - INFO - CodeQL运行失败，打回重做！
+02-25 16:58:38 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:20,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:28,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:41,14-26)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:50,20-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:50,47-65)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:27,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:35,22-43)
+
+02-25 16:58:38 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql
+02-25 16:58:49 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-0638/CVE-2016-0638.ql
+02-25 16:58:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-0638 ./queries/java/CVE-2016-0638.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-0638/CVE-2016-0638.sarif --no-group-results
+02-25 16:59:21 - INFO - CodeQL运行失败，打回重做！
+02-25 16:59:21 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:20,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:28,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:41,14-26)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:50,20-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:50,47-65)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:27,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-0638.ql:35,22-43)
+
+02-25 16:59:21 - INFO - 成功删除：./queries/java/CVE-2016-0638.ql

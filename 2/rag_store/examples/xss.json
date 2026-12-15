@@ -1,0 +1,11 @@
+[
+  {
+    "vulnerability_type": "xss",
+    "description": "XSS漏洞，攻击者可以通过注入恶意脚本攻击用户",
+    "query": "/**\n * @name XSS漏洞检测\n * @description 跨站脚本攻击漏洞，攻击者可以通过注入恶意脚本攻击用户\n * @id java/xss-vulnerability\n * @kind path-problem\n * @problem.severity error\n * @security-severity 6.1\n * @tags security\n *       external/cwe/cwe-079\n */\n\nimport java\nimport semmle.code.java.dataflow.TaintTracking\nimport semmle.code.java.dataflow.FlowSources\n\nclass XssSink extends MethodCall {\n  XssSink() {\n    this.getMethod().hasName(\"write\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"javax.servlet.jsp\", \"JspWriter\")\n    or\n    this.getMethod().hasName(\"print\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"java.io\", \"PrintWriter\")\n    or\n    this.getMethod().hasName(\"println\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"java.io\", \"PrintWriter\")\n  }\n}\n\nmodule XssConfig implements DataFlow::ConfigSig {\n  predicate isSource(DataFlow::Node source) {\n    source instanceof RemoteFlowSource\n  }\n\n  predicate isSink(DataFlow::Node sink) {\n    exists(XssSink call |\n      sink.asExpr() = call.getAnArgument()\n    )\n  }\n\n  predicate isAdditionalFlowStep(DataFlow::Node node1, DataFlow::Node node2) {\n    false\n  }\n}\n\nmodule XssFlow = TaintTracking::Global<XssConfig>;\nimport XssFlow::PathGraph\n\nfrom XssFlow::PathNode source, XssFlow::PathNode sink\nwhere XssFlow::flowPath(source, sink)\nselect sink.getNode(), source, sink, \"XSS漏洞：用户输入未经过滤直接输出到页面\"",
+    "metadata": {
+      "cwe": "CWE-079",
+      "severity": "6.1"
+    }
+  }
+]

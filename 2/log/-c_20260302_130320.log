@@ -1,0 +1,17 @@
+03-02 13:03:23 - INFO - 创建数据库：./codeql_db/CVE-2017-0199
+03-02 13:03:23 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-0199 --language python --source-root ../qwb_targets1/python/CVE-2017-0199/source_code --overwrite --build-mode=none
+03-02 13:03:34 - INFO - 检查预制QL文件：CVE-2017-0199
+03-02 13:03:34 - INFO - PRODUCT_DIR: ./product_ql
+03-02 13:03:34 - INFO - 检查文件：./product_ql/CVE-2017-0199.ql
+03-02 13:03:34 - INFO - 检查文件：./product_ql/cve-2017-0199.ql
+03-02 13:03:34 - INFO - 检查文件：./product_ql/CVE-2017-0199.ql
+03-02 13:03:34 - WARNING - 未找到预制QL文件：CVE-2017-0199
+03-02 13:03:34 - INFO - 使用AI生成：CVE-2017-0199 (python)
+03-02 13:03:34 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 13:03:34 - INFO - 为 CVE-2017-0199 生成QL查询，漏洞类型: SqlInjectionFlow
+03-02 13:03:34 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-02 13:03:34 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-02 13:03:44 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2017-0199/CVE-2017-0199.ql
+03-02 13:03:44 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-0199 ./queries/python/CVE-2017-0199.ql --format=sarif-latest --output=../sarif_output/python/CVE-2017-0199/CVE-2017-0199.sarif --no-group-results
+03-02 13:05:00 - INFO - CodeQL运行验证成功！
+03-02 13:05:00 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2017-0199

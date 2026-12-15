@@ -1,0 +1,231 @@
+=== 2026-03-03 20:17:27 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:17:39 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjection
+import DataFlow::PathGraph
+
+from DataFlow::PathNode source, DataFlow::PathNode sink
+where SqlInjection::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:17:51 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:17:58 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjection
+import DataFlow::PathGraph
+
+from DataFlow::PathNode source, DataFlow::PathNode sink
+where SqlInjection::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:18:10 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:18:18 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjection
+import DataFlow::PathGraph
+
+from DataFlow::PathNode source, DataFlow::PathNode sink
+where SqlInjection::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:18:30 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjection
+import semmle.python.security.dataflow.SqlInjectionFlow
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:18:37 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:43:38 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjection
+import DataFlow::PathGraph
+
+from DataFlow::PathNode source, DataFlow::PathNode sink
+where SqlInjection::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:44:11 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"
+=== 2026-03-03 20:44:18 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test0
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"

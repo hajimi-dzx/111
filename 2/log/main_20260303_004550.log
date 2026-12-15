@@ -1,0 +1,1743 @@
+03-03 00:45:52 - INFO - 待预处理项目：42
+03-03 00:45:54 - INFO - 创建数据库：./codeql_db/CVE-2019-2890
+03-03 00:45:54 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2890 --language java --source-root ../qwb_targets1/java/CVE-2019-2890/source_code --overwrite --build-mode=none
+03-03 00:46:26 - INFO - 检查预制QL文件：CVE-2019-2890
+03-03 00:46:26 - INFO - PRODUCT_DIR: ./product_ql
+03-03 00:46:26 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-03 00:46:26 - INFO - 检查文件：./product_ql/cve-2019-2890.ql
+03-03 00:46:26 - INFO - 检查文件：./product_ql/CVE-2019-2890.ql
+03-03 00:46:26 - WARNING - 未找到预制QL文件：CVE-2019-2890
+03-03 00:46:26 - INFO - 使用AI生成：CVE-2019-2890 (java)
+03-03 00:46:26 - INFO - 检测到反序列化漏洞
+03-03 00:46:26 - INFO - 为 CVE-2019-2890 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 00:46:26 - INFO - 加载Java知识文档: vulnerability_patterns.md
+03-03 00:46:26 - INFO - 加载Java知识文档: dataflow_basics.md
+03-03 00:46:29 - INFO - 索引构建完成，共 8 个文档
+03-03 00:46:29 - INFO - RAG系统加载完成，共 8 个文档
+03-03 00:46:29 - INFO - RAG系统返回 3 个相关文档
+03-03 00:46:53 - INFO - 成功生成QL查询: 1800 字符
+03-03 00:46:53 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 00:46:53 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 00:46:58 - INFO - CodeQL运行失败，打回重做！
+03-03 00:46:58 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,13-33)
+
+03-03 00:46:58 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 00:46:58 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 00:46:58 - INFO - 检测到反序列化漏洞
+03-03 00:47:22 - INFO - 修复成功
+03-03 00:47:22 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 00:47:22 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 00:47:27 - INFO - CodeQL运行失败，打回重做！
+03-03 00:47:27 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,13-33)
+
+03-03 00:47:27 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 00:47:27 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 00:47:27 - INFO - 检测到反序列化漏洞
+03-03 00:47:51 - INFO - 修复成功
+03-03 00:47:51 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 00:47:51 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 00:47:56 - INFO - CodeQL运行失败，打回重做！
+03-03 00:47:56 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,13-33)
+
+03-03 00:47:56 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 00:47:56 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 00:47:56 - INFO - 检测到反序列化漏洞
+03-03 00:48:20 - INFO - 修复成功
+03-03 00:48:20 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 00:48:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 00:48:25 - INFO - CodeQL运行失败，打回重做！
+03-03 00:48:25 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,13-33)
+
+03-03 00:48:25 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 00:48:25 - INFO - 修复 CVE-2019-2890 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 00:48:25 - INFO - 检测到反序列化漏洞
+03-03 00:48:49 - INFO - 修复成功
+03-03 00:48:49 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2890/CVE-2019-2890.ql
+03-03 00:48:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2890 ./queries/java/CVE-2019-2890.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2890/CVE-2019-2890.sarif --no-group-results
+03-03 00:48:54 - INFO - CodeQL运行失败，打回重做！
+03-03 00:48:54 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2890.ql:44,13-33)
+
+03-03 00:48:54 - INFO - 成功删除：./queries/java/CVE-2019-2890.ql
+03-03 00:48:54 - WARNING - CVE-2019-2890 经过 5 次后依然失败
+03-03 00:48:54 - WARNING - CVE-2019-2890 (java) 失败，放弃
+03-03 00:48:54 - INFO - 成功删除：../sarif_output/java/CVE-2019-2890
+03-03 00:48:56 - INFO - 创建数据库：./codeql_db/CVE-2018-2894
+03-03 00:48:56 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2894 --language java --source-root ../qwb_targets1/java/CVE-2018-2894/source_code --overwrite --build-mode=none
+03-03 00:49:31 - INFO - 检查预制QL文件：CVE-2018-2894
+03-03 00:49:31 - INFO - PRODUCT_DIR: ./product_ql
+03-03 00:49:31 - INFO - 检查文件：./product_ql/CVE-2018-2894.ql
+03-03 00:49:31 - INFO - 找到预制QL文件：./product_ql/CVE-2018-2894.ql
+03-03 00:49:31 - INFO - 使用预制文件：CVE-2018-2894 (java)
+03-03 00:49:31 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 00:49:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 00:49:36 - INFO - CodeQL运行失败，打回重做！
+03-03 00:49:36 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:14,8-45)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:57,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:56,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:34,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:36,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:39,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:48,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:16,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:29,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:30,10-19)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:59,6-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:59,40-55)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:60,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:39,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,13-33)
+
+03-03 00:49:36 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 00:49:36 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 00:49:36 - INFO - 检测到反序列化漏洞
+03-03 00:50:03 - INFO - 修复成功
+03-03 00:50:03 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 00:50:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 00:50:08 - INFO - CodeQL运行失败，打回重做！
+03-03 00:50:08 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:14,8-45)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:61,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:60,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:40,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:42,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:52,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:16,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:34,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,12-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,6-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,40-55)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:64,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,13-33)
+
+03-03 00:50:08 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 00:50:08 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 00:50:09 - INFO - 检测到反序列化漏洞
+03-03 00:50:35 - INFO - 修复成功
+03-03 00:50:35 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 00:50:35 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 00:50:40 - INFO - CodeQL运行失败，打回重做！
+03-03 00:50:40 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:14,8-45)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:61,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:60,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:40,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:42,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:52,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:16,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:34,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,12-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,6-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,40-55)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:64,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,13-33)
+
+03-03 00:50:40 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 00:50:40 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 00:50:40 - INFO - 检测到反序列化漏洞
+03-03 00:51:06 - INFO - 修复成功
+03-03 00:51:06 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 00:51:06 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 00:51:12 - INFO - CodeQL运行失败，打回重做！
+03-03 00:51:12 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:14,8-45)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:61,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:60,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:40,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:42,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:52,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:16,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:34,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,12-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,6-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,40-55)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:64,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,13-33)
+
+03-03 00:51:12 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 00:51:12 - INFO - 修复 CVE-2018-2894 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2...
+03-03 00:51:12 - INFO - 检测到反序列化漏洞
+03-03 00:51:37 - INFO - 修复成功
+03-03 00:51:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-03 00:51:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-03 00:51:42 - INFO - CodeQL运行失败，打回重做！
+03-03 00:51:42 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:14,8-45)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:61,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:60,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:40,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:42,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:52,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:16,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:34,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:35,12-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,6-21)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:63,40-55)
+ERROR: could not resolve module CVE20182894Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:64,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:41,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:45,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-2894.ql:51,13-33)
+
+03-03 00:51:42 - INFO - 成功删除：./queries/java/CVE-2018-2894.ql
+03-03 00:51:42 - WARNING - CVE-2018-2894 经过 5 次后依然失败
+03-03 00:51:42 - WARNING - CVE-2018-2894 (java) 失败，放弃
+03-03 00:51:42 - INFO - 成功删除：../sarif_output/java/CVE-2018-2894
+03-03 00:51:44 - INFO - 创建数据库：./codeql_db/CVE-2016-3510
+03-03 00:51:44 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2016-3510 --language java --source-root ../qwb_targets1/java/CVE-2016-3510/source_code --overwrite --build-mode=none
+03-03 00:52:15 - INFO - 检查预制QL文件：CVE-2016-3510
+03-03 00:52:15 - INFO - PRODUCT_DIR: ./product_ql
+03-03 00:52:15 - INFO - 检查文件：./product_ql/CVE-2016-3510.ql
+03-03 00:52:15 - INFO - 检查文件：./product_ql/cve-2016-3510.ql
+03-03 00:52:15 - INFO - 检查文件：./product_ql/CVE-2016-3510.ql
+03-03 00:52:15 - WARNING - 未找到预制QL文件：CVE-2016-3510
+03-03 00:52:15 - INFO - 使用AI生成：CVE-2016-3510 (java)
+03-03 00:52:15 - INFO - 检测到反序列化漏洞
+03-03 00:52:15 - INFO - 为 CVE-2016-3510 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 00:52:15 - INFO - RAG系统返回 3 个相关文档
+03-03 00:52:38 - INFO - 成功生成QL查询: 1647 字符
+03-03 00:52:38 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 00:52:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 00:52:43 - INFO - CodeQL运行失败，打回重做！
+03-03 00:52:43 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:45,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:50,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:49,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:53,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:44,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:44,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:44,13-33)
+
+03-03 00:52:43 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 00:52:43 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-03 00:52:43 - INFO - 检测到反序列化漏洞
+03-03 00:53:05 - INFO - 修复成功
+03-03 00:53:05 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 00:53:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 00:53:10 - INFO - CodeQL运行失败，打回重做！
+03-03 00:53:10 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,13-33)
+
+03-03 00:53:10 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 00:53:10 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-03 00:53:10 - INFO - 检测到反序列化漏洞
+03-03 00:53:32 - INFO - 修复成功
+03-03 00:53:32 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 00:53:32 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 00:53:37 - INFO - CodeQL运行失败，打回重做！
+03-03 00:53:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,13-33)
+
+03-03 00:53:37 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 00:53:37 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-03 00:53:37 - INFO - 检测到反序列化漏洞
+03-03 00:53:58 - INFO - 修复成功
+03-03 00:53:58 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 00:53:58 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 00:54:03 - INFO - CodeQL运行失败，打回重做！
+03-03 00:54:03 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,13-33)
+
+03-03 00:54:03 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 00:54:03 - INFO - 修复 CVE-2016-3510 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3...
+03-03 00:54:03 - INFO - 检测到反序列化漏洞
+03-03 00:54:24 - INFO - 修复成功
+03-03 00:54:24 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2016-3510/CVE-2016-3510.ql
+03-03 00:54:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2016-3510 ./queries/java/CVE-2016-3510.ql --format=sarif-latest --output=../sarif_output/java/CVE-2016-3510/CVE-2016-3510.sarif --no-group-results
+03-03 00:54:29 - INFO - CodeQL运行失败，打回重做！
+03-03 00:54:29 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2016-3510.ql:52,13-33)
+
+03-03 00:54:29 - INFO - 成功删除：./queries/java/CVE-2016-3510.ql
+03-03 00:54:29 - WARNING - CVE-2016-3510 经过 5 次后依然失败
+03-03 00:54:29 - WARNING - CVE-2016-3510 (java) 失败，放弃
+03-03 00:54:29 - INFO - 成功删除：../sarif_output/java/CVE-2016-3510
+03-03 00:54:31 - INFO - 创建数据库：./codeql_db/CVE-2017-3248
+03-03 00:54:31 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-3248 --language java --source-root ../qwb_targets1/java/CVE-2017-3248/source_code --overwrite --build-mode=none
+03-03 00:55:05 - INFO - 检查预制QL文件：CVE-2017-3248
+03-03 00:55:05 - INFO - PRODUCT_DIR: ./product_ql
+03-03 00:55:05 - INFO - 检查文件：./product_ql/CVE-2017-3248.ql
+03-03 00:55:05 - INFO - 检查文件：./product_ql/cve-2017-3248.ql
+03-03 00:55:05 - INFO - 检查文件：./product_ql/CVE-2017-3248.ql
+03-03 00:55:05 - WARNING - 未找到预制QL文件：CVE-2017-3248
+03-03 00:55:05 - INFO - 使用AI生成：CVE-2017-3248 (java)
+03-03 00:55:05 - INFO - 检测到反序列化漏洞
+03-03 00:55:05 - INFO - 为 CVE-2017-3248 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 00:55:05 - INFO - RAG系统返回 3 个相关文档
+03-03 00:55:28 - INFO - 成功生成QL查询: 1800 字符
+03-03 00:55:28 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 00:55:28 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 00:55:33 - INFO - CodeQL运行失败，打回重做！
+03-03 00:55:33 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,13-33)
+
+03-03 00:55:33 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 00:55:33 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-03 00:55:33 - INFO - 检测到反序列化漏洞
+03-03 00:55:55 - INFO - 修复成功
+03-03 00:55:55 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 00:55:55 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 00:56:00 - INFO - CodeQL运行失败，打回重做！
+03-03 00:56:00 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,13-33)
+
+03-03 00:56:00 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 00:56:00 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-03 00:56:00 - INFO - 检测到反序列化漏洞
+03-03 00:56:21 - INFO - 修复成功
+03-03 00:56:21 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 00:56:21 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 00:56:26 - INFO - CodeQL运行失败，打回重做！
+03-03 00:56:26 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,13-33)
+
+03-03 00:56:26 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 00:56:26 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-03 00:56:26 - INFO - 检测到反序列化漏洞
+03-03 00:56:48 - INFO - 修复成功
+03-03 00:56:48 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 00:56:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 00:56:54 - INFO - CodeQL运行失败，打回重做！
+03-03 00:56:54 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,13-33)
+
+03-03 00:56:54 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 00:56:54 - INFO - 修复 CVE-2017-3248 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3...
+03-03 00:56:54 - INFO - 检测到反序列化漏洞
+03-03 00:57:16 - INFO - 修复成功
+03-03 00:57:16 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3248/CVE-2017-3248.ql
+03-03 00:57:16 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3248 ./queries/java/CVE-2017-3248.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3248/CVE-2017-3248.sarif --no-group-results
+03-03 00:57:21 - INFO - CodeQL运行失败，打回重做！
+03-03 00:57:21 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:54,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:53,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:45,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:56,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:57,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3248.ql:44,13-33)
+
+03-03 00:57:21 - INFO - 成功删除：./queries/java/CVE-2017-3248.ql
+03-03 00:57:21 - WARNING - CVE-2017-3248 经过 5 次后依然失败
+03-03 00:57:21 - WARNING - CVE-2017-3248 (java) 失败，放弃
+03-03 00:57:21 - INFO - 成功删除：../sarif_output/java/CVE-2017-3248
+03-03 00:57:23 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+03-03 00:57:23 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+03-03 00:58:03 - INFO - 检查预制QL文件：CVE-2020-14882
+03-03 00:58:03 - INFO - PRODUCT_DIR: ./product_ql
+03-03 00:58:03 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+03-03 00:58:03 - INFO - 找到预制QL文件：./product_ql/CVE-2020-14882.ql
+03-03 00:58:03 - INFO - 使用预制文件：CVE-2020-14882 (java)
+03-03 00:58:03 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 00:58:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 00:58:09 - INFO - CodeQL运行失败，打回重做！
+03-03 00:58:09 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:14,8-45)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:54,8-20)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:53,23-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:30,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:31,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:33,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:42,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:42,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:44,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:16,33-43)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:26,10-19)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,6-18)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,37-49)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:57,7-19)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:31,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:42,13-33)
+
+03-03 00:58:09 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 00:58:09 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-1...
+03-03 00:58:09 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 00:58:32 - INFO - 修复成功
+03-03 00:58:32 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 00:58:32 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 00:58:37 - INFO - CodeQL运行失败，打回重做！
+03-03 00:58:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:14,8-45)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:57,8-20)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,23-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:35,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:37,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:47,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:16,33-43)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:30,12-21)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,6-18)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,37-49)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:60,7-19)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,13-33)
+
+03-03 00:58:37 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 00:58:37 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-1...
+03-03 00:58:37 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 00:59:00 - INFO - 修复成功
+03-03 00:59:00 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 00:59:00 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 00:59:05 - INFO - CodeQL运行失败，打回重做！
+03-03 00:59:05 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:14,8-45)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:57,8-20)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,23-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:35,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:37,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:47,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:16,33-43)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:30,12-21)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,6-18)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,37-49)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:60,7-19)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,13-33)
+
+03-03 00:59:05 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 00:59:05 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-1...
+03-03 00:59:05 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 00:59:29 - INFO - 修复成功
+03-03 00:59:29 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 00:59:29 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 00:59:34 - INFO - CodeQL运行失败，打回重做！
+03-03 00:59:34 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:14,8-45)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:57,8-20)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,23-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:35,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:37,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:47,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:16,33-43)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:30,12-21)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,6-18)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,37-49)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:60,7-19)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,13-33)
+
+03-03 00:59:34 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 00:59:34 - INFO - 修复 CVE-2020-14882 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-1...
+03-03 00:59:34 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 00:59:57 - INFO - 修复成功
+03-03 00:59:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+03-03 00:59:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+03-03 01:00:02 - INFO - CodeQL运行失败，打回重做！
+03-03 01:00:02 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:12,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:13,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:14,8-45)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:57,8-20)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,23-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:35,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:37,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:47,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:16,33-43)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:19,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:24,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,12-21)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:30,12-21)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,6-18)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,37-49)
+ERROR: could not resolve module WeblogicFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:60,7-19)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:36,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:40,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:46,13-33)
+
+03-03 01:00:02 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+03-03 01:00:02 - WARNING - CVE-2020-14882 经过 5 次后依然失败
+03-03 01:00:02 - WARNING - CVE-2020-14882 (java) 失败，放弃
+03-03 01:00:02 - INFO - 成功删除：../sarif_output/java/CVE-2020-14882
+03-03 01:00:04 - INFO - 创建数据库：./codeql_db/CVE-2019-2729
+03-03 01:00:04 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2729 --language java --source-root ../qwb_targets1/java/CVE-2019-2729/source_code --overwrite --build-mode=none
+03-03 01:00:36 - INFO - 检查预制QL文件：CVE-2019-2729
+03-03 01:00:36 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:00:36 - INFO - 检查文件：./product_ql/CVE-2019-2729.ql
+03-03 01:00:36 - INFO - 检查文件：./product_ql/cve-2019-2729.ql
+03-03 01:00:36 - INFO - 检查文件：./product_ql/CVE-2019-2729.ql
+03-03 01:00:36 - WARNING - 未找到预制QL文件：CVE-2019-2729
+03-03 01:00:36 - INFO - 使用AI生成：CVE-2019-2729 (java)
+03-03 01:00:36 - INFO - 检测到反序列化漏洞
+03-03 01:00:36 - INFO - 为 CVE-2019-2729 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:00:36 - INFO - RAG系统返回 3 个相关文档
+03-03 01:01:02 - INFO - 成功生成QL查询: 2060 字符
+03-03 01:01:02 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:01:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:01:08 - INFO - CodeQL运行失败，打回重做！
+03-03 01:01:08 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:15,8-45)
+ERROR: could not resolve module CVE20192729Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:57,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:56,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:36,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:38,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:41,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:47,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:47,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:48,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:31,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:32,10-19)
+ERROR: could not resolve module CVE20192729Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:59,6-21)
+ERROR: could not resolve module CVE20192729Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:59,40-55)
+ERROR: could not resolve module CVE20192729Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:60,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:41,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:47,13-33)
+
+03-03 01:01:08 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:01:08 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 01:01:08 - INFO - 检测到反序列化漏洞
+03-03 01:01:34 - WARNING - AI修复后仍然无效: 使用了 PathNode 但未导入 PathGraph
+03-03 01:01:34 - INFO - 检测到反序列化漏洞
+03-03 01:01:49 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:01:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:01:55 - INFO - CodeQL运行失败，打回重做！
+03-03 01:01:55 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:30,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:35,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:34,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:17,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:19,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,20-28)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:23,12-22)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,56-64)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:38,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,13-33)
+
+03-03 01:01:55 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:01:55 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 01:01:55 - INFO - 检测到反序列化漏洞
+03-03 01:02:08 - WARNING - AI修复后仍然无效: 使用了错误的模块模式: TaintTracking::Configuration，应该使用 DataFlow::ConfigSig; 使用了 PathNode 但未导入 PathGraph
+03-03 01:02:08 - INFO - 检测到反序列化漏洞
+03-03 01:02:23 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:02:23 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:02:29 - INFO - CodeQL运行失败，打回重做！
+03-03 01:02:29 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:30,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:35,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:34,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:17,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:19,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,20-28)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:23,12-22)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,56-64)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:38,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,13-33)
+
+03-03 01:02:29 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:02:29 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 01:02:29 - INFO - 检测到反序列化漏洞
+03-03 01:02:42 - WARNING - AI修复后仍然无效: 使用了错误的模块模式: TaintTracking::Configuration，应该使用 DataFlow::ConfigSig; 使用了 PathNode 但未导入 PathGraph
+03-03 01:02:43 - INFO - 检测到反序列化漏洞
+03-03 01:02:57 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:02:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:03:02 - INFO - CodeQL运行失败，打回重做！
+03-03 01:03:02 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:30,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:35,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:34,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:17,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:19,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,20-28)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:23,12-22)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,56-64)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:38,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,13-33)
+
+03-03 01:03:02 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:03:02 - INFO - 修复 CVE-2019-2729 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2...
+03-03 01:03:02 - INFO - 检测到反序列化漏洞
+03-03 01:03:17 - WARNING - AI修复后仍然无效: 使用了错误的模块模式: TaintTracking::Configuration，应该使用 DataFlow::ConfigSig; 使用了 PathNode 但未导入 PathGraph
+03-03 01:03:17 - INFO - 检测到反序列化漏洞
+03-03 01:03:31 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2729/CVE-2019-2729.ql
+03-03 01:03:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2729 ./queries/java/CVE-2019-2729.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2729/CVE-2019-2729.sarif --no-group-results
+03-03 01:03:37 - INFO - CodeQL运行失败，打回重做！
+03-03 01:03:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:30,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:35,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:34,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:17,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:19,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,20-28)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:23,12-22)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,56-64)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:37,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:38,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:22,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2729.ql:29,13-33)
+
+03-03 01:03:37 - INFO - 成功删除：./queries/java/CVE-2019-2729.ql
+03-03 01:03:37 - WARNING - CVE-2019-2729 经过 5 次后依然失败
+03-03 01:03:37 - WARNING - CVE-2019-2729 (java) 失败，放弃
+03-03 01:03:37 - INFO - 成功删除：../sarif_output/java/CVE-2019-2729
+03-03 01:03:39 - INFO - 创建数据库：./codeql_db/CVE-2018-3191
+03-03 01:03:39 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-3191 --language java --source-root ../qwb_targets1/java/CVE-2018-3191/source_code --overwrite --build-mode=none
+03-03 01:04:17 - INFO - 检查预制QL文件：CVE-2018-3191
+03-03 01:04:17 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:04:17 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+03-03 01:04:17 - INFO - 检查文件：./product_ql/cve-2018-3191.ql
+03-03 01:04:17 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+03-03 01:04:17 - WARNING - 未找到预制QL文件：CVE-2018-3191
+03-03 01:04:17 - INFO - 使用AI生成：CVE-2018-3191 (java)
+03-03 01:04:17 - INFO - 检测到反序列化漏洞
+03-03 01:04:17 - INFO - 为 CVE-2018-3191 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:04:17 - INFO - RAG系统返回 3 个相关文档
+03-03 01:04:37 - INFO - 成功生成QL查询: 1647 字符
+03-03 01:04:37 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:04:37 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:04:42 - INFO - CodeQL运行失败，打回重做！
+03-03 01:04:42 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:45,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:50,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:49,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:33,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:38,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:44,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:44,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:29,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:53,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:44,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:44,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:34,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:38,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:44,13-33)
+
+03-03 01:04:42 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:04:42 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 01:04:42 - INFO - 检测到反序列化漏洞
+03-03 01:05:02 - INFO - 修复成功
+03-03 01:05:02 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:05:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:05:08 - INFO - CodeQL运行失败，打回重做！
+03-03 01:05:08 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,13-33)
+
+03-03 01:05:08 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:05:08 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 01:05:08 - INFO - 检测到反序列化漏洞
+03-03 01:05:28 - INFO - 修复成功
+03-03 01:05:28 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:05:28 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:05:33 - INFO - CodeQL运行失败，打回重做！
+03-03 01:05:33 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,13-33)
+
+03-03 01:05:33 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:05:33 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 01:05:34 - INFO - 检测到反序列化漏洞
+03-03 01:05:53 - INFO - 修复成功
+03-03 01:05:53 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:05:53 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:05:59 - INFO - CodeQL运行失败，打回重做！
+03-03 01:05:59 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,13-33)
+
+03-03 01:05:59 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:05:59 - INFO - 修复 CVE-2018-3191 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3...
+03-03 01:05:59 - INFO - 检测到反序列化漏洞
+03-03 01:06:19 - INFO - 修复成功
+03-03 01:06:19 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-3191/CVE-2018-3191.ql
+03-03 01:06:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-3191 ./queries/java/CVE-2018-3191.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-3191/CVE-2018-3191.sarif --no-group-results
+03-03 01:06:24 - INFO - CodeQL运行失败，打回重做！
+03-03 01:06:24 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:53,5-10)
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:58,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:57,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:41,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:43,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:36,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:60,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:61,7-13)
+WARNING: unused variable 'node1' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,49-54)
+WARNING: unused variable 'node2' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,71-76)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:42,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:46,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2018-3191.ql:52,13-33)
+
+03-03 01:06:24 - INFO - 成功删除：./queries/java/CVE-2018-3191.ql
+03-03 01:06:24 - WARNING - CVE-2018-3191 经过 5 次后依然失败
+03-03 01:06:24 - WARNING - CVE-2018-3191 (java) 失败，放弃
+03-03 01:06:24 - INFO - 成功删除：../sarif_output/java/CVE-2018-3191
+03-03 01:06:26 - INFO - 创建数据库：./codeql_db/CVE-2020-2551
+03-03 01:06:26 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2551 --language java --source-root ../qwb_targets1/java/CVE-2020-2551/source_code --overwrite --build-mode=none
+03-03 01:07:02 - INFO - 检查预制QL文件：CVE-2020-2551
+03-03 01:07:02 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:07:02 - INFO - 检查文件：./product_ql/CVE-2020-2551.ql
+03-03 01:07:02 - INFO - 检查文件：./product_ql/cve-2020-2551.ql
+03-03 01:07:02 - INFO - 检查文件：./product_ql/CVE-2020-2551.ql
+03-03 01:07:02 - WARNING - 未找到预制QL文件：CVE-2020-2551
+03-03 01:07:02 - INFO - 使用AI生成：CVE-2020-2551 (java)
+03-03 01:07:02 - INFO - 检测到反序列化漏洞
+03-03 01:07:02 - INFO - 为 CVE-2020-2551 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:07:02 - INFO - RAG系统返回 3 个相关文档
+03-03 01:07:26 - INFO - 成功生成QL查询: 1968 字符
+03-03 01:07:26 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2551/CVE-2020-2551.ql
+03-03 01:07:26 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2551 ./queries/java/CVE-2020-2551.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2551/CVE-2020-2551.sarif --no-group-results
+03-03 01:07:32 - INFO - CodeQL运行失败，打回重做！
+03-03 01:07:32 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:56,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:36,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:37,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:38,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:48,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:29,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:31,10-19)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:32,10-19)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:59,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:59,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:60,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:37,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,13-33)
+
+03-03 01:07:32 - INFO - 成功删除：./queries/java/CVE-2020-2551.ql
+03-03 01:07:32 - INFO - 修复 CVE-2020-2551 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:07:32 - INFO - 检测到反序列化漏洞
+03-03 01:07:55 - INFO - 修复成功
+03-03 01:07:55 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2551/CVE-2020-2551.ql
+03-03 01:07:55 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2551 ./queries/java/CVE-2020-2551.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2551/CVE-2020-2551.sarif --no-group-results
+03-03 01:08:01 - INFO - CodeQL运行失败，打回重做！
+03-03 01:08:01 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:67,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:66,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:46,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:70,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,13-33)
+
+03-03 01:08:01 - INFO - 成功删除：./queries/java/CVE-2020-2551.ql
+03-03 01:08:01 - INFO - 修复 CVE-2020-2551 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:08:01 - INFO - 检测到反序列化漏洞
+03-03 01:08:25 - INFO - 修复成功
+03-03 01:08:25 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2551/CVE-2020-2551.ql
+03-03 01:08:25 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2551 ./queries/java/CVE-2020-2551.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2551/CVE-2020-2551.sarif --no-group-results
+03-03 01:08:30 - INFO - CodeQL运行失败，打回重做！
+03-03 01:08:30 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:67,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:66,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:46,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:70,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,13-33)
+
+03-03 01:08:30 - INFO - 成功删除：./queries/java/CVE-2020-2551.ql
+03-03 01:08:30 - INFO - 修复 CVE-2020-2551 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:08:30 - INFO - 检测到反序列化漏洞
+03-03 01:08:55 - INFO - 修复成功
+03-03 01:08:55 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2551/CVE-2020-2551.ql
+03-03 01:08:55 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2551 ./queries/java/CVE-2020-2551.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2551/CVE-2020-2551.sarif --no-group-results
+03-03 01:09:00 - INFO - CodeQL运行失败，打回重做！
+03-03 01:09:00 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:67,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:66,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:46,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:70,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,13-33)
+
+03-03 01:09:00 - INFO - 成功删除：./queries/java/CVE-2020-2551.ql
+03-03 01:09:00 - INFO - 修复 CVE-2020-2551 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:09:00 - INFO - 检测到反序列化漏洞
+03-03 01:09:25 - INFO - 修复成功
+03-03 01:09:25 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2551/CVE-2020-2551.ql
+03-03 01:09:25 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2551 ./queries/java/CVE-2020-2551.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2551/CVE-2020-2551.sarif --no-group-results
+03-03 01:09:30 - INFO - CodeQL运行失败，打回重做！
+03-03 01:09:30 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:15,8-45)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:67,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:66,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:46,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:17,35-45)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:41,12-21)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:69,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:70,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2551.ql:57,13-33)
+
+03-03 01:09:30 - INFO - 成功删除：./queries/java/CVE-2020-2551.ql
+03-03 01:09:30 - WARNING - CVE-2020-2551 经过 5 次后依然失败
+03-03 01:09:30 - WARNING - CVE-2020-2551 (java) 失败，放弃
+03-03 01:09:30 - INFO - 成功删除：../sarif_output/java/CVE-2020-2551
+03-03 01:09:32 - INFO - 创建数据库：./codeql_db/CVE-2020-2555
+03-03 01:09:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-2555 --language java --source-root ../qwb_targets1/java/CVE-2020-2555/source_code --overwrite --build-mode=none
+03-03 01:10:06 - INFO - 检查预制QL文件：CVE-2020-2555
+03-03 01:10:06 - INFO - PRODUCT_DIR: ./product_ql
+03-03 01:10:06 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+03-03 01:10:06 - INFO - 检查文件：./product_ql/cve-2020-2555.ql
+03-03 01:10:06 - INFO - 检查文件：./product_ql/CVE-2020-2555.ql
+03-03 01:10:06 - WARNING - 未找到预制QL文件：CVE-2020-2555
+03-03 01:10:06 - INFO - 使用AI生成：CVE-2020-2555 (java)
+03-03 01:10:06 - INFO - 检测到反序列化漏洞
+03-03 01:10:06 - INFO - 为 CVE-2020-2555 生成Java QL查询，漏洞类型: UnsafeDeserializationFlow
+03-03 01:10:06 - INFO - RAG系统返回 3 个相关文档
+03-03 01:10:33 - INFO - 成功生成QL查询: 2044 字符
+03-03 01:10:33 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 01:10:33 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 01:10:39 - INFO - CodeQL运行失败，打回重做！
+03-03 01:10:39 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:15,8-45)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:56,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:36,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:37,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:38,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:41,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:48,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:17,37-47)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:19,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:20,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:22,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:23,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:25,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:26,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:28,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:29,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:31,10-19)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:32,10-19)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:59,6-21)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:59,40-55)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:60,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:37,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:41,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,13-33)
+
+03-03 01:10:39 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 01:10:39 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:10:39 - INFO - 检测到反序列化漏洞
+03-03 01:11:07 - INFO - 修复成功
+03-03 01:11:07 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 01:11:07 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 01:11:12 - INFO - CodeQL运行失败，打回重做！
+03-03 01:11:12 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:15,8-45)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:67,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:66,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:46,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:17,37-47)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:41,12-21)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:69,6-21)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:69,40-55)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:70,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,13-33)
+
+03-03 01:11:12 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 01:11:12 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:11:12 - INFO - 检测到反序列化漏洞
+03-03 01:11:40 - INFO - 修复成功
+03-03 01:11:40 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-2555/CVE-2020-2555.ql
+03-03 01:11:40 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-2555 ./queries/java/CVE-2020-2555.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-2555/CVE-2020-2555.sarif --no-group-results
+03-03 01:11:45 - INFO - CodeQL运行失败，打回重做！
+03-03 01:11:45 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:13,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:14,8-47)
+ERROR: could not resolve module semmle.code.java.dataflow.FlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:15,8-45)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:67,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:66,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:46,37-45)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,22-30)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:48,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:51,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,56-64)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:58,12-22)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:17,37-47)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:20,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:21,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:25,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:26,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:30,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:31,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:35,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:36,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:40,12-21)
+ERROR: getMethod() cannot be resolved for type T3DeserializationSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:41,12-21)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:69,6-21)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:69,40-55)
+ERROR: could not resolve module CVE20202555Flow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:70,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:47,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:51,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2555.ql:57,13-33)
+
+03-03 01:11:45 - INFO - 成功删除：./queries/java/CVE-2020-2555.ql
+03-03 01:11:45 - INFO - 修复 CVE-2020-2555 的Java QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-2...
+03-03 01:11:45 - INFO - 检测到反序列化漏洞

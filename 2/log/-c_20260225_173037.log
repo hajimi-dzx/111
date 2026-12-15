@@ -1,0 +1,51 @@
+02-25 17:30:42 - INFO - 创建数据库：./codeql_db/CVE-2019-2725
+02-25 17:30:42 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2019-2725 --language java --source-root ../qwb_targets1/java/CVE-2019-2725/source_code --overwrite --build-mode=none
+02-25 17:31:34 - INFO - 检查预制QL文件：CVE-2019-2725
+02-25 17:31:34 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:31:34 - INFO - 检查文件：./product_ql/CVE-2019-2725.ql
+02-25 17:31:34 - INFO - 检查文件：./product_ql/cve-2019-2725.ql
+02-25 17:31:34 - INFO - 检查文件：./product_ql/CVE-2019-2725.ql
+02-25 17:31:34 - WARNING - 未找到预制QL文件：CVE-2019-2725
+02-25 17:31:34 - INFO - 使用AI生成：CVE-2019-2725 (java)
+02-25 17:31:49 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2725/CVE-2019-2725.ql
+02-25 17:31:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2725 ./queries/java/CVE-2019-2725.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2725/CVE-2019-2725.sarif --no-group-results
+02-25 17:32:31 - INFO - CodeQL运行失败，打回重做！
+02-25 17:32:31 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:3,8-51)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:55,8-16)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:54,19-32)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:17,30-38)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:18,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:21,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:29,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:32,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:39,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:47,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:47,57-65)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:50,5-13)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:57,6-14)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:57,33-41)
+ERROR: could not resolve module SinkFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:58,7-15)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:29,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:47,13-34)
+
+02-25 17:32:31 - INFO - 成功删除：./queries/java/CVE-2019-2725.ql
+02-25 17:32:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2019-2725/CVE-2019-2725.ql
+02-25 17:32:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2019-2725 ./queries/java/CVE-2019-2725.ql --format=sarif-latest --output=../sarif_output/java/CVE-2019-2725/CVE-2019-2725.sarif --no-group-results
+02-25 17:33:30 - INFO - CodeQL运行失败，打回重做！
+02-25 17:33:30 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:17,26-54)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:21,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:30,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:37,12-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:50,6-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:50,33-51)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:20,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:29,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2019-2725.ql:45,22-43)
+
+02-25 17:33:30 - INFO - 成功删除：./queries/java/CVE-2019-2725.ql

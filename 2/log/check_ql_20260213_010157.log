@@ -1,0 +1,10 @@
+02-13 01:01:57 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql --database ./codeql_db/CVE-2025-47789
+02-13 01:01:58 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+Unknown option: '--database'
+Try codeql query compile --help for usage help.
+
+02-13 01:01:58 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql --database ./codeql_db/CVE-2025-47789
+02-13 01:01:58 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+Unknown option: '--database'
+Try codeql query compile --help for usage help.
+

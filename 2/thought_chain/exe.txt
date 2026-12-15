@@ -1,0 +1,42 @@
+=== 2026-03-04 13:05:26 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Main window for a PyQt5 application that handles drag-and-drop of zip files and extracts them using a worker thread.
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/exe
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Main window for a PyQt5 application that handles drag-and-drop of zip files and extracts them using a worker thread. from $@.", source.getNode(), "user input"
+=== 2026-03-09 20:10:32 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Main window for a PyQt5 application that handles drag-and-drop of zip files and extracts them using a worker thread.
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/exe
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Main window for a PyQt5 application that handles drag-and-drop of zip files and extracts them using a worker thread. from $@.", source.getNode(), "user input"

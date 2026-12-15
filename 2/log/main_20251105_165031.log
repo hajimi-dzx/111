@@ -1,0 +1,11 @@
+11-05 16:50:33 - INFO - 数据库已存在，且覆写设置为False，跳过
+11-05 16:50:34 - INFO - CodeQL运行失败，打回重做！
+11-05 16:50:34 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+11-05 16:50:36 - INFO - CodeQL运行失败，打回重做！
+11-05 16:50:36 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+11-05 16:50:37 - INFO - CodeQL运行失败，打回重做！
+11-05 16:50:37 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+11-05 16:50:38 - INFO - CodeQL运行失败，打回重做！
+11-05 16:50:38 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql
+11-05 16:50:40 - INFO - CodeQL运行失败，打回重做！
+11-05 16:50:40 - INFO - 成功删除：./queries/python/CVE-2024-10940.ql

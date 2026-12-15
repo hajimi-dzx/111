@@ -1,0 +1,22 @@
+02-24 14:32:33 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-24 14:32:33 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-24 14:32:53 - INFO - 检查预制QL文件：CVE-2020-0093
+02-24 14:32:53 - INFO - PRODUCT_DIR: ./product_ql
+02-24 14:32:53 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-24 14:32:53 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-24 14:32:53 - INFO - 使用预制文件：CVE-2020-0093 (c)
+02-24 14:32:53 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-24 14:32:53 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-24 14:33:52 - INFO - CodeQL运行验证成功！
+02-24 14:33:52 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-24 14:33:54 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-24 14:33:54 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+02-24 14:36:08 - INFO - 检查预制QL文件：CVE-2022-42889
+02-24 14:36:08 - INFO - PRODUCT_DIR: ./product_ql
+02-24 14:36:08 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-24 14:36:08 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-24 14:36:08 - INFO - 使用预制文件：CVE-2022-42889 (java)
+02-24 14:36:08 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:36:08 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:37:48 - INFO - CodeQL运行验证成功！
+02-24 14:37:48 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2022-42889

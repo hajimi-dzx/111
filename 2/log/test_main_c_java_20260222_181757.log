@@ -1,0 +1,65 @@
+02-22 18:17:59 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-22 18:17:59 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-22 18:18:17 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:18:17 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:18:17 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:18:17 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:18:36 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:18:36 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:19:06 - INFO - CodeQL运行失败，打回重做！
+02-22 18:19:06 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type IndirectionExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:49,24-39)
+
+02-22 18:19:06 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:19:20 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:19:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:19:48 - INFO - CodeQL运行失败，打回重做！
+02-22 18:19:48 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type DerefExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:48,24-33)
+
+02-22 18:19:48 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:20:03 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:20:03 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:20:33 - INFO - CodeQL运行失败，打回重做！
+02-22 18:20:33 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type IndirectionExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:48,24-39)
+
+02-22 18:20:33 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:20:47 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:20:47 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:21:15 - INFO - CodeQL运行失败，打回重做！
+02-22 18:21:15 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type DerefExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:48,24-33)
+
+02-22 18:21:15 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:21:29 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:21:29 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:21:56 - INFO - CodeQL运行失败，打回重做！
+02-22 18:21:56 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type IndirectionExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:48,24-39)
+
+02-22 18:21:56 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:21:56 - WARNING - CVE-2020-0093 经过 5 次后依然失败
+02-22 18:21:56 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:21:56 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:21:56 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:21:56 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:21:56 - INFO - 尝试使用预制文件：CVE-2020-0093
+02-22 18:21:56 - INFO - 已使用预制QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:21:56 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:22:48 - INFO - 使用预制文件CodeQL运行验证成功！
+02-22 18:22:48 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-22 18:22:50 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+02-22 18:22:50 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite --build-mode=none
+02-22 18:22:56 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-21985/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-22 18:22:56 - INFO - 成功删除：./codeql_db/CVE-2021-21985

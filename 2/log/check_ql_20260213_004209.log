@@ -1,0 +1,10 @@
+02-13 00:42:09 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql
+02-13 00:42:10 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Could not locate a dbscheme to compile against. There should probably be a qlpack.yml file declaring dependencies in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql or an enclosing directory. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/CVE-2025-47789.ql:1,1-1)
+Failed [1/1 comp 12ms] /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/CVE-2025-47789.ql.
+
+02-13 00:42:10 - DEBUG - 编译QL文件：/usr/bin/codeql query compile ./product_ql/CVE-2025-47789.ql
+02-13 00:42:12 - ERROR - QL文件编译失败：./product_ql/CVE-2025-47789.ql
+ERROR: Could not locate a dbscheme to compile against. There should probably be a qlpack.yml file declaring dependencies in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql or an enclosing directory. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/CVE-2025-47789.ql:1,1-1)
+Failed [1/1 comp 13ms] /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/product_ql/CVE-2025-47789.ql.
+

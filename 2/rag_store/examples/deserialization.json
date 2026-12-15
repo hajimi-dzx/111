@@ -1,0 +1,12 @@
+[
+  {
+    "vulnerability_type": "deserialization",
+    "description": "WebLogic反序列化漏洞，攻击者可以通过发送特制的请求来执行任意代码",
+    "query": "/**\n * @name CVE-2018-2894: WebLogic反序列化漏洞\n * @description Oracle WebLogic Server存在反序列化漏洞，攻击者可以通过发送特制的请求来执行任意代码。\n * @id java/cve-2018-2894\n * @kind path-problem\n * @problem.severity warning\n * @security-severity 9.8\n * @tags security\n *       external/cwe/cwe-502\n */\n\nimport java\nimport semmle.code.java.dataflow.TaintTracking\nimport semmle.code.java.dataflow.FlowSources\n\nclass DeserializationSink extends MethodCall {\n  DeserializationSink() {\n    this.getMethod().hasName(\"readObject\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"java.io\", \"ObjectInputStream\")\n    or\n    this.getMethod().hasName(\"readResolve\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"java.io\", \"ObjectInputStream\")\n    or\n    this.getMethod().hasName(\"readExternal\") and\n    this.getMethod().getDeclaringType().hasQualifiedName(\"java.io\", \"Externalizable\")\n    or\n    this.getMethod().getDeclaringType().hasQualifiedName(\"weblogic.rjvm\", \"MsgAbbrevInputStream\") and\n    this.getMethod().hasName(\"readObject\")\n  }\n}\n\nmodule CVE20182894Config implements DataFlow::ConfigSig {\n  predicate isSource(DataFlow::Node source) {\n    source instanceof RemoteFlowSource\n  }\n\n  predicate isSink(DataFlow::Node sink) {\n    exists(DeserializationSink call |\n      sink.asExpr() = call\n    )\n  }\n\n  predicate isAdditionalFlowStep(DataFlow::Node node1, DataFlow::Node node2) {\n    exists(MethodCall call |\n      call.getMethod().hasName(\"getInputStream\") and\n      node1.asExpr() = call.getQualifier() and\n      node2.asExpr() = call\n    )\n  }\n}\n\nmodule CVE20182894Flow = TaintTracking::Global<CVE20182894Config>;\nimport CVE20182894Flow::PathGraph\n\nfrom CVE20182894Flow::PathNode source, CVE20182894Flow::PathNode sink\nwhere CVE20182894Flow::flowPath(source, sink)\nselect sink.getNode(), source, sink, \"CVE-2018-2894: WebLogic反序列化漏洞，攻击者可以通过发送特制的请求来执行任意代码\"",
+    "metadata": {
+      "cve": "CVE-2018-2894",
+      "cwe": "CWE-502",
+      "severity": "9.8"
+    }
+  }
+]

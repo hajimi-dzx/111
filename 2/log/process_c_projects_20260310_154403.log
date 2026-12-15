@@ -1,0 +1,33 @@
+03-10 15:44:06 - INFO - 创建数据库：./codeql_db/CVE-2000-0973
+03-10 15:44:06 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2000-0973 --language c --source-root ../qwb_targets1/c/c/CVE-2000-0973/source_code --overwrite --build-mode=none
+03-10 15:44:20 - INFO - 检查预制QL文件：CVE-2000-0973
+03-10 15:44:20 - INFO - PRODUCT_DIR: ./product_ql
+03-10 15:44:20 - INFO - 检查文件：./product_ql/CVE-2000-0973.ql
+03-10 15:44:20 - INFO - 找到预制QL文件：./product_ql/CVE-2000-0973.ql
+03-10 15:44:20 - INFO - 使用预制文件：CVE-2000-0973 (c)
+03-10 15:44:20 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2000-0973/CVE-2000-0973.ql
+03-10 15:44:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2000-0973 ./queries/c/CVE-2000-0973.ql --format=sarif-latest --output=../sarif_output/c/CVE-2000-0973/CVE-2000-0973.sarif --no-group-results
+03-10 15:47:27 - INFO - CodeQL运行验证成功！
+03-10 15:47:27 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2000-0973
+03-10 15:47:29 - INFO - 创建数据库：./codeql_db/CVE-2014-0160
+03-10 15:47:29 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-0160 --language c --source-root ../qwb_targets1/c/c/CVE-2014-0160/source_code --overwrite --build-mode=none
+03-10 15:50:05 - INFO - 检查预制QL文件：CVE-2014-0160
+03-10 15:50:05 - INFO - PRODUCT_DIR: ./product_ql
+03-10 15:50:05 - INFO - 检查文件：./product_ql/CVE-2014-0160.ql
+03-10 15:50:05 - INFO - 找到预制QL文件：./product_ql/CVE-2014-0160.ql
+03-10 15:50:05 - INFO - 使用预制文件：CVE-2014-0160 (c)
+03-10 15:50:05 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2014-0160/CVE-2014-0160.ql
+03-10 15:50:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-0160 ./queries/c/CVE-2014-0160.ql --format=sarif-latest --output=../sarif_output/c/CVE-2014-0160/CVE-2014-0160.sarif --no-group-results
+03-10 15:54:54 - INFO - CodeQL运行验证成功！
+03-10 15:54:54 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2014-0160
+03-10 15:54:56 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+03-10 15:54:56 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+03-10 15:55:13 - INFO - 检查预制QL文件：CVE-2020-0093
+03-10 15:55:13 - INFO - PRODUCT_DIR: ./product_ql
+03-10 15:55:13 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+03-10 15:55:13 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+03-10 15:55:13 - INFO - 使用预制文件：CVE-2020-0093 (c)
+03-10 15:55:13 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+03-10 15:55:13 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+03-10 15:57:12 - INFO - CodeQL运行验证成功！
+03-10 15:57:12 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093

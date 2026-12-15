@@ -1,0 +1,4 @@
+11-05 21:21:26 - INFO - 数据库已存在，且覆写设置为False，跳过
+11-05 21:21:26 - DEBUG - bin/codeql/codeql database analyze ./codeql_db/CVE-2025-54381 ./queries/python/CVE-2025-54381.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54381/CVE-2025-54381.sarif --no-group-results
+11-05 21:21:36 - INFO - CodeQL运行验证成功！
+11-05 21:21:36 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54381

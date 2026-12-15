@@ -1,0 +1,21 @@
+=== 2026-03-02 13:11:03 ===
+AI修复后的QL查询:
+/**
+ * @name Security Vulnerability
+ * @description Potential security vulnerability detected
+ * @kind path-problem
+ * @problem.severity error
+ * @security-severity 8.8
+ * @id py/test11
+ * @tags security
+ *       external/cwe/cwe-089
+ * @precision high
+ */
+
+import python
+import semmle.python.security.dataflow.SqlInjectionQuery
+import SqlInjectionFlow::PathGraph
+
+from SqlInjectionFlow::PathNode source, SqlInjectionFlow::PathNode sink
+where SqlInjectionFlow::flowPath(source, sink)
+select sink.getNode(), source, sink, "Potential security vulnerability detected from $@.", source.getNode(), "user input"

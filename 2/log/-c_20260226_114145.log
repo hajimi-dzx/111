@@ -1,0 +1,71 @@
+02-26 11:41:48 - INFO - 创建数据库：./codeql_db/CVE-2020-1472
+02-26 11:41:48 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-1472 --language python --source-root ../qwb_targets1/python/CVE-2020-1472/source_code --overwrite --build-mode=none
+02-26 11:41:56 - INFO - 检查预制QL文件：CVE-2020-1472
+02-26 11:41:56 - INFO - PRODUCT_DIR: ./product_ql
+02-26 11:41:56 - INFO - 检查文件：./product_ql/CVE-2020-1472.ql
+02-26 11:41:56 - INFO - 检查文件：./product_ql/cve-2020-1472.ql
+02-26 11:41:56 - INFO - 检查文件：./product_ql/CVE-2020-1472.ql
+02-26 11:41:56 - WARNING - 未找到预制QL文件：CVE-2020-1472
+02-26 11:41:56 - INFO - 使用AI生成：CVE-2020-1472 (python)
+02-26 11:41:58 - INFO - 索引构建完成，共 3 个文档
+02-26 11:41:58 - INFO - RAG系统加载完成，共 3 个文档
+02-26 11:41:58 - INFO - 检测到漏洞类型: general
+02-26 11:42:14 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2020-1472/CVE-2020-1472.ql
+02-26 11:42:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-1472 ./queries/python/CVE-2020-1472.ql --format=sarif-latest --output=../sarif_output/python/CVE-2020-1472/CVE-2020-1472.sarif --no-group-results
+02-26 11:42:40 - INFO - CodeQL运行失败，打回重做！
+02-26 11:42:40 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql.
+ERROR: unexpected input '.' expecting one of: '::' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:17,41-42)
+ERROR: extraneous input '{' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:17,96-97)
+ERROR: unexpected input 'predicate' expecting one of: '=', '(' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:18,12-21)
+ERROR: unexpected input 'from' expecting one of: Lowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,59-63)
+ERROR: unexpected input ',' expecting one of: 'select', 'where' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,63-64)
+ERROR: unexpected input ')' expecting one of: '=', '(' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,82-83)
+ERROR: extraneous input '}' expecting one of: <EOF>, 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid, '/**' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:50,1-2)
+ERROR: could not resolve module semmle.python.security.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:2,8-53)
+ERROR: could not resolve module semmle.python.security.dataflow.RemoteFlowSources (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:3,8-57)
+ERROR: could not resolve module semmle.python.security.dataflow.BasicSecuritySinks (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:4,8-58)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:52,24-37)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:17,67-80)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:18,31-39)
+ERROR: could not resolve type RemoteFlowSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:19,23-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:22,29-37)
+ERROR: could not resolve module API (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:23,12-15)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:41,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,44-52)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,65-73)
+ERROR: could not resolve module ZeroLogonFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:54,6-19)
+ERROR: could not resolve module ZeroLogonFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:54,38-51)
+ERROR: could not resolve module ZeroLogonFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:55,7-20)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:17,96-18,11)
+ERROR: annotation 'override' can only be used on member predicates and fields (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:22,3-11)
+ERROR: annotation 'override' can only be used on member predicates and fields (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:41,3-11)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,22-43)
+ERROR: annotation 'override' can only be used on member predicates and fields (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,3-11)
+ERROR: predicate requires a body (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,80-82)
+ERROR: select clauses can only appear at the top level (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,59-64)
+WARNING: unused variable 'result' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:17,67-95)
+WARNING: unused variable '<missing name>' (Compiler Generated)
+WARNING: unused variable 'result' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:46,65-79)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:18,22-30)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:22,22-28)
+WARNING: unused predicate 'isSanitizer' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:41,22-33)
+
+02-26 11:42:40 - INFO - 成功删除：./queries/python/CVE-2020-1472.ql
+02-26 11:43:06 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2020-1472/CVE-2020-1472.ql
+02-26 11:43:06 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-1472 ./queries/python/CVE-2020-1472.ql --format=sarif-latest --output=../sarif_output/python/CVE-2020-1472/CVE-2020-1472.sarif --no-group-results
+02-26 11:43:32 - INFO - CodeQL运行失败，打回重做！
+02-26 11:43:32 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql.
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:42,8-27)
+ERROR: could not resolve signature DataFlow::ConfigurationSig (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:18,35-61)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:24,12-21)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:44,6-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:44,33-51)
+ERROR: module ZeroLogonConfig does not explicitly implement the signature DataFlow::Configs<Files::Location, DataFlowImplSpecific::PythonDataFlow>::ConfigSig (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:41,46-61)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:19,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2020-1472.ql:23,13-19)
+
+02-26 11:43:32 - INFO - 成功删除：./queries/python/CVE-2020-1472.ql
+02-26 11:44:28 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2020-1472/CVE-2020-1472.ql
+02-26 11:44:28 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-1472 ./queries/python/CVE-2020-1472.ql --format=sarif-latest --output=../sarif_output/python/CVE-2020-1472/CVE-2020-1472.sarif --no-group-results

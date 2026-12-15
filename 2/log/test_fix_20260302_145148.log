@@ -1,0 +1,2 @@
+03-02 14:51:53 - INFO - 创建数据库：./codeql_db/CVE-2018-2894
+03-02 14:51:53 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2894 --language java --source-root ../qwb_targets1/java/CVE-2018-2894/source_code --overwrite --build-mode=none

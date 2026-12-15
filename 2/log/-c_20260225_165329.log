@@ -1,0 +1,69 @@
+02-25 16:53:32 - INFO - 创建数据库：./codeql_db/CVE-2014-4210
+02-25 16:53:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-4210 --language java --source-root ../qwb_targets1/java/CVE-2014-4210/source_code --overwrite --build-mode=none
+02-25 16:54:07 - INFO - 检查预制QL文件：CVE-2014-4210
+02-25 16:54:07 - INFO - PRODUCT_DIR: ./product_ql
+02-25 16:54:07 - INFO - 检查文件：./product_ql/CVE-2014-4210.ql
+02-25 16:54:07 - INFO - 检查文件：./product_ql/cve-2014-4210.ql
+02-25 16:54:07 - INFO - 检查文件：./product_ql/CVE-2014-4210.ql
+02-25 16:54:07 - WARNING - 未找到预制QL文件：CVE-2014-4210
+02-25 16:54:07 - INFO - 使用AI生成：CVE-2014-4210 (java)
+02-25 16:54:19 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+02-25 16:54:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+02-25 16:54:50 - INFO - CodeQL运行失败，打回重做！
+02-25 16:54:50 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:3,8-51)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:45,8-14)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:44,17-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:16,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:17,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:18,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:25,20-28)
+ERROR: getACall() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:29,25-33)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:33,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:33,57-65)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:34,5-18)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:35,12-24)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:47,6-12)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:47,31-37)
+ERROR: could not resolve module MyFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:48,7-13)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:17,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:25,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:33,13-34)
+
+02-25 16:54:50 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+02-25 16:55:01 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+02-25 16:55:01 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+02-25 16:55:31 - INFO - CodeQL运行失败，打回重做！
+02-25 16:55:31 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:20,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:28,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:37,12-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:46,20-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:46,47-65)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:27,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:35,22-43)
+
+02-25 16:55:31 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+02-25 16:55:43 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+02-25 16:55:43 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results
+02-25 16:56:13 - INFO - CodeQL运行失败，打回重做！
+02-25 16:56:13 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:20,22-34)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:29,22-34)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:39,22-34)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:49,20-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:49,47-65)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:28,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2014-4210.ql:37,22-43)
+
+02-25 16:56:13 - INFO - 成功删除：./queries/java/CVE-2014-4210.ql
+02-25 16:56:25 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2014-4210/CVE-2014-4210.ql
+02-25 16:56:25 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2014-4210 ./queries/java/CVE-2014-4210.ql --format=sarif-latest --output=../sarif_output/java/CVE-2014-4210/CVE-2014-4210.sarif --no-group-results

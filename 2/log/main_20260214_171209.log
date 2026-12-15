@@ -1,0 +1,68 @@
+02-14 17:12:11 - INFO - 待预处理项目：1
+02-14 17:12:13 - INFO - 创建数据库：./codeql_db/CVE-2025-47789
+02-14 17:12:13 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-47789 --language python --source-root ../qwb_targets1/python/CVE-2025-47789/source_code --overwrite --build-mode=none
+02-14 17:13:19 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-14 17:13:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-14 17:13:46 - INFO - CodeQL运行失败，打回重做！
+02-14 17:13:46 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+ERROR: could not resolve module semmle.python.web.HttpRequest (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:15,8-37)
+ERROR: could not resolve signature TaintTracking::ConfigSig (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:17,41-65)
+ERROR: could not resolve module HttpRequest (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:21,12-23)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:25,12-21)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:31,12-21)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:37,12-21)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:45,12-21)
+ERROR: could not resolve type API::Call (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:51,12-21)
+ERROR: could not resolve module HttpRequest (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:68,12-23)
+ERROR: module HorillaRedirectConfig does not explicitly implement the signature DataFlow::Configs<Files::Location, DataFlowImplSpecific::PythonDataFlow>::ConfigSig (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:59,48-69)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:24,13-19)
+WARNING: unused predicate 'isBarrier' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:44,13-22)
+
+02-14 17:13:46 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-14 17:14:47 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-14 17:14:47 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-14 17:15:15 - INFO - CodeQL运行失败，打回重做！
+02-14 17:15:15 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:16,8-27)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:55,6-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:55,33-51)
+ERROR: could not resolve predicate path/2 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:56,7-28)
+
+02-14 17:15:15 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-14 17:17:06 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-14 17:17:06 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-14 17:17:33 - INFO - CodeQL运行失败，打回重做！
+02-14 17:17:33 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+ERROR: could not resolve module TaintTracking::PathGraph<HorillaRedirectConfig> (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:52,35-82)
+ERROR: could not resolve module HorillaRedirectPathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:54,6-30)
+ERROR: could not resolve module HorillaRedirectPathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:54,49-73)
+ERROR: could not resolve module HorillaRedirectPathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:55,7-31)
+
+02-14 17:17:33 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-14 17:18:27 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-14 17:18:27 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-14 17:18:55 - INFO - CodeQL运行失败，打回重做！
+02-14 17:18:55 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+ERROR: getFile() cannot be resolved for type DataFlowPublic::Node (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:57,8-15)
+ERROR: getStartLine() cannot be resolved for type DataFlowPublic::Node (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:57,42-54)
+
+02-14 17:18:55 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-14 17:20:14 - INFO - 已生成QL文件并保存到：../sarif_output/python/CVE-2025-47789/CVE-2025-47789.ql
+02-14 17:20:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-47789/CVE-2025-47789.sarif --no-group-results
+02-14 17:20:40 - INFO - CodeQL运行失败，打回重做！
+02-14 17:20:40 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql.
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:54,50-68)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:54,81-99)
+ERROR: could not resolve predicate flowPath/4 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:55,7-45)
+ERROR: could not resolve predicate pathRows/2 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/CVE-2025-47789.ql:57,3-41)
+
+02-14 17:20:40 - INFO - 成功删除：./queries/python/CVE-2025-47789.ql
+02-14 17:20:40 - WARNING - CVE-2025-47789 经过 5 次后依然失败，放弃
+02-14 17:20:40 - INFO - 成功删除：../sarif_output/python/CVE-2025-47789
+02-14 17:20:40 - INFO - 成功：0，失败：1

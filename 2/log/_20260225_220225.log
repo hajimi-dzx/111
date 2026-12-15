@@ -1,0 +1,4 @@
+02-25 22:02:26 - INFO - 检查预制QL文件：CVE-2018-3191
+02-25 22:02:26 - INFO - PRODUCT_DIR: ./product_ql
+02-25 22:02:26 - INFO - 检查文件：./product_ql/CVE-2018-3191.ql
+02-25 22:02:26 - INFO - 找到预制QL文件：./product_ql/CVE-2018-3191.ql

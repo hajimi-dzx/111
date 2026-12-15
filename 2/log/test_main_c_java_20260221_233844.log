@@ -1,0 +1,70 @@
+02-21 23:38:47 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-21 23:38:47 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-21 23:39:04 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 23:39:04 - INFO - PRODUCT_DIR: ./product_ql
+02-21 23:39:04 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 23:39:04 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-21 23:39:18 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:39:18 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:39:48 - INFO - CodeQL运行失败，打回重做！
+02-21 23:39:48 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:44,5-10)
+ERROR: could not resolve type MemRead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:28,12-19)
+WARNING: unused variable 'node' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:42,38-42)
+
+02-21 23:39:48 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:39:58 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:39:58 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:40:27 - INFO - CodeQL运行失败，打回重做！
+02-21 23:40:27 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:45,5-10)
+ERROR: could not resolve type DereferenceExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:29,12-27)
+WARNING: unused variable 'node' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:43,38-42)
+
+02-21 23:40:27 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:40:38 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:40:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:41:07 - INFO - CodeQL运行失败，打回重做！
+02-21 23:41:07 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:53,5-10)
+ERROR: could not resolve type IndirectMemberExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:37,12-30)
+WARNING: unused variable 'node' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:51,38-42)
+
+02-21 23:41:07 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:41:19 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:41:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:41:48 - INFO - CodeQL运行失败，打回重做！
+02-21 23:41:48 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: expected a term but found an expression instead (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:54,5-10)
+ERROR: could not resolve type DerefExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:38,12-21)
+WARNING: unused variable 'node' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:52,38-42)
+
+02-21 23:41:48 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:41:57 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 23:41:57 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 23:42:27 - INFO - CodeQL运行失败，打回重做！
+02-21 23:42:27 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:16,26-54)
+ERROR: could not resolve type IndirectMemberExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:35,12-30)
+ERROR: could not resolve predicate localTaintStep/2 (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:45,5-29)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:49,22-40)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:49,49-67)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:19,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:26,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:44,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:44,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:26,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:44,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 23:42:27 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 23:42:27 - WARNING - CVE-2020-0093 经过 5 次后依然失败，放弃
+02-21 23:42:27 - INFO - 成功删除：../sarif_output/c/CVE-2020-0093
+02-21 23:42:27 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）

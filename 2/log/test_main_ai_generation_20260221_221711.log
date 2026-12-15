@@ -1,0 +1,8 @@
+02-21 22:17:12 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 22:17:12 - INFO - PRODUCT_DIR: ./product_ql
+02-21 22:17:12 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 22:17:12 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-21 22:17:24 - INFO - 检查预制QL文件：CVE-2021-21972
+02-21 22:17:24 - INFO - PRODUCT_DIR: ./product_ql
+02-21 22:17:24 - INFO - 检查文件：./product_ql/CVE-2021-21972.ql
+02-21 22:17:24 - INFO - 找到预制QL文件：./product_ql/CVE-2021-21972.ql

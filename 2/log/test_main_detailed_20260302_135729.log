@@ -1,0 +1,9 @@
+03-02 13:57:32 - INFO - 创建数据库：./codeql_db/CVE-2021-44228
+03-02 13:57:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-44228 --language java --source-root ../qwb_targets1/java/CVE-2021-44228/source_code --overwrite --build-mode=none
+03-02 13:57:37 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-44228/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+03-02 13:57:37 - INFO - 成功删除：./codeql_db/CVE-2021-44228

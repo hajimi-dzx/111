@@ -1,0 +1,5 @@
+02-16 19:47:45 - INFO - 索引构建完成，共 27 个文档
+02-16 19:47:45 - INFO - RAG系统加载完成，共 27 个文档
+02-16 19:47:45 - INFO - 检测到漏洞类型: url-redirection
+02-16 19:47:50 - INFO - 检测到漏洞类型: sql-injection
+02-16 19:47:54 - INFO - 检测到漏洞类型: command-injection

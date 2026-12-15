@@ -1,0 +1,4 @@
+11-05 21:55:28 - INFO - 数据库已存在，且覆写设置为False，跳过
+11-05 21:55:28 - DEBUG - bin/codeql/codeql database analyze ./codeql_db/CVE-2014-0160 ./queries/c/CVE-2014-0160.ql --format=sarif-latest --output=../sarif_output/c/CVE-2014-0160/CVE-2014-0160.sarif --no-group-results
+11-05 21:56:08 - INFO - CodeQL运行验证成功！
+11-05 21:56:08 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2014-0160

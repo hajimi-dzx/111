@@ -1,0 +1,52 @@
+02-25 17:27:24 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+02-25 17:27:24 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+02-25 17:28:13 - INFO - 检查预制QL文件：CVE-2020-14882
+02-25 17:28:13 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:28:13 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+02-25 17:28:13 - INFO - 检查文件：./product_ql/cve-2020-14882.ql
+02-25 17:28:13 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+02-25 17:28:13 - WARNING - 未找到预制QL文件：CVE-2020-14882
+02-25 17:28:13 - INFO - 使用AI生成：CVE-2020-14882 (java)
+02-25 17:28:27 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:28:27 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+02-25 17:29:10 - INFO - CodeQL运行失败，打回重做！
+02-25 17:29:10 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:3,8-51)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:56,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:55,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:17,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:18,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:31,12-24)
+ERROR: getStringValue() cannot be resolved for type Expr::StringLiteral (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:42,10-24)
+ERROR: getStringValue() cannot be resolved for type Expr::StringLiteral (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:43,10-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:49,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:49,57-65)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:51,5-18)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:58,6-21)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:58,40-55)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:59,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:18,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:29,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:49,13-34)
+
+02-25 17:29:10 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+02-25 17:29:21 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:29:21 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+02-25 17:30:05 - INFO - CodeQL运行失败，打回重做！
+02-25 17:30:05 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:17,24-52)
+ERROR: getACall() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:27,27-35)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:33,12-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:52,20-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:52,47-65)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:31,22-28)
+
+02-25 17:30:05 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+02-25 17:30:16 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:30:16 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results

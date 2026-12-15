@@ -1,0 +1,37 @@
+03-03 20:43:24 - INFO - 创建数据库：./codeql_db/test0
+03-03 20:43:24 - DEBUG - /usr/bin/codeql database create ./codeql_db/test0 --language python --source-root ../qwb_targets1/python/test0/source_code --overwrite --build-mode=none
+03-03 20:43:32 - INFO - 检查预制QL文件：test0
+03-03 20:43:32 - INFO - PRODUCT_DIR: ./product_ql
+03-03 20:43:32 - INFO - 检查文件：./product_ql/test0.ql
+03-03 20:43:32 - INFO - 检查文件：./product_ql/test0.ql
+03-03 20:43:32 - INFO - 检查文件：./product_ql/TEST0.ql
+03-03 20:43:32 - WARNING - 未找到预制QL文件：test0
+03-03 20:43:32 - INFO - 使用AI生成：test0 (python)
+03-03 20:43:32 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 20:43:32 - INFO - 为 test0 生成QL查询，漏洞类型: SqlInjectionFlow
+03-03 20:43:32 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-03 20:43:32 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 20:43:38 - INFO - 已生成QL文件并保存到：../sarif_output/python/test0/test0.ql
+03-03 20:43:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/test0 ./queries/python/test0.ql --format=sarif-latest --output=../sarif_output/python/test0/test0.sarif --no-group-results
+03-03 20:44:05 - INFO - CodeQL运行失败，打回重做！
+03-03 20:44:05 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql.
+ERROR: could not resolve module semmle.python.security.dataflow.SqlInjection (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql:14,8-52)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql:15,8-16)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql:17,6-14)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql:17,33-41)
+ERROR: could not resolve module SqlInjection (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql:18,7-19)
+
+03-03 20:44:05 - INFO - 成功删除：./queries/python/test0.ql
+03-03 20:44:05 - INFO - 修复 test0 的QL查询，错误: Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/python/test0.ql...
+03-03 20:44:05 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 20:44:11 - WARNING - AI修复失败，重新生成查询
+03-03 20:44:11 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 20:44:11 - INFO - 为 test0 生成QL查询，漏洞类型: SqlInjectionFlow
+03-03 20:44:11 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-03 20:44:11 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-03 20:44:18 - INFO - 已生成QL文件并保存到：../sarif_output/python/test0/test0.ql
+03-03 20:44:18 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/test0 ./queries/python/test0.ql --format=sarif-latest --output=../sarif_output/python/test0/test0.sarif --no-group-results
+03-03 20:46:00 - INFO - CodeQL运行验证成功！
+03-03 20:46:00 - INFO - 结果和QL文件已保存在../sarif_output/python/test0

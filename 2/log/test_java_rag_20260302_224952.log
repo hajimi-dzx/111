@@ -1,0 +1,12 @@
+03-02 22:49:52 - INFO - 加载Java知识文档: vulnerability_patterns.md
+03-02 22:49:52 - INFO - 加载Java知识文档: dataflow_basics.md
+03-02 22:49:54 - INFO - 索引构建完成，共 8 个文档
+03-02 22:49:54 - INFO - RAG系统加载完成，共 8 个文档
+03-02 22:49:55 - INFO - 检测到漏洞类型: sql injection
+03-02 22:49:55 - INFO - 为 CVE-2024-TEST-SQL 生成Java QL查询，漏洞类型: SqlInjectionFlow
+03-02 22:49:55 - INFO - RAG系统返回 3 个相关文档
+03-02 22:50:17 - INFO - 成功生成QL查询: 1751 字符
+03-02 22:50:17 - INFO - 检测到漏洞类型: sql injection
+03-02 22:50:17 - INFO - 检测到漏洞类型: command injection
+03-02 22:50:17 - INFO - 检测到漏洞类型: xss
+03-02 22:50:17 - INFO - 检测到漏洞类型: deserialization

@@ -1,0 +1,39 @@
+02-25 17:48:48 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+02-25 17:48:48 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+02-25 17:49:22 - INFO - 检查预制QL文件：CVE-2020-14882
+02-25 17:49:22 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:49:22 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+02-25 17:49:22 - INFO - 检查文件：./product_ql/cve-2020-14882.ql
+02-25 17:49:22 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+02-25 17:49:22 - WARNING - 未找到预制QL文件：CVE-2020-14882
+02-25 17:49:22 - INFO - 使用AI生成：CVE-2020-14882 (java)
+02-25 17:49:39 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:49:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+02-25 17:50:08 - INFO - CodeQL运行失败，打回重做！
+02-25 17:50:08 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:61,12-24)
+ERROR: could not resolve type HttpRequestParameterSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:22,21-47)
+ERROR: could not resolve type HttpRequestHeaderSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:23,21-44)
+ERROR: could not resolve type HttpRequestPathSource (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:24,21-42)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:34,33-45)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:38,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:39,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:42,10-19)
+ERROR: getMethod() cannot be resolved for type ConsoleAccessSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:43,10-19)
+ERROR: UnauthorizedAccessSource must implement abstract predicate FlowSources::RemoteFlowSource.getSourceType() (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:20,7-31)
+
+02-25 17:50:08 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+02-25 17:50:29 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:50:29 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results
+02-25 17:50:59 - INFO - CodeQL运行失败，打回重做！
+02-25 17:50:59 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql.
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:78,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:86,12-24)
+ERROR: could not resolve type RemoteUserInput (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:21,40-55)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2020-14882.ql:32,10-22)
+
+02-25 17:50:59 - INFO - 成功删除：./queries/java/CVE-2020-14882.ql
+02-25 17:51:19 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 17:51:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results

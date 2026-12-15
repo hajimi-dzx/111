@@ -1,0 +1,80 @@
+02-24 14:23:52 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-24 14:23:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-24 14:24:12 - INFO - 检查预制QL文件：CVE-2020-0093
+02-24 14:24:12 - INFO - PRODUCT_DIR: ./product_ql
+02-24 14:24:12 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-24 14:24:12 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-24 14:24:12 - INFO - 使用预制文件：CVE-2020-0093 (c)
+02-24 14:24:12 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-24 14:24:12 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-24 14:25:12 - INFO - CodeQL运行验证成功！
+02-24 14:25:12 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-24 14:25:14 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-24 14:25:14 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+02-24 14:27:19 - INFO - 检查预制QL文件：CVE-2022-42889
+02-24 14:27:19 - INFO - PRODUCT_DIR: ./product_ql
+02-24 14:27:19 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-24 14:27:19 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-24 14:27:19 - INFO - 使用预制文件：CVE-2022-42889 (java)
+02-24 14:27:19 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:27:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:28:41 - INFO - CodeQL运行失败，打回重做！
+02-24 14:28:41 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+WARNING: A problem query must select a string representing the message as its 2nd result. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:63,14-17)
+[1/1 comp 46.2s] Compiled /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+Starting evaluation of my-java/CVE-2022-42889.ql.
+[1/1 eval 21.8s] Evaluation done; writing results to my-java/CVE-2022-42889.bqrs.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889/results/my-java/CVE-2022-42889.bqrs.
+Error was: Expected result pattern(s) are not present for problem query: Expected alternating entity/string and string columns. [INVALID_RESULT_PATTERNS]
+
+02-24 14:28:41 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-24 14:28:52 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:28:52 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:29:03 - INFO - CodeQL运行失败，打回重做！
+02-24 14:29:03 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889/results/my-java/CVE-2022-42889.bqrs.
+Error was: Expected result pattern(s) are not present for problem query: Expected alternating entity/string and string columns. [INVALID_RESULT_PATTERNS]
+
+02-24 14:29:03 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-24 14:29:12 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:29:12 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:29:24 - INFO - CodeQL运行失败，打回重做！
+02-24 14:29:24 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889/results/my-java/CVE-2022-42889.bqrs.
+Error was: Expected result pattern(s) are not present for problem query: Expected alternating entity/string and string columns. [INVALID_RESULT_PATTERNS]
+
+02-24 14:29:24 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-24 14:29:34 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:29:34 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:29:44 - INFO - CodeQL运行失败，打回重做！
+02-24 14:29:44 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889/results/my-java/CVE-2022-42889.bqrs.
+Error was: Expected result pattern(s) are not present for problem query: Expected alternating entity/string and string columns. [INVALID_RESULT_PATTERNS]
+
+02-24 14:29:44 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-24 14:29:54 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-24 14:29:54 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-24 14:30:06 - INFO - CodeQL运行失败，打回重做！
+02-24 14:30:06 - INFO - Message:Running queries.
+[1/1] No need to rerun /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+Shutting down query evaluator.
+Interpreting results.
+A fatal error occurred: Could not process query metadata for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889/results/my-java/CVE-2022-42889.bqrs.
+Error was: Expected result pattern(s) are not present for problem query: Expected alternating entity/string and string columns. [INVALID_RESULT_PATTERNS]
+
+02-24 14:30:06 - INFO - 成功删除：./queries/java/CVE-2022-42889.ql
+02-24 14:30:06 - WARNING - CVE-2022-42889 经过 5 次后依然失败
+02-24 14:30:06 - WARNING - CVE-2022-42889 (java) 失败，放弃
+02-24 14:30:06 - INFO - 成功删除：../sarif_output/java/CVE-2022-42889

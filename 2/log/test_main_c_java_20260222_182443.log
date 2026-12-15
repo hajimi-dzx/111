@@ -1,0 +1,66 @@
+02-22 18:24:45 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-22 18:24:45 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-22 18:25:04 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:25:04 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:25:04 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:25:04 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:25:19 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:25:19 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:25:52 - INFO - CodeQL运行失败，打回重做！
+02-22 18:25:52 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: Expr::Expr is incompatible with Parameter::Parameter (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:20,23-24)
+
+02-22 18:25:52 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:26:02 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:26:02 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:27:49 - INFO - CodeQL运行验证成功！
+02-22 18:27:49 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-22 18:27:50 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-22 18:27:50 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build-mode=none
+02-22 18:29:48 - INFO - 检查预制QL文件：CVE-2022-42889
+02-22 18:29:48 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:29:48 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-22 18:29:48 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-22 18:29:48 - ERROR - 解析JSON出错：Expecting value: line 1 column 1 (char 0)
+02-22 18:29:48 - WARNING - 大模型接口出错，返回空
+02-22 18:29:48 - WARNING - CVE-2022-42889 经过 5 次后依然失败
+02-22 18:29:48 - INFO - 检查预制QL文件：CVE-2022-42889
+02-22 18:29:48 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:29:48 - INFO - 检查文件：./product_ql/CVE-2022-42889.ql
+02-22 18:29:48 - INFO - 找到预制QL文件：./product_ql/CVE-2022-42889.ql
+02-22 18:29:48 - INFO - 尝试使用预制文件：CVE-2022-42889
+02-22 18:29:48 - INFO - 已使用预制QL文件并保存到：../sarif_output/java/CVE-2022-42889/CVE-2022-42889.ql
+02-22 18:29:48 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2022-42889 ./queries/java/CVE-2022-42889.ql --format=sarif-latest --output=../sarif_output/java/CVE-2022-42889/CVE-2022-42889.sarif --no-group-results
+02-22 18:29:54 - WARNING - 使用预制文件也失败：Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql.
+ERROR: could not resolve module java (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:5,8-12)
+ERROR: could not resolve module semmle.code.java.dataflow.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:6,8-42)
+ERROR: could not resolve module semmle.code.java.dataflow.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:7,8-47)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:67,22-35)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:57,33-41)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:58,22-30)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:59,20-28)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,34-42)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,55-63)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:10,37-45)
+ERROR: could not resolve type Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:12,12-18)
+ERROR: could not resolve type Parameter (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:12,22-31)
+ERROR: asExpr() cannot be resolved for type PublicStringParameter.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:17,12-18)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:23,36-44)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:25,12-22)
+ERROR: asExpr() cannot be resolved for type ScriptEngineEvalSink.extends (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:28,12-18)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:34,21-29)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:34,42-50)
+ERROR: could not resolve type AssignExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:36,10-20)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:42,10-20)
+ERROR: could not resolve type MethodCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:48,10-20)
+ERROR: could not resolve type Expr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:48,29-33)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:70,6-14)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:70,26-34)
+ERROR: could not resolve module MyTaintFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:71,7-18)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:58,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:59,13-19)
+WARNING: unused predicate 'isAdditionalFlowStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2022-42889.ql:62,13-33)
+
+02-22 18:29:54 - INFO - 成功删除：../sarif_output/java/CVE-2022-42889

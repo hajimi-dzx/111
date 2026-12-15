@@ -1,0 +1,5 @@
+11-05 17:21:47 - INFO - 创建数据库：./codeql_db/CVE-2025-54381
+11-05 17:21:47 - DEBUG - bin/codeql/codeql database create ./codeql_db/CVE-2025-54381 --language python --source-root ../qwb_targets1_formatted/python/CVE-2025-54381/project --overwrite
+11-05 17:22:04 - DEBUG - bin/codeql/codeql database analyze ./codeql_db/CVE-2025-54381 ./queries/python/CVE-2025-54381.ql --format=sarif-latest --output=../sarif_output/python/CVE-2025-54381/CVE-2025-54381.sarif
+11-05 17:22:56 - INFO - CodeQL运行验证成功！
+11-05 17:22:56 - INFO - 结果和QL文件已保存在../sarif_output/python/CVE-2025-54381

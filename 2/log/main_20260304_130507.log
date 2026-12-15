@@ -1,0 +1,22 @@
+03-04 13:05:08 - INFO - 待预处理项目：4
+03-04 13:05:10 - INFO - 创建数据库：./codeql_db/exe
+03-04 13:05:10 - DEBUG - /usr/bin/codeql database create ./codeql_db/exe --language python --source-root ../qwb_targets1/python/exe/source_code --overwrite --build-mode=none
+03-04 13:05:17 - INFO - 检查预制QL文件：exe
+03-04 13:05:17 - INFO - PRODUCT_DIR: ./product_ql
+03-04 13:05:17 - INFO - 检查文件：./product_ql/exe.ql
+03-04 13:05:17 - INFO - 检查文件：./product_ql/exe.ql
+03-04 13:05:17 - INFO - 检查文件：./product_ql/EXE.ql
+03-04 13:05:17 - WARNING - 未找到预制QL文件：exe
+03-04 13:05:17 - INFO - 使用AI生成：exe (python)
+03-04 13:05:17 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-04 13:05:17 - INFO - 为 exe 生成QL查询，漏洞类型: SqlInjectionFlow
+03-04 13:05:17 - WARNING - QL语法验证失败: 可能使用了错误的模块模式: SqlInjectionFlow::PathNode; 可能使用了错误的模块模式: import SqlInjectionFlow
+03-04 13:05:17 - WARNING - 未能识别具体漏洞类型，使用通用配置
+03-04 13:05:26 - INFO - 已生成QL文件并保存到：../sarif_output/python/exe/exe.ql
+03-04 13:05:26 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/exe ./queries/python/exe.ql --format=sarif-latest --output=../sarif_output/python/exe/exe.sarif --no-group-results
+03-04 13:06:39 - INFO - CodeQL运行验证成功！
+03-04 13:06:39 - INFO - 结果和QL文件已保存在../sarif_output/python/exe
+03-04 13:06:39 - ERROR - 文件夹 ./queries/c 不存在！
+03-04 13:06:39 - ERROR - 文件夹 ./queries/c 不存在！
+03-04 13:06:39 - ERROR - 文件夹 ./queries/c 不存在！
+03-04 13:06:39 - INFO - 成功：1，失败：3

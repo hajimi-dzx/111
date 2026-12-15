@@ -1,0 +1,39 @@
+02-22 18:13:15 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-22 18:13:15 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-22 18:13:33 - INFO - 检查预制QL文件：CVE-2020-0093
+02-22 18:13:33 - INFO - PRODUCT_DIR: ./product_ql
+02-22 18:13:33 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-22 18:13:33 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-22 18:13:50 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:13:50 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:14:19 - INFO - CodeQL运行失败，打回重做！
+02-22 18:14:19 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type MemCopyCall (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:27,12-23)
+ERROR: could not resolve type PtrDereferenceExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:37,12-30)
+ERROR: could not resolve type BoundsCheck (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:49,12-23)
+ERROR: The cast type DataFlow::Node is incompatible with the expression type Expr::Expr. (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:33,26-40)
+
+02-22 18:14:19 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:14:32 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:14:32 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:15:00 - INFO - CodeQL运行失败，打回重做！
+02-22 18:15:00 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+ERROR: could not resolve type IndirectFieldAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:32,12-31)
+ERROR: could not resolve type AdditiveOperation (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:37,12-29)
+
+02-22 18:15:00 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-22 18:15:14 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-22 18:15:14 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-22 18:16:57 - INFO - CodeQL运行验证成功！
+02-22 18:16:57 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-22 18:16:59 - INFO - 创建数据库：./codeql_db/CVE-2021-44228
+02-22 18:16:59 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-44228 --language java --source-root ../qwb_targets1/java/CVE-2021-44228/source_code --overwrite --build-mode=none
+02-22 18:17:04 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-44228/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-44228.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-22 18:17:04 - INFO - 成功删除：./codeql_db/CVE-2021-44228

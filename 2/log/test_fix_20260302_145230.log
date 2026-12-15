@@ -1,0 +1,11 @@
+03-02 14:52:34 - INFO - 创建数据库：./codeql_db/CVE-2018-2894
+03-02 14:52:34 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2018-2894 --language java --source-root ../qwb_targets1/java/CVE-2018-2894/source_code --overwrite --build-mode=none
+03-02 14:53:43 - INFO - 检查预制QL文件：CVE-2018-2894
+03-02 14:53:43 - INFO - PRODUCT_DIR: ./product_ql
+03-02 14:53:43 - INFO - 检查文件：./product_ql/CVE-2018-2894.ql
+03-02 14:53:43 - INFO - 找到预制QL文件：./product_ql/CVE-2018-2894.ql
+03-02 14:53:43 - INFO - 使用预制文件：CVE-2018-2894 (java)
+03-02 14:53:43 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2018-2894/CVE-2018-2894.ql
+03-02 14:53:43 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2018-2894 ./queries/java/CVE-2018-2894.ql --format=sarif-latest --output=../sarif_output/java/CVE-2018-2894/CVE-2018-2894.sarif --no-group-results
+03-02 14:54:10 - INFO - CodeQL运行验证成功！
+03-02 14:54:10 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2018-2894

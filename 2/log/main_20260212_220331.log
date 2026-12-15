@@ -1,0 +1,37 @@
+02-12 22:03:32 - INFO - 待预处理项目：15
+02-12 22:03:34 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-12 22:03:34 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite
+02-12 22:03:38 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2022-42889.
+Running build command: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2022-42889/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+A fatal error occurred: Exit status 1 from command: [/root/Codeql/codeql/java/tools/autobuild.sh]
+
+02-12 22:03:38 - INFO - 成功删除：./codeql_db/CVE-2022-42889
+02-12 22:03:40 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+02-12 22:03:40 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite
+02-12 22:03:44 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2021-21985.
+Running build command: [/root/Codeql/codeql/java/tools/autobuild.sh]
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/java/CVE-2021-21985/source_code: [/root/Codeql/codeql/java/tools/autobuild.sh]
+A fatal error occurred: Exit status 1 from command: [/root/Codeql/codeql/java/tools/autobuild.sh]
+
+02-12 22:03:44 - INFO - 成功删除：./codeql_db/CVE-2021-21985
+02-12 22:03:44 - ERROR - 项目 CVE-2021-44228 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 22:03:44 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 22:03:46 - INFO - 创建数据库：./codeql_db/CVE-2025-47789
+02-12 22:03:46 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-47789 --language python --source-root ../qwb_targets1/python/CVE-2025-47789/source_code --overwrite
+02-12 22:03:50 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2025-47789.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/python/CVE-2025-47789/source_code: [/root/Codeql/codeql/python/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2025-47789.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-12 22:03:50 - INFO - 成功删除：./codeql_db/CVE-2025-47789
+02-12 22:03:52 - INFO - 创建数据库：./codeql_db/CVE-2024-8412
+02-12 22:03:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-8412 --language python --source-root ../qwb_targets1/python/CVE-2024-8412/source_code --overwrite
+02-12 22:03:56 - WARNING - 创建数据库失败：Initializing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2024-8412.
+Running build command: []
+Running command in /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/qwb_targets1/python/CVE-2024-8412/source_code: [/root/Codeql/codeql/python/tools/autobuild.sh]
+Finalizing database at /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/codeql_db/CVE-2024-8412.
+CodeQL did not detect any code written in languages supported by this CodeQL distribution (HTML, JavaScript/TypeScript, Java Properties Files, Java/Kotlin, GitHub Actions, C#, Rust, Go, C/C++, CSV, XML, Ruby, Python, YAML or Swift). Confirm that there is some source code for one of these languages in the project. For more information, review our troubleshooting guide at https://gh.io/troubleshooting-code-scanning/no-source-code-seen-during-build.
+
+02-12 22:03:56 - INFO - 成功删除：./codeql_db/CVE-2024-8412

@@ -1,0 +1,11 @@
+02-21 22:30:25 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-21 22:30:25 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-21 22:31:01 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 22:31:01 - INFO - PRODUCT_DIR: ./product_ql
+02-21 22:31:01 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 22:31:01 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-21 22:31:01 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 22:31:01 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 22:32:29 - INFO - CodeQL运行验证成功！
+02-21 22:32:29 - INFO - 结果和QL文件已保存在../sarif_output/c/CVE-2020-0093
+02-21 22:32:29 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 7 个（期望1个），漏洞情报json文件 1 个（期望1个）

@@ -1,0 +1,69 @@
+02-12 22:53:27 - INFO - 待预处理项目：15
+02-12 22:53:29 - INFO - 创建数据库：./codeql_db/CVE-2022-42889
+02-12 22:53:29 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-42889 --language java --source-root ../qwb_targets1/java/CVE-2022-42889/source_code --overwrite --build=none
+02-12 22:53:30 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:32 - INFO - 创建数据库：./codeql_db/CVE-2021-21985
+02-12 22:53:32 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2021-21985 --language java --source-root ../qwb_targets1/java/CVE-2021-21985/source_code --overwrite --build=none
+02-12 22:53:33 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:33 - ERROR - 项目 CVE-2021-44228 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 22:53:33 - ERROR - 项目 CVE-2021-21972 校验出错，文件夹 0 个（期望1个），漏洞情报json文件 1 个（期望1个）
+02-12 22:53:35 - INFO - 创建数据库：./codeql_db/CVE-2025-47789
+02-12 22:53:35 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-47789 --language python --source-root ../qwb_targets1/python/CVE-2025-47789/source_code --overwrite --build=none
+02-12 22:53:36 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:37 - INFO - 创建数据库：./codeql_db/CVE-2024-8412
+02-12 22:53:37 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-8412 --language python --source-root ../qwb_targets1/python/CVE-2024-8412/source_code --overwrite --build=none
+02-12 22:53:38 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:40 - INFO - 创建数据库：./codeql_db/CVE-2024-7099
+02-12 22:53:40 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-7099 --language python --source-root ../qwb_targets1/python/CVE-2024-7099/source_code --overwrite --build=none
+02-12 22:53:41 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:43 - INFO - 创建数据库：./codeql_db/CVE-2025-54381
+02-12 22:53:43 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-54381 --language python --source-root ../qwb_targets1/python/CVE-2025-54381/source_code --overwrite --build=none
+02-12 22:53:44 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:46 - INFO - 创建数据库：./codeql_db/CVE-2025-46725
+02-12 22:53:46 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-46725 --language python --source-root ../qwb_targets1/python/CVE-2025-46725/source_code --overwrite --build=none
+02-12 22:53:47 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:49 - INFO - 创建数据库：./codeql_db/CVE-2024-10940
+02-12 22:53:49 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2024-10940 --language python --source-root ../qwb_targets1/python/CVE-2024-10940/source_code --overwrite --build=none
+02-12 22:53:50 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:52 - INFO - 创建数据库：./codeql_db/CVE-2025-54802
+02-12 22:53:52 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2025-54802 --language python --source-root ../qwb_targets1/python/CVE-2025-54802/source_code --overwrite --build=none
+02-12 22:53:52 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:54 - INFO - 创建数据库：./codeql_db/CVE-2022-22817
+02-12 22:53:54 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2022-22817 --language python --source-root ../qwb_targets1/python/CVE-2022-22817/source_code --overwrite --build=none
+02-12 22:53:55 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:53:57 - INFO - 创建数据库：./codeql_db/CVE-2000-0973
+02-12 22:53:57 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2000-0973 --language c --source-root ../qwb_targets1/c/CVE-2000-0973/source_code --overwrite --build=none
+02-12 22:53:58 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:54:00 - INFO - 创建数据库：./codeql_db/CVE-2014-0160
+02-12 22:54:00 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2014-0160 --language c --source-root ../qwb_targets1/c/CVE-2014-0160/source_code --overwrite --build=none
+02-12 22:54:01 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:54:03 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-12 22:54:03 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build=none
+02-12 22:54:04 - WARNING - 创建数据库失败：Unknown option: '--build=none'
+Try codeql database create --help for usage help.
+
+02-12 22:54:04 - INFO - 成功：0，失败：15

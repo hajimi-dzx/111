@@ -1,0 +1,6 @@
+02-16 20:20:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./queries/python/CVE-2025-47789_rag.ql --format=sarif-latest --output=./rag_test_results/CVE-2025-47789_rag.sarif --no-group-results
+02-16 20:21:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2025-47789 ./product_ql/CVE-2025-47789.ql --format=sarif-latest --output=./rag_test_results/CVE-2025-47789_product.sarif --no-group-results
+02-16 20:21:49 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-8412 ./queries/python/CVE-2024-8412_rag.ql --format=sarif-latest --output=./rag_test_results/CVE-2024-8412_rag.sarif --no-group-results
+02-16 20:23:00 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-8412 ./product_ql/CVE-2024-8412.ql --format=sarif-latest --output=./rag_test_results/CVE-2024-8412_product.sarif --no-group-results
+02-16 20:23:10 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-7099 ./queries/python/CVE-2024-7099_rag.ql --format=sarif-latest --output=./rag_test_results/CVE-2024-7099_rag.sarif --no-group-results
+02-16 20:23:34 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2024-7099 ./product_ql/CVE-2024-7099.ql --format=sarif-latest --output=./rag_test_results/CVE-2024-7099_product.sarif --no-group-results

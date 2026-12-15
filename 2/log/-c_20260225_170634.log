@@ -1,0 +1,69 @@
+02-25 17:06:37 - INFO - 创建数据库：./codeql_db/CVE-2017-3506
+02-25 17:06:37 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-3506 --language java --source-root ../qwb_targets1/java/CVE-2017-3506/source_code --overwrite --build-mode=none
+02-25 17:07:09 - INFO - 检查预制QL文件：CVE-2017-3506
+02-25 17:07:09 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:07:09 - INFO - 检查文件：./product_ql/CVE-2017-3506.ql
+02-25 17:07:09 - INFO - 检查文件：./product_ql/cve-2017-3506.ql
+02-25 17:07:09 - INFO - 检查文件：./product_ql/CVE-2017-3506.ql
+02-25 17:07:09 - WARNING - 未找到预制QL文件：CVE-2017-3506
+02-25 17:07:09 - INFO - 使用AI生成：CVE-2017-3506 (java)
+02-25 17:07:24 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3506/CVE-2017-3506.ql
+02-25 17:07:24 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3506 ./queries/java/CVE-2017-3506.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3506/CVE-2017-3506.sarif --no-group-results
+02-25 17:07:53 - INFO - CodeQL运行失败，打回重做！
+02-25 17:07:53 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql.
+ERROR: could not resolve module semmle.code.java.dataflow.new.DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:2,8-46)
+ERROR: could not resolve module semmle.code.java.dataflow.new.TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:3,8-51)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:56,8-23)
+ERROR: could not resolve module TaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:55,26-39)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:16,28-36)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:17,22-30)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:21,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:28,20-28)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:31,12-24)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:43,35-43)
+ERROR: could not resolve module DataFlow (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:43,57-65)
+ERROR: getACall() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:49,26-34)
+ERROR: getReturn() cannot be resolved for type Member::Method (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:50,26-35)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:58,6-21)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:58,40-55)
+ERROR: could not resolve module MyTaintTracking (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:59,7-22)
+WARNING: unused predicate 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:17,13-21)
+WARNING: unused predicate 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:28,13-19)
+WARNING: unused predicate 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:43,13-34)
+
+02-25 17:07:53 - INFO - 成功删除：./queries/java/CVE-2017-3506.ql
+02-25 17:08:05 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3506/CVE-2017-3506.ql
+02-25 17:08:05 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3506 ./queries/java/CVE-2017-3506.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3506/CVE-2017-3506.sarif --no-group-results
+02-25 17:08:34 - INFO - CodeQL运行失败，打回重做！
+02-25 17:08:34 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:20,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:28,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:40,22-34)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:49,6-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:49,33-51)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:27,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:39,22-43)
+
+02-25 17:08:34 - INFO - 成功删除：./queries/java/CVE-2017-3506.ql
+02-25 17:08:45 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3506/CVE-2017-3506.ql
+02-25 17:08:45 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3506 ./queries/java/CVE-2017-3506.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3506/CVE-2017-3506.sarif --no-group-results
+02-25 17:09:19 - INFO - CodeQL运行失败，打回重做！
+02-25 17:09:19 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql.
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:16,24-52)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:20,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:28,12-24)
+ERROR: could not resolve type MethodAccess (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:40,22-34)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:49,6-24)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:49,33-51)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:19,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:27,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/java/CVE-2017-3506.ql:39,22-43)
+
+02-25 17:09:19 - INFO - 成功删除：./queries/java/CVE-2017-3506.ql
+02-25 17:09:31 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-3506/CVE-2017-3506.ql
+02-25 17:09:31 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-3506 ./queries/java/CVE-2017-3506.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-3506/CVE-2017-3506.sarif --no-group-results

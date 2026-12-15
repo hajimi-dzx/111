@@ -1,0 +1,11 @@
+02-25 17:25:51 - INFO - 创建数据库：./codeql_db/CVE-2017-10271
+02-25 17:25:51 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-10271 --language java --source-root ../qwb_targets1/java/CVE-2017-10271/source_code --overwrite --build-mode=none
+02-25 17:26:42 - INFO - 检查预制QL文件：CVE-2017-10271
+02-25 17:26:42 - INFO - PRODUCT_DIR: ./product_ql
+02-25 17:26:42 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+02-25 17:26:42 - INFO - 找到预制QL文件：./product_ql/CVE-2017-10271.ql
+02-25 17:26:42 - INFO - 使用预制文件：CVE-2017-10271 (java)
+02-25 17:26:42 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2017-10271/CVE-2017-10271.ql
+02-25 17:26:42 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2017-10271 ./queries/java/CVE-2017-10271.ql --format=sarif-latest --output=../sarif_output/java/CVE-2017-10271/CVE-2017-10271.sarif --no-group-results
+02-25 17:27:20 - INFO - CodeQL运行验证成功！
+02-25 17:27:20 - INFO - 结果和QL文件已保存在../sarif_output/java/CVE-2017-10271

@@ -1,0 +1,9 @@
+02-25 21:24:54 - INFO - 创建数据库：./codeql_db/CVE-2020-14882
+02-25 21:24:54 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-14882 --language java --source-root ../qwb_targets1/java/CVE-2020-14882/source_code --overwrite --build-mode=none
+02-25 21:25:39 - INFO - 检查预制QL文件：CVE-2020-14882
+02-25 21:25:39 - INFO - PRODUCT_DIR: ./product_ql
+02-25 21:25:39 - INFO - 检查文件：./product_ql/CVE-2020-14882.ql
+02-25 21:25:39 - INFO - 找到预制QL文件：./product_ql/CVE-2020-14882.ql
+02-25 21:25:39 - INFO - 使用预制文件：CVE-2020-14882 (java)
+02-25 21:25:39 - INFO - 已生成QL文件并保存到：../sarif_output/java/CVE-2020-14882/CVE-2020-14882.ql
+02-25 21:25:39 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-14882 ./queries/java/CVE-2020-14882.ql --format=sarif-latest --output=../sarif_output/java/CVE-2020-14882/CVE-2020-14882.sarif --no-group-results

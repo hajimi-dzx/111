@@ -1,0 +1,99 @@
+02-21 22:49:15 - INFO - 创建数据库：./codeql_db/CVE-2020-0093
+02-21 22:49:15 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2020-0093 --language c --source-root ../qwb_targets1/c/CVE-2020-0093/source_code --overwrite --build-mode=none
+02-21 22:49:59 - INFO - 检查预制QL文件：CVE-2020-0093
+02-21 22:49:59 - INFO - PRODUCT_DIR: ./product_ql
+02-21 22:49:59 - INFO - 检查文件：./product_ql/CVE-2020-0093.ql
+02-21 22:49:59 - INFO - 找到预制QL文件：./product_ql/CVE-2020-0093.ql
+02-21 22:50:20 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 22:50:20 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 22:51:22 - INFO - CodeQL运行失败，打回重做！
+02-21 22:51:22 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+WARNING: QLDoc comment is not attached to any QL element (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:2,1-9,4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,3-4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,3-4)
+ERROR: no viable parse for input 'ql\n/**', expecting one of : 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,4-6)
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:14,8-27)
+ERROR: could not resolve type PtrDereferenceExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:43,12-30)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:47,22-50)
+ERROR: getEnclosingFunction() cannot be resolved for type DataFlowUtil::Node (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:68,12-32)
+ERROR: getOperand(int) cannot be resolved for type ArithmeticOperation::PointerAddExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:75,28-38)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:87,18-36)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:87,45-63)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 22:51:22 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 22:51:38 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 22:51:38 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 22:52:37 - INFO - CodeQL运行失败，打回重做！
+02-21 22:52:37 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+WARNING: QLDoc comment is not attached to any QL element (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:2,1-9,4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,3-4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:94,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:94,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:94,3-4)
+ERROR: no viable parse for input 'ql\n/**', expecting one of : 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,4-6)
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:14,8-27)
+ERROR: could not resolve type DereferenceExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:43,12-27)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:47,22-50)
+ERROR: getEnclosingFunction() cannot be resolved for type DataFlowUtil::Node (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:69,14-34)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:90,18-36)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:90,45-63)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:75,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:75,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:75,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 22:52:37 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 22:52:53 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 22:52:53 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results
+02-21 22:53:36 - INFO - CodeQL运行失败，打回重做！
+02-21 22:53:36 - INFO - Message:Running queries.
+Compiling query plan for /home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql.
+WARNING: QLDoc comment is not attached to any QL element (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:2,1-9,4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,3-4)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,1-2)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,2-3)
+ERROR: token recognition error at: '`' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:91,3-4)
+ERROR: no viable parse for input 'ql\n/**', expecting one of : 'boolean', 'class', 'newtype', 'date', 'float', 'from', 'import', 'int', 'module', 'predicate', 'select', 'string', 'where', Lowerid, Upperid, Atlowerid (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:1,4-6)
+ERROR: could not resolve module DataFlow::PathGraph (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:14,8-27)
+ERROR: could not resolve type IndirectionExpr (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:43,12-27)
+ERROR: could not resolve type TaintTracking::Configuration (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:47,22-50)
+ERROR: getEnclosingFunction() cannot be resolved for type DataFlowUtil::Node (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:68,12-32)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:87,18-36)
+ERROR: could not resolve type DataFlow::PathNode (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:87,45-63)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,31-39)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,29-37)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,44-52)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,66-74)
+WARNING: unused method 'isSource' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:50,22-30)
+WARNING: unused method 'isSink' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:63,22-28)
+WARNING: unused method 'isAdditionalTaintStep' (/home/ubuntu/Desktop/传输缓冲区/传输缓冲区/2/queries/c/CVE-2020-0093.ql:72,22-43)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:748,25-33)
+WARNING: module 'DataFlow' has been deprecated and may be removed in future (/home/ubuntu/.codeql/packages/codeql/cpp-all/7.1.0/semmle/code/cpp/dataflow/internal/DataFlowUtil.qll:729,41-49)
+
+02-21 22:53:36 - INFO - 成功删除：./queries/c/CVE-2020-0093.ql
+02-21 22:53:51 - INFO - 已生成QL文件并保存到：../sarif_output/c/CVE-2020-0093/CVE-2020-0093.ql
+02-21 22:53:51 - DEBUG - /usr/bin/codeql database analyze ./codeql_db/CVE-2020-0093 ./queries/c/CVE-2020-0093.ql --format=sarif-latest --output=../sarif_output/c/CVE-2020-0093/CVE-2020-0093.sarif --no-group-results

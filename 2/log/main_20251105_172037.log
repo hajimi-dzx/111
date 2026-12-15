@@ -1,0 +1,3 @@
+11-05 17:20:37 - ERROR - 项目校验出错，文件夹1个（期望1个），diff/patch文件1个（期望1个）
+11-05 17:20:39 - INFO - 创建数据库：./codeql_db/CVE-2025-54381
+11-05 17:20:39 - DEBUG - bin/codeql/codeql database create ./codeql_db/CVE-2025-54381 --language python --source-root ../qwb_targets1_formatted/python/CVE-2025-54381/project --overwrite

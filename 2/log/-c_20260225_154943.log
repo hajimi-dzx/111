@@ -1,0 +1,13 @@
+02-25 15:49:46 - INFO - 创建数据库：./codeql_db/CVE-2017-10271
+02-25 15:49:46 - DEBUG - /usr/bin/codeql database create ./codeql_db/CVE-2017-10271 --language java --source-root ../qwb_targets1/java/CVE-2017-10271/source_code --overwrite --build-mode=none
+02-25 15:50:41 - INFO - 检查预制QL文件：CVE-2017-10271
+02-25 15:50:41 - INFO - PRODUCT_DIR: ./product_ql
+02-25 15:50:41 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+02-25 15:50:41 - INFO - 检查文件：./product_ql/cve-2017-10271.ql
+02-25 15:50:41 - INFO - 检查文件：./product_ql/CVE-2017-10271.ql
+02-25 15:50:41 - WARNING - 未找到预制QL文件：CVE-2017-10271
+02-25 15:50:41 - WARNING - 不支持的编程语言或没有预制文件：java
+02-25 15:50:41 - WARNING - 大模型接口出错，返回空
+02-25 15:50:41 - WARNING - CVE-2017-10271 经过 5 次后依然失败
+02-25 15:50:41 - WARNING - CVE-2017-10271 (java) 失败，放弃
+02-25 15:50:41 - INFO - 成功删除：../sarif_output/java/CVE-2017-10271
